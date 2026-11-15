@@ -58,8 +58,6 @@ windows = pd.read_csv("data/processed/sitpet_v1_1/training_windows_with_pedestri
 print(windows.shape)
 ```
 
-比较加入行人特征前后的表现时，在两张表中使用相同的 **9,623 个时间窗口**和相同的训练、验证、测试划分。[数据说明](data/processed/sitpet_v1_1/README.md)
-
 ### 4. 从原始数据复现
 
 原始轨迹和信号记录可通过现有脚本从官方发布下载。半年小时天气 CSV、请求参数和路口区域文件已在仓库中。[原始数据来源](data/raw/README.md) · [完整重建步骤](data/processed/sitpet_v1_1/README.md#校验与复现)

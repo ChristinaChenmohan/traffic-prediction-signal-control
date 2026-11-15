@@ -10,7 +10,7 @@
 | [training_windows_with_history_signals.csv.gz](training_windows_with_history_signals.csv.gz) | 10,722 | 车流和天气合格的窗口，含过去四段灯态与完整性标记 |
 | [training_windows_with_pedestrians.csv.gz](training_windows_with_pedestrians.csv.gz) | 9,623 | 车流、天气、灯态和行人均通过覆盖检查的窗口 |
 
-对比行人特征的贡献时，先在含灯态的表中筛选 `usable_window_with_signals=True`，再按 `origin_timestamp_utc` 与含行人的表对齐。用相同的 9,623 个窗口和相同的时间划分评估两组模型。
+正式训练使用 `training_windows_with_pedestrians.csv.gz` 中的 9,623 个窗口。
 
 ## 字段和统计口径
 
