@@ -1,10 +1,8 @@
-# 基于短期车流预测的智能交通信号辅助系统
+# 智能交通信号辅助系统
 
 **Short-term Traffic Flow Prediction and Traffic Signal Assistance**
 
 本项目以奥地利萨尔茨堡（Salzburg）的一个信号路口为研究对象，使用 **SIT-PET** 作为主数据集。我们结合历史车流、时间和附近气象站的天气观测，利用传统机器学习预测四个进口未来 15 分钟的车流，并通过 **Blender 三维场景**展示车辆运动、预测结果与信号配时建议。
-
-> 本项目为 AIT201 Applied Machine Learning 课程小组项目，目前处于数据准备阶段，已完成连续一周的四进口车流、信号记录和天气匹配核验。
 
 ## 项目介绍
 
@@ -18,15 +16,13 @@ SIT-PET 记录了同一路口的交通参与者轨迹和历史信号灯状态。
 
 ## 项目目标
 
-- 分别预测东、西、南、北四个进口未来 15 分钟的观测车流。
+- 分别预测东、西、南、北四个进口的观测车流。
 - 将传统机器学习模型与简单预测方法对照，分析预测误差与适用条件。
 - 比较加入时间和天气信息前后的预测表现。
 - 根据预测结果提出信号配时建议，并用 Blender 展示。
 - 完成从数据获取、预处理到模型评估和结果解释的机器学习流程。
 
 ## 数据准备
-
-**进度**　已完成 SIT-PET 一周样本的轨迹统计、质量检查和天气匹配。正式训练特征以及训练、验证、测试集将在后续准备。
 
 ### 1. 数据集
 
@@ -41,43 +37,6 @@ SIT-PET 记录了同一路口的交通参与者轨迹和历史信号灯状态。
 - 检查各时段的轨迹覆盖情况，对覆盖不足的时段保留空目标值。
 - 统一交通与天气的时间基准，在每个预测起点匹配过去的小时天气，并保留数据质量标记。
 - 后续构建历史车流特征，并按时间顺序划分训练集、验证集和测试集。
-
-### 3. 文件
-
-以下为本地工作区已有的验证文件。
-
-| 文件 | 说明 |
-| --- | --- |
-| `research/sitpet_week_validation/raw/` | 一周核验使用的原始轨迹文件，含前一天的缓冲数据 |
-| `research/sitpet_week_validation/week_traffic_signal_weather_15min.csv` | 15 分钟车流、信号、天气及质量标记的联合验证表 |
-| `research/sitpet_week_validation/traffic/audit_traffic.py` | 四进口轨迹统计与覆盖检查脚本 |
-| `research/sitpet_week_validation/join_and_check.py` | 合并并核对车流、信号和天气记录 |
-| `research/sitpet_week_validation/joined_summary.json` | 样本数、匹配率和质量检查汇总 |
-
-### 4. 使用方法
-
-安装 pandas。
-
-```bash
-pip install pandas
-```
-
-在已有验证文件的本地项目根目录运行以下 Python 代码，查看通过覆盖检查的四个进口目标值。
-
-```python
-import pandas as pd
-
-data = pd.read_csv("research/sitpet_week_validation/week_traffic_signal_weather_15min.csv")
-targets = [
-    "east_target_first_touch",
-    "west_target_first_touch",
-    "south_target_first_touch",
-    "north_target_first_touch",
-]
-
-print(data.loc[data["valid_target"], ["origin_timestamp_utc", *targets]].head())
-```
-
 
 ## 时间与天气信息
 
