@@ -1,0 +1,94 @@
+{
+  "raw_rows": 9001468,
+  "unique_track_ids": 69452,
+  "utc_first": "2025-06-01T00:00:00.083000+00:00",
+  "utc_last": "2025-06-02T00:00:12.977000+00:00",
+  "rows_each_utc_hour": [
+    83278,
+    71132,
+    54814,
+    78431,
+    114523,
+    165877,
+    302806,
+    468281,
+    577648,
+    604403,
+    646153,
+    611280,
+    696111,
+    619383,
+    617893,
+    698291,
+    665929,
+    565174,
+    480840,
+    356271,
+    268773,
+    152305,
+    65523,
+    36349
+  ],
+  "row_classes": {
+    "vehicle": 6478404,
+    "pedestrian": 1319529,
+    "two-wheeler": 688233,
+    "misc": 515302
+  },
+  "row_tracking_statuses": {
+    "TRACKING": 8054627,
+    "DRIFTING": 497390,
+    "VALIDATING": 247682,
+    "INVALIDATING": 201769
+  },
+  "vehicle_TRACKING_ids_touching_each_zone": {
+    "east_in": 2377,
+    "east_out": 7278,
+    "north_in": 4796,
+    "north_out": 6388,
+    "south_in": 1257,
+    "south_out": 1795,
+    "west_in": 8490,
+    "west_out": 4450
+  },
+  "vehicle_TRACKING_id_approach_exit_matrix": {
+    "east_in": {
+      "east_out": 1,
+      "north_out": 680,
+      "south_out": 110,
+      "west_out": 1386
+    },
+    "north_in": {
+      "east_out": 2850,
+      "north_out": 3,
+      "south_out": 977,
+      "west_out": 3
+    },
+    "south_in": {
+      "east_out": 15,
+      "north_out": 1098,
+      "south_out": 2,
+      "west_out": 79
+    },
+    "west_in": {
+      "east_out": 4371,
+      "north_out": 3348,
+      "south_out": 151,
+      "west_out": 3
+    }
+  },
+  "complete_pair_track_ids": 15077,
+  "example_objects_rows": 8133,
+  "raw_ids_not_in_objects": 61688,
+  "objects_labels_counts": "movement_category     conflict_leg  turning_movement\npedestrian_crossing   east          NaN                  561\n                      north         NaN                  503\n                      south         NaN                  417\n                      west          NaN                  363\ntwo-wheeler_straight  east          straight             185\n                      west          straight             260\nvehicle_straight      north         straight             983\n                      south         straight            1099\nvehicle_turn          east          right                684\n                      north         left                2856\n                      south         left                  73\n                      west          right                149",
+  "sample_signal_rows": 65419,
+  "sample_signal_groups": 25,
+  "sample_signal_states": {
+    "green": 24365,
+    "red": 23633,
+    "red-yellow": 9305,
+    "yellow": 7150,
+    "unknown": 966
+  },
+  "method_notes": "Point-in-polygon on TRACKING vehicle rows; earliest touched in-zone and latest out-zone after in-time. Track IDs can fragment and classification varies. This verifies four-arm coverage, not ground-truth count accuracy or all 12 permitted movements."
+}

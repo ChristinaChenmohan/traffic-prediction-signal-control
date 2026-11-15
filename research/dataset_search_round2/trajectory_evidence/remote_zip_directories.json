@@ -1,0 +1,1427 @@
+{
+  "examples.zip": [
+    {
+      "name": "00_load_and_inspect.py",
+      "size": 4712,
+      "compressed": 1549,
+      "offset": 0,
+      "method": 8
+    },
+    {
+      "name": "01_visualise_a_random_interaction.py",
+      "size": 12430,
+      "compressed": 3594,
+      "offset": 1601,
+      "method": 8
+    },
+    {
+      "name": "objects/",
+      "size": 0,
+      "compressed": 0,
+      "offset": 5261,
+      "method": 0
+    },
+    {
+      "name": "objects/objects.csv.gz",
+      "size": 82950,
+      "compressed": 82950,
+      "offset": 5299,
+      "method": 0
+    },
+    {
+      "name": "pet_events/",
+      "size": 0,
+      "compressed": 0,
+      "offset": 88301,
+      "method": 0
+    },
+    {
+      "name": "pet_events/pet_events.csv.gz",
+      "size": 70634,
+      "compressed": 70634,
+      "offset": 88342,
+      "method": 0
+    },
+    {
+      "name": "random_interaction.html",
+      "size": 4846507,
+      "compressed": 1420030,
+      "offset": 159034,
+      "method": 8
+    },
+    {
+      "name": "README.md",
+      "size": 3623,
+      "compressed": 1562,
+      "offset": 1579117,
+      "method": 8
+    },
+    {
+      "name": "scenarios/",
+      "size": 0,
+      "compressed": 0,
+      "offset": 1580718,
+      "method": 0
+    },
+    {
+      "name": "scenarios/scenarios.csv",
+      "size": 1161,
+      "compressed": 294,
+      "offset": 1580758,
+      "method": 8
+    },
+    {
+      "name": "signals/",
+      "size": 0,
+      "compressed": 0,
+      "offset": 1581105,
+      "method": 0
+    },
+    {
+      "name": "signals/scenario_signal_mapping.csv.gz",
+      "size": 147,
+      "compressed": 147,
+      "offset": 1581143,
+      "method": 0
+    },
+    {
+      "name": "signals/signal_locations.csv.gz",
+      "size": 305,
+      "compressed": 305,
+      "offset": 1581358,
+      "method": 0
+    },
+    {
+      "name": "signals/signal_states.csv.gz",
+      "size": 459088,
+      "compressed": 419101,
+      "offset": 1581724,
+      "method": 8
+    },
+    {
+      "name": "tracks/",
+      "size": 0,
+      "compressed": 0,
+      "offset": 2000883,
+      "method": 0
+    },
+    {
+      "name": "tracks/tracks_2025-06-01.csv.gz",
+      "size": 148664568,
+      "compressed": 148664568,
+      "offset": 2000920,
+      "method": 0
+    }
+  ],
+  "objects.zip": [
+    {
+      "name": "objects.csv.gz",
+      "size": 23432198,
+      "compressed": 23432198,
+      "offset": 0,
+      "method": 0
+    }
+  ],
+  "signals.zip": [
+    {
+      "name": "scenario_signal_mapping.csv.gz",
+      "size": 147,
+      "compressed": 147,
+      "offset": 0,
+      "method": 0
+    },
+    {
+      "name": "signal_locations.csv.gz",
+      "size": 305,
+      "compressed": 305,
+      "offset": 207,
+      "method": 0
+    },
+    {
+      "name": "signal_states.csv.gz",
+      "size": 78016185,
+      "compressed": 72353362,
+      "offset": 565,
+      "method": 8
+    }
+  ],
+  "tracks_2025_01.zip": [
+    {
+      "name": "tracks_2025-01-01.csv.gz",
+      "size": 120295455,
+      "compressed": 120295455,
+      "offset": 0,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-02.csv.gz",
+      "size": 208577170,
+      "compressed": 208577170,
+      "offset": 120295509,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-03.csv.gz",
+      "size": 216936418,
+      "compressed": 216936418,
+      "offset": 328872733,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-04.csv.gz",
+      "size": 186355636,
+      "compressed": 186355636,
+      "offset": 545809205,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-05.csv.gz",
+      "size": 115932538,
+      "compressed": 115932538,
+      "offset": 732164895,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-06.csv.gz",
+      "size": 121317814,
+      "compressed": 121317814,
+      "offset": 848097487,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-07.csv.gz",
+      "size": 232429572,
+      "compressed": 232429572,
+      "offset": 969415355,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-08.csv.gz",
+      "size": 236873606,
+      "compressed": 236873606,
+      "offset": 1201844981,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-09.csv.gz",
+      "size": 243379347,
+      "compressed": 243379347,
+      "offset": 1438718641,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-10.csv.gz",
+      "size": 245719885,
+      "compressed": 245719885,
+      "offset": 1682098042,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-11.csv.gz",
+      "size": 179347517,
+      "compressed": 179347517,
+      "offset": 1927817981,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-12.csv.gz",
+      "size": 120238773,
+      "compressed": 120238773,
+      "offset": 2107165552,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-13.csv.gz",
+      "size": 239004539,
+      "compressed": 239004539,
+      "offset": 2227404379,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-14.csv.gz",
+      "size": 247188535,
+      "compressed": 247188535,
+      "offset": 2466408972,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-15.csv.gz",
+      "size": 236265036,
+      "compressed": 236265036,
+      "offset": 2713597561,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-16.csv.gz",
+      "size": 243323479,
+      "compressed": 243323479,
+      "offset": 2949862651,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-17.csv.gz",
+      "size": 243197463,
+      "compressed": 243197463,
+      "offset": 3193186184,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-18.csv.gz",
+      "size": 195753585,
+      "compressed": 195753585,
+      "offset": 3436383701,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-19.csv.gz",
+      "size": 134472744,
+      "compressed": 134472744,
+      "offset": 3632137340,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-20.csv.gz",
+      "size": 245955975,
+      "compressed": 245955975,
+      "offset": 3766610138,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-21.csv.gz",
+      "size": 251049131,
+      "compressed": 251049131,
+      "offset": 4012566167,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-22.csv.gz",
+      "size": 251305390,
+      "compressed": 251305390,
+      "offset": 4263615352,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-23.csv.gz",
+      "size": 240928185,
+      "compressed": 240928185,
+      "offset": 4514920796,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-24.csv.gz",
+      "size": 257263528,
+      "compressed": 257263528,
+      "offset": 4755849035,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-25.csv.gz",
+      "size": 196523396,
+      "compressed": 196523396,
+      "offset": 5013112617,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-26.csv.gz",
+      "size": 124798289,
+      "compressed": 124798289,
+      "offset": 5209636067,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-27.csv.gz",
+      "size": 248887528,
+      "compressed": 248887528,
+      "offset": 5334434410,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-28.csv.gz",
+      "size": 232827865,
+      "compressed": 232827865,
+      "offset": 5583321992,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-29.csv.gz",
+      "size": 243211282,
+      "compressed": 243211282,
+      "offset": 5816149911,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-30.csv.gz",
+      "size": 252492436,
+      "compressed": 252492436,
+      "offset": 6059361247,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-01-31.csv.gz",
+      "size": 251027140,
+      "compressed": 251027140,
+      "offset": 6311853737,
+      "method": 0
+    }
+  ],
+  "tracks_2025_02.zip": [
+    {
+      "name": "tracks_2025-02-01.csv.gz",
+      "size": 203040089,
+      "compressed": 203040089,
+      "offset": 0,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-02.csv.gz",
+      "size": 136207552,
+      "compressed": 136207552,
+      "offset": 203040143,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-03.csv.gz",
+      "size": 241235930,
+      "compressed": 241235930,
+      "offset": 339247749,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-04.csv.gz",
+      "size": 255096981,
+      "compressed": 255096981,
+      "offset": 580483733,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-05.csv.gz",
+      "size": 268001403,
+      "compressed": 268001403,
+      "offset": 835580768,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-06.csv.gz",
+      "size": 246300303,
+      "compressed": 246300303,
+      "offset": 1103582225,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-07.csv.gz",
+      "size": 261968145,
+      "compressed": 261968145,
+      "offset": 1349882582,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-08.csv.gz",
+      "size": 200389509,
+      "compressed": 200389509,
+      "offset": 1611850781,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-09.csv.gz",
+      "size": 130541237,
+      "compressed": 130541237,
+      "offset": 1812240344,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-10.csv.gz",
+      "size": 232670639,
+      "compressed": 232670639,
+      "offset": 1942781635,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-11.csv.gz",
+      "size": 230000867,
+      "compressed": 230000867,
+      "offset": 2175452328,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-12.csv.gz",
+      "size": 218734557,
+      "compressed": 218734557,
+      "offset": 2405453249,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-13.csv.gz",
+      "size": 224458827,
+      "compressed": 224458827,
+      "offset": 2624187860,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-14.csv.gz",
+      "size": 229691644,
+      "compressed": 229691644,
+      "offset": 2848646741,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-15.csv.gz",
+      "size": 184762418,
+      "compressed": 184762418,
+      "offset": 3078338439,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-16.csv.gz",
+      "size": 127629547,
+      "compressed": 127629547,
+      "offset": 3263100911,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-17.csv.gz",
+      "size": 244700953,
+      "compressed": 244700953,
+      "offset": 3390730512,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-18.csv.gz",
+      "size": 240961206,
+      "compressed": 240961206,
+      "offset": 3635431519,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-19.csv.gz",
+      "size": 254627256,
+      "compressed": 254627256,
+      "offset": 3876392779,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-20.csv.gz",
+      "size": 261172196,
+      "compressed": 261172196,
+      "offset": 4131020089,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-21.csv.gz",
+      "size": 271834565,
+      "compressed": 271834565,
+      "offset": 4392192339,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-22.csv.gz",
+      "size": 210022797,
+      "compressed": 210022797,
+      "offset": 4664026958,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-23.csv.gz",
+      "size": 125293910,
+      "compressed": 125293910,
+      "offset": 4874049809,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-24.csv.gz",
+      "size": 249152529,
+      "compressed": 249152529,
+      "offset": 4999343773,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-25.csv.gz",
+      "size": 251554510,
+      "compressed": 251554510,
+      "offset": 5248496356,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-26.csv.gz",
+      "size": 242735081,
+      "compressed": 242735081,
+      "offset": 5500050920,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-27.csv.gz",
+      "size": 248176719,
+      "compressed": 248176719,
+      "offset": 5742786055,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-02-28.csv.gz",
+      "size": 270499679,
+      "compressed": 270499679,
+      "offset": 5990962828,
+      "method": 0
+    }
+  ],
+  "tracks_2025_03.zip": [
+    {
+      "name": "tracks_2025-03-01.csv.gz",
+      "size": 196952102,
+      "compressed": 196952102,
+      "offset": 0,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-02.csv.gz",
+      "size": 147655951,
+      "compressed": 147655951,
+      "offset": 196952156,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-03.csv.gz",
+      "size": 269213713,
+      "compressed": 269213713,
+      "offset": 344608161,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-04.csv.gz",
+      "size": 259241061,
+      "compressed": 259241061,
+      "offset": 613821928,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-05.csv.gz",
+      "size": 266125753,
+      "compressed": 266125753,
+      "offset": 873063043,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-06.csv.gz",
+      "size": 274208312,
+      "compressed": 274208312,
+      "offset": 1139188850,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-07.csv.gz",
+      "size": 284064183,
+      "compressed": 284064183,
+      "offset": 1413397216,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-08.csv.gz",
+      "size": 221824886,
+      "compressed": 221824886,
+      "offset": 1697461453,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-09.csv.gz",
+      "size": 152077094,
+      "compressed": 152077094,
+      "offset": 1919286393,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-10.csv.gz",
+      "size": 249921868,
+      "compressed": 249921868,
+      "offset": 2071363541,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-11.csv.gz",
+      "size": 261930404,
+      "compressed": 261930404,
+      "offset": 2321285463,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-12.csv.gz",
+      "size": 257489731,
+      "compressed": 257489731,
+      "offset": 2583215921,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-13.csv.gz",
+      "size": 242435265,
+      "compressed": 242435265,
+      "offset": 2840705706,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-14.csv.gz",
+      "size": 256605138,
+      "compressed": 256605138,
+      "offset": 3083141025,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-15.csv.gz",
+      "size": 181367186,
+      "compressed": 181367186,
+      "offset": 3339746217,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-16.csv.gz",
+      "size": 126992258,
+      "compressed": 126992258,
+      "offset": 3521113457,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-17.csv.gz",
+      "size": 238480059,
+      "compressed": 238480059,
+      "offset": 3648105769,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-18.csv.gz",
+      "size": 267950714,
+      "compressed": 267950714,
+      "offset": 3886585882,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-19.csv.gz",
+      "size": 265725616,
+      "compressed": 265725616,
+      "offset": 4154536650,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-20.csv.gz",
+      "size": 269224099,
+      "compressed": 269224099,
+      "offset": 4420262320,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-21.csv.gz",
+      "size": 275307091,
+      "compressed": 275307091,
+      "offset": 4689486473,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-22.csv.gz",
+      "size": 209907437,
+      "compressed": 209907437,
+      "offset": 4964793618,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-23.csv.gz",
+      "size": 143827688,
+      "compressed": 143827688,
+      "offset": 5174701109,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-24.csv.gz",
+      "size": 254434129,
+      "compressed": 254434129,
+      "offset": 5318528851,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-25.csv.gz",
+      "size": 257222135,
+      "compressed": 257222135,
+      "offset": 5572963034,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-26.csv.gz",
+      "size": 257763820,
+      "compressed": 257763820,
+      "offset": 5830185223,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-27.csv.gz",
+      "size": 255571035,
+      "compressed": 255571035,
+      "offset": 6087949097,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-28.csv.gz",
+      "size": 276602860,
+      "compressed": 276602860,
+      "offset": 6343520186,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-29.csv.gz",
+      "size": 184112930,
+      "compressed": 184112930,
+      "offset": 6620123100,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-30.csv.gz",
+      "size": 136425934,
+      "compressed": 136425934,
+      "offset": 6804236084,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-03-31.csv.gz",
+      "size": 237551778,
+      "compressed": 237551778,
+      "offset": 6940662072,
+      "method": 0
+    }
+  ],
+  "tracks_2025_04.zip": [
+    {
+      "name": "tracks_2025-04-01.csv.gz",
+      "size": 257340633,
+      "compressed": 257340633,
+      "offset": 0,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-02.csv.gz",
+      "size": 269224252,
+      "compressed": 269224252,
+      "offset": 257340687,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-03.csv.gz",
+      "size": 272654853,
+      "compressed": 272654853,
+      "offset": 526564993,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-04.csv.gz",
+      "size": 284510089,
+      "compressed": 284510089,
+      "offset": 799219900,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-05.csv.gz",
+      "size": 220485712,
+      "compressed": 220485712,
+      "offset": 1083730043,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-06.csv.gz",
+      "size": 147349254,
+      "compressed": 147349254,
+      "offset": 1304215809,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-07.csv.gz",
+      "size": 270395007,
+      "compressed": 270395007,
+      "offset": 1451565117,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-08.csv.gz",
+      "size": 276048845,
+      "compressed": 276048845,
+      "offset": 1721960178,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-09.csv.gz",
+      "size": 271015308,
+      "compressed": 271015308,
+      "offset": 1998009077,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-10.csv.gz",
+      "size": 279307169,
+      "compressed": 279307169,
+      "offset": 2269024439,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-11.csv.gz",
+      "size": 289035510,
+      "compressed": 289035510,
+      "offset": 2548331662,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-12.csv.gz",
+      "size": 220896745,
+      "compressed": 220896745,
+      "offset": 2837367226,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-13.csv.gz",
+      "size": 141600713,
+      "compressed": 141600713,
+      "offset": 3058264025,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-14.csv.gz",
+      "size": 254084389,
+      "compressed": 254084389,
+      "offset": 3199864792,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-15.csv.gz",
+      "size": 256999280,
+      "compressed": 256999280,
+      "offset": 3453949235,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-16.csv.gz",
+      "size": 262153390,
+      "compressed": 262153390,
+      "offset": 3710948569,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-17.csv.gz",
+      "size": 270271177,
+      "compressed": 270271177,
+      "offset": 3973102013,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-18.csv.gz",
+      "size": 244290095,
+      "compressed": 244290095,
+      "offset": 4243373244,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-19.csv.gz",
+      "size": 214912945,
+      "compressed": 214912945,
+      "offset": 4487663393,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-20.csv.gz",
+      "size": 148202275,
+      "compressed": 148202275,
+      "offset": 4702576392,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-21.csv.gz",
+      "size": 142853218,
+      "compressed": 142853218,
+      "offset": 4850778721,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-22.csv.gz",
+      "size": 265139550,
+      "compressed": 265139550,
+      "offset": 4993631993,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-23.csv.gz",
+      "size": 263396078,
+      "compressed": 263396078,
+      "offset": 5258771597,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-24.csv.gz",
+      "size": 256694165,
+      "compressed": 256694165,
+      "offset": 5522167729,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-25.csv.gz",
+      "size": 259883481,
+      "compressed": 259883481,
+      "offset": 5778861948,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-26.csv.gz",
+      "size": 205447448,
+      "compressed": 205447448,
+      "offset": 6038745483,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-27.csv.gz",
+      "size": 155958653,
+      "compressed": 155958653,
+      "offset": 6244192985,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-28.csv.gz",
+      "size": 276637038,
+      "compressed": 276637038,
+      "offset": 6400151692,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-29.csv.gz",
+      "size": 278538097,
+      "compressed": 278538097,
+      "offset": 6676788784,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-04-30.csv.gz",
+      "size": 313362377,
+      "compressed": 313362377,
+      "offset": 6955326935,
+      "method": 0
+    }
+  ],
+  "tracks_2025_05.zip": [
+    {
+      "name": "tracks_2025-05-01.csv.gz",
+      "size": 159547296,
+      "compressed": 159547296,
+      "offset": 0,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-02.csv.gz",
+      "size": 272211163,
+      "compressed": 272211163,
+      "offset": 159547350,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-03.csv.gz",
+      "size": 214942545,
+      "compressed": 214942545,
+      "offset": 431758567,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-04.csv.gz",
+      "size": 125772895,
+      "compressed": 125772895,
+      "offset": 646701166,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-05.csv.gz",
+      "size": 257907644,
+      "compressed": 257907644,
+      "offset": 772474115,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-06.csv.gz",
+      "size": 262714216,
+      "compressed": 262714216,
+      "offset": 1030381813,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-07.csv.gz",
+      "size": 266298049,
+      "compressed": 266298049,
+      "offset": 1293096083,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-08.csv.gz",
+      "size": 264183149,
+      "compressed": 264183149,
+      "offset": 1559394186,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-09.csv.gz",
+      "size": 273404442,
+      "compressed": 273404442,
+      "offset": 1823577389,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-10.csv.gz",
+      "size": 231740647,
+      "compressed": 231740647,
+      "offset": 2096981885,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-11.csv.gz",
+      "size": 166053631,
+      "compressed": 166053631,
+      "offset": 2328722586,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-12.csv.gz",
+      "size": 273074010,
+      "compressed": 273074010,
+      "offset": 2494776271,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-13.csv.gz",
+      "size": 273980377,
+      "compressed": 273980377,
+      "offset": 2767850335,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-14.csv.gz",
+      "size": 275289272,
+      "compressed": 275289272,
+      "offset": 3041830766,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-15.csv.gz",
+      "size": 263115605,
+      "compressed": 263115605,
+      "offset": 3317120092,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-16.csv.gz",
+      "size": 268123216,
+      "compressed": 268123216,
+      "offset": 3580235751,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-17.csv.gz",
+      "size": 214019484,
+      "compressed": 214019484,
+      "offset": 3848359021,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-18.csv.gz",
+      "size": 163934605,
+      "compressed": 163934605,
+      "offset": 4062378559,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-19.csv.gz",
+      "size": 267199258,
+      "compressed": 267199258,
+      "offset": 4226313218,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-20.csv.gz",
+      "size": 266863110,
+      "compressed": 266863110,
+      "offset": 4493512530,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-21.csv.gz",
+      "size": 264581387,
+      "compressed": 264581387,
+      "offset": 4760375694,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-22.csv.gz",
+      "size": 245444469,
+      "compressed": 245444469,
+      "offset": 5024957135,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-23.csv.gz",
+      "size": 263731156,
+      "compressed": 263731156,
+      "offset": 5270401658,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-24.csv.gz",
+      "size": 206240606,
+      "compressed": 206240606,
+      "offset": 5534132868,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-25.csv.gz",
+      "size": 123055961,
+      "compressed": 123055961,
+      "offset": 5740373528,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-26.csv.gz",
+      "size": 258028959,
+      "compressed": 258028959,
+      "offset": 5863429543,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-27.csv.gz",
+      "size": 263546516,
+      "compressed": 263546516,
+      "offset": 6121458556,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-28.csv.gz",
+      "size": 280865752,
+      "compressed": 280865752,
+      "offset": 6385005126,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-29.csv.gz",
+      "size": 137639474,
+      "compressed": 137639474,
+      "offset": 6665870932,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-30.csv.gz",
+      "size": 262658488,
+      "compressed": 262658488,
+      "offset": 6803510460,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-05-31.csv.gz",
+      "size": 211075995,
+      "compressed": 211075995,
+      "offset": 7066169002,
+      "method": 0
+    }
+  ],
+  "tracks_2025_06.zip": [
+    {
+      "name": "tracks_2025-06-01.csv.gz",
+      "size": 148664568,
+      "compressed": 148664568,
+      "offset": 0,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-02.csv.gz",
+      "size": 260645986,
+      "compressed": 260645986,
+      "offset": 148664622,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-03.csv.gz",
+      "size": 266692106,
+      "compressed": 266692106,
+      "offset": 409310662,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-04.csv.gz",
+      "size": 276389202,
+      "compressed": 276389202,
+      "offset": 676002822,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-05.csv.gz",
+      "size": 278308003,
+      "compressed": 278308003,
+      "offset": 952392078,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-06.csv.gz",
+      "size": 281522465,
+      "compressed": 281522465,
+      "offset": 1230700135,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-07.csv.gz",
+      "size": 243166797,
+      "compressed": 243166797,
+      "offset": 1512222654,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-08.csv.gz",
+      "size": 145380929,
+      "compressed": 145380929,
+      "offset": 1755389505,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-09.csv.gz",
+      "size": 160792636,
+      "compressed": 160792636,
+      "offset": 1900770488,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-10.csv.gz",
+      "size": 286971640,
+      "compressed": 286971640,
+      "offset": 2061563178,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-11.csv.gz",
+      "size": 282158600,
+      "compressed": 282158600,
+      "offset": 2348534872,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-12.csv.gz",
+      "size": 283876436,
+      "compressed": 283876436,
+      "offset": 2630693526,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-13.csv.gz",
+      "size": 290437622,
+      "compressed": 290437622,
+      "offset": 2914570016,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-14.csv.gz",
+      "size": 231828887,
+      "compressed": 231828887,
+      "offset": 3205007692,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-15.csv.gz",
+      "size": 146331696,
+      "compressed": 146331696,
+      "offset": 3436836633,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-16.csv.gz",
+      "size": 276476310,
+      "compressed": 276476310,
+      "offset": 3583168383,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-17.csv.gz",
+      "size": 286106698,
+      "compressed": 286106698,
+      "offset": 3859644747,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-18.csv.gz",
+      "size": 303313947,
+      "compressed": 303313947,
+      "offset": 4145751499,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-19.csv.gz",
+      "size": 165036085,
+      "compressed": 165036085,
+      "offset": 4449065500,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-20.csv.gz",
+      "size": 257866569,
+      "compressed": 257866569,
+      "offset": 4614101639,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-21.csv.gz",
+      "size": 206414088,
+      "compressed": 206414088,
+      "offset": 4871968262,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-22.csv.gz",
+      "size": 147608534,
+      "compressed": 147608534,
+      "offset": 5078382404,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-23.csv.gz",
+      "size": 270678357,
+      "compressed": 270678357,
+      "offset": 5225990992,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-24.csv.gz",
+      "size": 278252768,
+      "compressed": 278252768,
+      "offset": 5496669403,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-25.csv.gz",
+      "size": 270535906,
+      "compressed": 270535906,
+      "offset": 5774922225,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-26.csv.gz",
+      "size": 263761120,
+      "compressed": 263761120,
+      "offset": 6045458185,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-27.csv.gz",
+      "size": 311146394,
+      "compressed": 311146394,
+      "offset": 6309219359,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-28.csv.gz",
+      "size": 261589577,
+      "compressed": 261589577,
+      "offset": 6620365807,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-29.csv.gz",
+      "size": 192653471,
+      "compressed": 192653471,
+      "offset": 6881955438,
+      "method": 0
+    },
+    {
+      "name": "tracks_2025-06-30.csv.gz",
+      "size": 291112059,
+      "compressed": 291112059,
+      "offset": 7074608963,
+      "method": 0
+    }
+  ]
+}

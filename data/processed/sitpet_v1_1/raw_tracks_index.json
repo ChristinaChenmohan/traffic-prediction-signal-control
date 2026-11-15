@@ -1,0 +1,1450 @@
+[
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-01",
+    "name": "tracks_2025-01-01.csv.gz",
+    "sha256": "c208e09f5beeade5c2f1f187d05fe89304b02d114fa3d13d6ac693f5e493d4ad",
+    "size_bytes": 120295455,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-02",
+    "name": "tracks_2025-01-02.csv.gz",
+    "sha256": "cfd0fe4db5aab006e707f79275836655e5bf6307b44fa767ba66c741e23f640b",
+    "size_bytes": 208577170,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-03",
+    "name": "tracks_2025-01-03.csv.gz",
+    "sha256": "d7e5f3e0799655045f6e1f56c6a47dcb61733de5e5632c113a44287162821312",
+    "size_bytes": 216936418,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-04",
+    "name": "tracks_2025-01-04.csv.gz",
+    "sha256": "497f89adaf5f3d7e2a168636e3d0c6968f9a7253f09fc5d85841627a28c88f1d",
+    "size_bytes": 186355636,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-05",
+    "name": "tracks_2025-01-05.csv.gz",
+    "sha256": "2c88e0ae591ec367517e4854baa4ec164ee78977af6956631fb8129d36e8d0b0",
+    "size_bytes": 115932538,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-06",
+    "name": "tracks_2025-01-06.csv.gz",
+    "sha256": "1f2468b74d2b8f81b0bad238eac337babd7bd6fae558a8c5914fdbf1559649a9",
+    "size_bytes": 121317814,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-07",
+    "name": "tracks_2025-01-07.csv.gz",
+    "sha256": "0e322fd37a7097cda1e140c339337cea98af97c892d75dfdd5755fb7324d586a",
+    "size_bytes": 232429572,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-08",
+    "name": "tracks_2025-01-08.csv.gz",
+    "sha256": "910450f3a46daab12a478dd2fd487fabd4161db9998ca2b92fb90b371b8e43c6",
+    "size_bytes": 236873606,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-09",
+    "name": "tracks_2025-01-09.csv.gz",
+    "sha256": "71ae417fd2ecc2550307f8b15a4825b1aeb67609dcc58776c23a0afa89f0ae60",
+    "size_bytes": 243379347,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-10",
+    "name": "tracks_2025-01-10.csv.gz",
+    "sha256": "614cc18a0855b4a8f02b169424adacc893a312fda9712552eb088ab1712c1ca5",
+    "size_bytes": 245719885,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-11",
+    "name": "tracks_2025-01-11.csv.gz",
+    "sha256": "4ceea0f6c00a7ecd57c256f731ded5a5784ce4fa8708d9b3007caca9f0dc3127",
+    "size_bytes": 179347517,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-12",
+    "name": "tracks_2025-01-12.csv.gz",
+    "sha256": "9aeeb10e6c37d4b2afde9d407fa61052d1b854abb48e9a0bec3344ca22f8a3c6",
+    "size_bytes": 120238773,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-13",
+    "name": "tracks_2025-01-13.csv.gz",
+    "sha256": "3ce1466e589c6df1a1f998f4341baa867bdc08ef1c075bdf1f73f20ac5332f18",
+    "size_bytes": 239004539,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-14",
+    "name": "tracks_2025-01-14.csv.gz",
+    "sha256": "f20ca68db28eb2382abbbe686d7797977a8a37bb70f9d0d679a6a0659cc387ac",
+    "size_bytes": 247188535,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-15",
+    "name": "tracks_2025-01-15.csv.gz",
+    "sha256": "7149c18eb94d044320abc3ade6b790b429c083ef4d4d601bfa5135f5ddf94ef0",
+    "size_bytes": 236265036,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-16",
+    "name": "tracks_2025-01-16.csv.gz",
+    "sha256": "23440f2b0986dc368aa447cd252dfd153b7e64f145cd57a68ec48e55400d2676",
+    "size_bytes": 243323479,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-17",
+    "name": "tracks_2025-01-17.csv.gz",
+    "sha256": "5da5d34cfe75675c909487de10bdc8b64efc602d8d952b22e99dc429c4e77f1e",
+    "size_bytes": 243197463,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-18",
+    "name": "tracks_2025-01-18.csv.gz",
+    "sha256": "3ab6804b2a2b54c6312dccb7ac6d9535b620098e3ab21af2f7b8eeb81891a40d",
+    "size_bytes": 195753585,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-19",
+    "name": "tracks_2025-01-19.csv.gz",
+    "sha256": "aa35d44b60e06605905cb5c63d326946516ceddfeec1d89e68de1e503e607620",
+    "size_bytes": 134472744,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-20",
+    "name": "tracks_2025-01-20.csv.gz",
+    "sha256": "2ea490a8edc08560649119b8eeb895aa308b346c3e92a58f4c7aab5a3718ad61",
+    "size_bytes": 245955975,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-21",
+    "name": "tracks_2025-01-21.csv.gz",
+    "sha256": "7bf329eb4ed9fa5ed35eb8b473e7f4247304322ce354099f72c3ba26cac232e7",
+    "size_bytes": 251049131,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-22",
+    "name": "tracks_2025-01-22.csv.gz",
+    "sha256": "4398f68574ad83461805edf9eb8aa9d811082d917bf451666eb462177f342444",
+    "size_bytes": 251305390,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-23",
+    "name": "tracks_2025-01-23.csv.gz",
+    "sha256": "55501b15d8a93140e4c33118e6806956792166e3388778eb5e6ce3e41aa47b87",
+    "size_bytes": 240928185,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-24",
+    "name": "tracks_2025-01-24.csv.gz",
+    "sha256": "6b5cebcf4b17f3636b9bc808bdf8f8b43be56d3d0ec1ea3051726769eff4fc0a",
+    "size_bytes": 257263528,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-25",
+    "name": "tracks_2025-01-25.csv.gz",
+    "sha256": "1f632fde673ff88210693665130753ce8ea4aee55bf04b86c664b11c0d34f258",
+    "size_bytes": 196523396,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-26",
+    "name": "tracks_2025-01-26.csv.gz",
+    "sha256": "a319fd8ba2d5872e644fc73a06c8c03226f767d3aa481a1ea7ce55de6a79d088",
+    "size_bytes": 124798289,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-27",
+    "name": "tracks_2025-01-27.csv.gz",
+    "sha256": "9be8287301a091be351517c8db61750cda47878f13e89b947ced9e19cee88f8d",
+    "size_bytes": 248887528,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-28",
+    "name": "tracks_2025-01-28.csv.gz",
+    "sha256": "7c2afddd83faf1a7cbb681cb3a2cf5de1de7e8ef34acd89c46cba23beb26c386",
+    "size_bytes": 232827865,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-29",
+    "name": "tracks_2025-01-29.csv.gz",
+    "sha256": "972a642f0f890c26e37a7f3568b78ce58707d6955d6f7a42d92ba4493a0a6480",
+    "size_bytes": 243211282,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-30",
+    "name": "tracks_2025-01-30.csv.gz",
+    "sha256": "3dc11f6f85468a9e42465760df2989534a30455a53f2eb0a265b3cf1a68636b2",
+    "size_bytes": 252492436,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_01.zip",
+    "date_utc": "2025-01-31",
+    "name": "tracks_2025-01-31.csv.gz",
+    "sha256": "5d36e418a37ac76838f62851ad0f8bb63bae55f7340665411b9809050a9035fe",
+    "size_bytes": 251027140,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_01.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-01",
+    "name": "tracks_2025-02-01.csv.gz",
+    "sha256": "fd20059797a148120d23bfb47ec3b534043b4b00a91b79454ea80fc7749b088b",
+    "size_bytes": 203040089,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-02",
+    "name": "tracks_2025-02-02.csv.gz",
+    "sha256": "ee677efeb2e13e03595e6dd832ad39e586b82cd80151a152412430846c9f53cf",
+    "size_bytes": 136207552,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-03",
+    "name": "tracks_2025-02-03.csv.gz",
+    "sha256": "932cfac6b46b45584acd419b8d28bf5ab16f449eccf3058396b9632571b9a3cf",
+    "size_bytes": 241235930,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-04",
+    "name": "tracks_2025-02-04.csv.gz",
+    "sha256": "7b5ad9c3309507ea7e378014eea7e2679e88cd1decf63c54b1f24bede4b3b98a",
+    "size_bytes": 255096981,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-05",
+    "name": "tracks_2025-02-05.csv.gz",
+    "sha256": "e87f5a790703b481f3abd8afe16ae5aac9a9c2dcf0034761e50ca7c4c145d1f4",
+    "size_bytes": 268001403,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-06",
+    "name": "tracks_2025-02-06.csv.gz",
+    "sha256": "013f1f134d05d88a7f2fdba3416df1323361d8304cea7500a277231eacb37f58",
+    "size_bytes": 246300303,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-07",
+    "name": "tracks_2025-02-07.csv.gz",
+    "sha256": "9938f84ac855d253a00382f1350f3c42ae62e58a25873892f5d464daae204bd0",
+    "size_bytes": 261968145,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-08",
+    "name": "tracks_2025-02-08.csv.gz",
+    "sha256": "8e7227361178856e40366a9d38fffdf0b6d6ecff4224d86459e3530cb640cb4c",
+    "size_bytes": 200389509,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-09",
+    "name": "tracks_2025-02-09.csv.gz",
+    "sha256": "68f735236c06536a8652544fbd6c829cade0116912b463e174efd3d1facd7229",
+    "size_bytes": 130541237,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-10",
+    "name": "tracks_2025-02-10.csv.gz",
+    "sha256": "7ccb72265cd8673cb59d82d98f1ef48121607071221f3b88308bbe514c1ce68b",
+    "size_bytes": 232670639,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-11",
+    "name": "tracks_2025-02-11.csv.gz",
+    "sha256": "0724461f94afbd766e73dc2113560f3f77dd8bcd0cb7f7a1f647bb413c06bb84",
+    "size_bytes": 230000867,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-12",
+    "name": "tracks_2025-02-12.csv.gz",
+    "sha256": "506cac3c8b8b7f76d828c689cc49abe8243ab37a91a639a46b35a371dee96349",
+    "size_bytes": 218734557,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-13",
+    "name": "tracks_2025-02-13.csv.gz",
+    "sha256": "06eaf491f90dafdb548f2e4b254bfed46e71b316d375a930aaef48b976986539",
+    "size_bytes": 224458827,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-14",
+    "name": "tracks_2025-02-14.csv.gz",
+    "sha256": "a8aa9f2b64dbfd69d5d32613b96a52f5ac211f37aec8200a89261172dbd84802",
+    "size_bytes": 229691644,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-15",
+    "name": "tracks_2025-02-15.csv.gz",
+    "sha256": "256800ea841c90e346887dca933ff57722e8168c9dc1a9c9fb8c831c6715afbb",
+    "size_bytes": 184762418,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-16",
+    "name": "tracks_2025-02-16.csv.gz",
+    "sha256": "45e9d6c71ca805e229c25a3355442239c7d8bc4719a6ece7c88e36260d1ccc44",
+    "size_bytes": 127629547,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-17",
+    "name": "tracks_2025-02-17.csv.gz",
+    "sha256": "75b339b955e265d7df136aab25d2c8b5ed00429a908234f3a6413f82f87df7b9",
+    "size_bytes": 244700953,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-18",
+    "name": "tracks_2025-02-18.csv.gz",
+    "sha256": "3d7d273d5f7d2b207049c15658e633efdb2be268f98ae8da6905a867a02c5ee4",
+    "size_bytes": 240961206,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-19",
+    "name": "tracks_2025-02-19.csv.gz",
+    "sha256": "63d3df3b0c5ebe6066f309b73b4e8a6c26326b6870b91f409dfab15e5b586ea6",
+    "size_bytes": 254627256,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-20",
+    "name": "tracks_2025-02-20.csv.gz",
+    "sha256": "dab1f9d4653682cdb2201b72f83a44ec19cc516134a40dd185ac540095beb787",
+    "size_bytes": 261172196,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-21",
+    "name": "tracks_2025-02-21.csv.gz",
+    "sha256": "d3633be31fd70ea00c6f6c95bd8ac9337c25ccf476804aa8dd577106c01aa1ce",
+    "size_bytes": 271834565,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-22",
+    "name": "tracks_2025-02-22.csv.gz",
+    "sha256": "f41333f10b78a003323a85a83ae8f36702fdb2ac1f43aea68c73fd7e152a3659",
+    "size_bytes": 210022797,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-23",
+    "name": "tracks_2025-02-23.csv.gz",
+    "sha256": "f4f4141b624a7f39efb68f45bae20e0180c689a64a18d1a06ab3b34cfd440a52",
+    "size_bytes": 125293910,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-24",
+    "name": "tracks_2025-02-24.csv.gz",
+    "sha256": "c374e9d530b77413a923ff8dc8c803d272d9ef35b3cb4cc3476fcb25f9f0b3ee",
+    "size_bytes": 249152529,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-25",
+    "name": "tracks_2025-02-25.csv.gz",
+    "sha256": "9a6c905310cedec29443f99903de96ecb8ea3f24104aac2f4c165cc0a8793388",
+    "size_bytes": 251554510,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-26",
+    "name": "tracks_2025-02-26.csv.gz",
+    "sha256": "cde5c3518f34a27a0897173a873e517621db6a3c0b6bad1e9e4e2386f945aec9",
+    "size_bytes": 242735081,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-27",
+    "name": "tracks_2025-02-27.csv.gz",
+    "sha256": "a1ed9dbca98f65125f3a472221492bc932de302f4a7a43461e213625c7fa8cd2",
+    "size_bytes": 248176719,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_02.zip",
+    "date_utc": "2025-02-28",
+    "name": "tracks_2025-02-28.csv.gz",
+    "sha256": "6c19835648d5dbcb1784d2b50474ed3aec93c377c79fa54788f6329c39f6d122",
+    "size_bytes": 270499679,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_02.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-01",
+    "name": "tracks_2025-03-01.csv.gz",
+    "sha256": "831feb801cf46e8477f1804e05d9b23671fa19d57e911dfe74ae9113cff90c0e",
+    "size_bytes": 196952102,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-02",
+    "name": "tracks_2025-03-02.csv.gz",
+    "sha256": "ba3a02013cd6dabbfc963a10f18118ae260f252a78c518ba110943c8c45b290b",
+    "size_bytes": 147655951,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-03",
+    "name": "tracks_2025-03-03.csv.gz",
+    "sha256": "e18cec4b95a984973b6f9a8ce1c3a93abd86e8d67357be773e82a02772b7a92c",
+    "size_bytes": 269213713,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-04",
+    "name": "tracks_2025-03-04.csv.gz",
+    "sha256": "e4fafaf031cd0784d78a07528978bd26e4338bc867a3eb433b1b041a71f0df06",
+    "size_bytes": 259241061,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-05",
+    "name": "tracks_2025-03-05.csv.gz",
+    "sha256": "36501ef854232416ff7feb0fb11b657934f5f242f819508c156e4af0b9a09f94",
+    "size_bytes": 266125753,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-06",
+    "name": "tracks_2025-03-06.csv.gz",
+    "sha256": "791ddf90a171e4f46e5796902a5678e55c084d882a074cbf3c69ca13f1aca270",
+    "size_bytes": 274208312,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-07",
+    "name": "tracks_2025-03-07.csv.gz",
+    "sha256": "9ba623dd7b5656caa812befac643326465f82d38f6948c2d48939166d2e5ecd0",
+    "size_bytes": 284064183,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-08",
+    "name": "tracks_2025-03-08.csv.gz",
+    "sha256": "f40ff652a794f5586744b3da69e5b1b09ae4feffe66ca5fd77a3de0246b8af71",
+    "size_bytes": 221824886,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-09",
+    "name": "tracks_2025-03-09.csv.gz",
+    "sha256": "baaed66e15c33b7fbe5e4e70ef3c0c86f6812d6d26561c9c5805f11b67688555",
+    "size_bytes": 152077094,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-10",
+    "name": "tracks_2025-03-10.csv.gz",
+    "sha256": "156af89e28d5bc5064acd9b2ba70ba5ba730aaaaafb285d34492bc618f9303ed",
+    "size_bytes": 249921868,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-11",
+    "name": "tracks_2025-03-11.csv.gz",
+    "sha256": "8e2c82a8e6549015dab7bd8d4d8058bc7665f26c534fdcb72f8930e0c649b87d",
+    "size_bytes": 261930404,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-12",
+    "name": "tracks_2025-03-12.csv.gz",
+    "sha256": "b4aac3bc53b64fd1edc5555c3f461fee4d84cd71b025913600297afd5ee2c845",
+    "size_bytes": 257489731,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-13",
+    "name": "tracks_2025-03-13.csv.gz",
+    "sha256": "a4b2043e325de4a502afc3f4825486d1b94d25579cb8e9118d7c9fa07a745e4a",
+    "size_bytes": 242435265,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-14",
+    "name": "tracks_2025-03-14.csv.gz",
+    "sha256": "46d943791fe40b20e101d9ec02212cf306930115ca2d4b31569386e1b98f500c",
+    "size_bytes": 256605138,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-15",
+    "name": "tracks_2025-03-15.csv.gz",
+    "sha256": "5f792934ee1e4f9c89bfdb2c7922e520e41b245d8a711f0e73d77ee5223ad221",
+    "size_bytes": 181367186,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-16",
+    "name": "tracks_2025-03-16.csv.gz",
+    "sha256": "fa67b39a0470901f1cb3078b4dcbe014ae7c9d39cff9147faa03ba21326b2848",
+    "size_bytes": 126992258,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-17",
+    "name": "tracks_2025-03-17.csv.gz",
+    "sha256": "ab0b775cdb752b84363017009bc4039a417126c09e268ef5bdb86dd70da21aeb",
+    "size_bytes": 238480059,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-18",
+    "name": "tracks_2025-03-18.csv.gz",
+    "sha256": "baec46bec6a84f822e023bc1cf20ee9928ca1aeecb722656fbc490e110f5f98b",
+    "size_bytes": 267950714,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-19",
+    "name": "tracks_2025-03-19.csv.gz",
+    "sha256": "a84ded26c395a6cc9615326f4fe07d71df3a2eaae241b98ea28ff84d31755619",
+    "size_bytes": 265725616,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-20",
+    "name": "tracks_2025-03-20.csv.gz",
+    "sha256": "f3686160dfa0994df42ed4a5c0f2585f29e1ab706226b2261139cb5bac285ab9",
+    "size_bytes": 269224099,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-21",
+    "name": "tracks_2025-03-21.csv.gz",
+    "sha256": "847ad68c931636cc816bd61f1dbaffeb65cbce7ee9d0eafe0a76b2f93b166d70",
+    "size_bytes": 275307091,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-22",
+    "name": "tracks_2025-03-22.csv.gz",
+    "sha256": "34abbfb2f6b1bd8159d0a1c58dc4617cbfa1c0b98775270f6b1b883f4fa92132",
+    "size_bytes": 209907437,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-23",
+    "name": "tracks_2025-03-23.csv.gz",
+    "sha256": "3de3f0c9f7fbfc9f9b3fe758966089b8a501d4743bd23077d04c9493aba7bee3",
+    "size_bytes": 143827688,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-24",
+    "name": "tracks_2025-03-24.csv.gz",
+    "sha256": "7b70670856219d54e05f2237e996ae43b31f1dc5dbdadc0680c99815e3156536",
+    "size_bytes": 254434129,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-25",
+    "name": "tracks_2025-03-25.csv.gz",
+    "sha256": "4e589aa33ab3aebb04774f7da3c033acce5a794c50bde16eff52995fa86295cd",
+    "size_bytes": 257222135,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-26",
+    "name": "tracks_2025-03-26.csv.gz",
+    "sha256": "dad5f6214d7fc54cd3f60642f0657347704d3becd2c6faf51dc5eb05b430b578",
+    "size_bytes": 257763820,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-27",
+    "name": "tracks_2025-03-27.csv.gz",
+    "sha256": "6340fd531d830907f849f50790057fe3686f7e19e4867ac9a0fc69af5154c8e3",
+    "size_bytes": 255571035,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-28",
+    "name": "tracks_2025-03-28.csv.gz",
+    "sha256": "459811347cdb32e8ee0a58cfdb0d3588074fd65a33fdc4a29cb415164e4ff5af",
+    "size_bytes": 276602860,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-29",
+    "name": "tracks_2025-03-29.csv.gz",
+    "sha256": "594d7e411175cb5471107dbd704c4efcae3a695f53d20281410112d2087ad758",
+    "size_bytes": 184112930,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-30",
+    "name": "tracks_2025-03-30.csv.gz",
+    "sha256": "b8ba176e2dee34063eff8a3ba7fc37bf84d9294715603af4382b9db406bc8cc7",
+    "size_bytes": 136425934,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_03.zip",
+    "date_utc": "2025-03-31",
+    "name": "tracks_2025-03-31.csv.gz",
+    "sha256": "41b35c9d155ab539b1e336ab2f4648db260c6cdff8942074cda6f2fdeb2af1bc",
+    "size_bytes": 237551778,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_03.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-01",
+    "name": "tracks_2025-04-01.csv.gz",
+    "sha256": "0fa7f67de86a1f70101d0687fc255c34ce3e99c7c932183098a808b6b185fa52",
+    "size_bytes": 257340633,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-02",
+    "name": "tracks_2025-04-02.csv.gz",
+    "sha256": "b53556bd00525cba44f68dfa39b0db3327ed942eae65fcdb58ec353fcba575c9",
+    "size_bytes": 269224252,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-03",
+    "name": "tracks_2025-04-03.csv.gz",
+    "sha256": "28deee33a3c03927d76770857946a0a654bff11850e7fa225cde26dab806aaca",
+    "size_bytes": 272654853,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-04",
+    "name": "tracks_2025-04-04.csv.gz",
+    "sha256": "9bfaa7055e5125fbd9b43de7829e599103e8ba4f71e7ab4cd5301cf958c97ea9",
+    "size_bytes": 284510089,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-05",
+    "name": "tracks_2025-04-05.csv.gz",
+    "sha256": "bc62da550b630c78d136cef9d0e68aa420b93a515ecb986df03c4e6131db3443",
+    "size_bytes": 220485712,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-06",
+    "name": "tracks_2025-04-06.csv.gz",
+    "sha256": "7cb2bb060ef420cfcba06e76ce8625e5118642d6685045cf2966e91715010b7e",
+    "size_bytes": 147349254,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-07",
+    "name": "tracks_2025-04-07.csv.gz",
+    "sha256": "5e13c9b48c36f9e3106b1fa4868f02ba30a9b7421e878b31bc2be48eb4f0fb04",
+    "size_bytes": 270395007,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-08",
+    "name": "tracks_2025-04-08.csv.gz",
+    "sha256": "b3af0186d003259c96d27e084310a2851f194a2cd15b8e41b4bc7d0432d973d1",
+    "size_bytes": 276048845,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-09",
+    "name": "tracks_2025-04-09.csv.gz",
+    "sha256": "d3dfe59d584424b9d094f26f9fec22aef2212c9bc4102edb177e2f24307c1fbb",
+    "size_bytes": 271015308,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-10",
+    "name": "tracks_2025-04-10.csv.gz",
+    "sha256": "16dabf51a497c36f59d8b5dde2bc416274472d6b4edba4694b8875c9ca88f9d9",
+    "size_bytes": 279307169,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-11",
+    "name": "tracks_2025-04-11.csv.gz",
+    "sha256": "1ba0cc4dd44b3d694b7b55e91607dcc0bf4938498c2c6860d8c5531f4b228512",
+    "size_bytes": 289035510,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-12",
+    "name": "tracks_2025-04-12.csv.gz",
+    "sha256": "09e703075ee177936664339a331fb117c2667d8578370cddff76bda8f2de41c9",
+    "size_bytes": 220896745,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-13",
+    "name": "tracks_2025-04-13.csv.gz",
+    "sha256": "16bf6c20a2290d87287bd535c96acb62b45ff5e6505afd690f54baf2d9d3ac60",
+    "size_bytes": 141600713,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-14",
+    "name": "tracks_2025-04-14.csv.gz",
+    "sha256": "07f40670f8a1f47799148b321c263cc6781ea5cb6dc90c0d54dea9a90e7dfec4",
+    "size_bytes": 254084389,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-15",
+    "name": "tracks_2025-04-15.csv.gz",
+    "sha256": "69bf55e1e866ee2b8a0dfa9e4ee29aa78b762c5a6a8cdf3474f1fafbe0790e19",
+    "size_bytes": 256999280,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-16",
+    "name": "tracks_2025-04-16.csv.gz",
+    "sha256": "60c290f7ae582cb4753dd9cd87e39d504419c263d8cce3b4835393a136759730",
+    "size_bytes": 262153390,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-17",
+    "name": "tracks_2025-04-17.csv.gz",
+    "sha256": "a2dc12941e558421b9726f8421bec69971acde72402b16c68e7cd6ce3c118343",
+    "size_bytes": 270271177,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-18",
+    "name": "tracks_2025-04-18.csv.gz",
+    "sha256": "d97762925fad54bb291806c6db896bae07557a649c3b941aeb2c0542fc159805",
+    "size_bytes": 244290095,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-19",
+    "name": "tracks_2025-04-19.csv.gz",
+    "sha256": "27fea4626d4936c3d20b48ecce8f8291a938d4c5ed0f1e4b4579476cdac84ea8",
+    "size_bytes": 214912945,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-20",
+    "name": "tracks_2025-04-20.csv.gz",
+    "sha256": "6155c23c9bafd0872ab135da4583315fbdeeef7fe25a3a0bf1cc27eebb513e01",
+    "size_bytes": 148202275,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-21",
+    "name": "tracks_2025-04-21.csv.gz",
+    "sha256": "b01ae601b1bafc23f8c338333be7c5a801a07255dd2d893a779d18d6f7422e8f",
+    "size_bytes": 142853218,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-22",
+    "name": "tracks_2025-04-22.csv.gz",
+    "sha256": "1547aeaa709499bc9018321b44186a4908f8ed288c632df2f8b8e94aa3aa7ac5",
+    "size_bytes": 265139550,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-23",
+    "name": "tracks_2025-04-23.csv.gz",
+    "sha256": "89bc95f0f12ab8ddc9c85ddc2f6ee1925ec814bdf9119b64f6fa95e12a7de5fc",
+    "size_bytes": 263396078,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-24",
+    "name": "tracks_2025-04-24.csv.gz",
+    "sha256": "220b94c1aa80450dcd8d2a6ac2a3ec87aeb0b51823f5be03bf9fc78acf9e921a",
+    "size_bytes": 256694165,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-25",
+    "name": "tracks_2025-04-25.csv.gz",
+    "sha256": "f228bc5021ae1f47faaa66556230917c6d6bbb157b3d5b3321b4a10601a301a9",
+    "size_bytes": 259883481,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-26",
+    "name": "tracks_2025-04-26.csv.gz",
+    "sha256": "08cf911fdfe799a0235aaf85ed12de7e910b4f1345bb049ca047b88d21e165fb",
+    "size_bytes": 205447448,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-27",
+    "name": "tracks_2025-04-27.csv.gz",
+    "sha256": "d2d50496c4f4fc1fb4738f1cee823b402a14cceeb16cee404ef234ae7304920f",
+    "size_bytes": 155958653,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-28",
+    "name": "tracks_2025-04-28.csv.gz",
+    "sha256": "7d2aaf2271801e387d80274f59262c3b4d71621958b22c7b35d18a4995c71ff0",
+    "size_bytes": 276637038,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-29",
+    "name": "tracks_2025-04-29.csv.gz",
+    "sha256": "35e42df64c0f284d9050694219d9a6a83a5e18e89efc7b8772e2500bff7bdcc5",
+    "size_bytes": 278538097,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_04.zip",
+    "date_utc": "2025-04-30",
+    "name": "tracks_2025-04-30.csv.gz",
+    "sha256": "d06767008c5a8d73f8d1c4eb9ae3a702a0f7ca23a602c7c85e22b263cf5474d4",
+    "size_bytes": 313362377,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_04.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-01",
+    "name": "tracks_2025-05-01.csv.gz",
+    "sha256": "2a25410914aef19b203d3980ec97df6af2c0365621a510e89beeda996e0b975e",
+    "size_bytes": 159547296,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-02",
+    "name": "tracks_2025-05-02.csv.gz",
+    "sha256": "0c387fc32a62f4e40fcfc10ead84b4e482c00b81c159aed097a1d818896f718c",
+    "size_bytes": 272211163,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-03",
+    "name": "tracks_2025-05-03.csv.gz",
+    "sha256": "cf592fc79556e3cbf86793e6e664e734e8a1013d4e52f19ad840e16e011410fd",
+    "size_bytes": 214942545,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-04",
+    "name": "tracks_2025-05-04.csv.gz",
+    "sha256": "c0c13914613ee1fabf4f25afcee73739268d95b6254987add0befbb860fe6296",
+    "size_bytes": 125772895,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-05",
+    "name": "tracks_2025-05-05.csv.gz",
+    "sha256": "25f2bebb3298a8af2d3a59cd9cf64859f01d91531a5962214d42d25584260a04",
+    "size_bytes": 257907644,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-06",
+    "name": "tracks_2025-05-06.csv.gz",
+    "sha256": "1a03e863bb145005090e60c530498496a3b09c019c7241374f55230c61fc7313",
+    "size_bytes": 262714216,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-07",
+    "name": "tracks_2025-05-07.csv.gz",
+    "sha256": "12e0dfd1aa13be3605b96adbf75503973c8b04408f6ed6364cba744629422c4e",
+    "size_bytes": 266298049,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-08",
+    "name": "tracks_2025-05-08.csv.gz",
+    "sha256": "7332b00bf83b24c44d976c83ff9c00cf6be7dbaf50dc8d429f8f0a90a1a73a42",
+    "size_bytes": 264183149,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-09",
+    "name": "tracks_2025-05-09.csv.gz",
+    "sha256": "6bb95f38eaca91546d888a2422f4413602382aa4f7e302067e5ad39b174b86f9",
+    "size_bytes": 273404442,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-10",
+    "name": "tracks_2025-05-10.csv.gz",
+    "sha256": "401582e32b4e72b5f4c2f0b3b6669c8909d498bdec35bae5925a102632912622",
+    "size_bytes": 231740647,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-11",
+    "name": "tracks_2025-05-11.csv.gz",
+    "sha256": "1f951ed783a8f3fd8d3ab3843b154b3b886fb57a4b956b2f820be7a8617bb95d",
+    "size_bytes": 166053631,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-12",
+    "name": "tracks_2025-05-12.csv.gz",
+    "sha256": "b10824b659e5d94aa646e91043b4400b78c040ccd7cf4155d86b5f802a2ce639",
+    "size_bytes": 273074010,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-13",
+    "name": "tracks_2025-05-13.csv.gz",
+    "sha256": "3bc6355dfaf8a610554de771d43683fc94dea20b4d167e8b0c6a87a3976a4f26",
+    "size_bytes": 273980377,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-14",
+    "name": "tracks_2025-05-14.csv.gz",
+    "sha256": "d37ec3a4349c2cdd72f675df3427477169f88ae2d1472da2f7a6e52d59692661",
+    "size_bytes": 275289272,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-15",
+    "name": "tracks_2025-05-15.csv.gz",
+    "sha256": "892ea44520b414ce01127b6c595c4269f2b1bc460b829a606ab836f19e062bab",
+    "size_bytes": 263115605,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-16",
+    "name": "tracks_2025-05-16.csv.gz",
+    "sha256": "a17d99dbd6c5fa861a314d7aae02710095591cd038278947aed6c38536dfe09f",
+    "size_bytes": 268123216,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-17",
+    "name": "tracks_2025-05-17.csv.gz",
+    "sha256": "1b69980f0f4a5df426c9193b0b95167dbcc486d4258cb0e89f06bf82c6b609d5",
+    "size_bytes": 214019484,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-18",
+    "name": "tracks_2025-05-18.csv.gz",
+    "sha256": "4a6388f77e9a455584291e3081c9b2311eb92d252b70c03203745ba4cc4a7608",
+    "size_bytes": 163934605,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-19",
+    "name": "tracks_2025-05-19.csv.gz",
+    "sha256": "25fdc8fd71e4c2a9e4235492787e40b6165cf32138207a80110485b217a5b108",
+    "size_bytes": 267199258,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-20",
+    "name": "tracks_2025-05-20.csv.gz",
+    "sha256": "c649468e21172feb5aa0646e791f9c5685e3cfcb8f6fd684754898f1c2dd83f6",
+    "size_bytes": 266863110,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-21",
+    "name": "tracks_2025-05-21.csv.gz",
+    "sha256": "a78bc25ce0a12cdf6a00ed66e2a135d22cae6537c46294c0cfb82bcc53bc2caf",
+    "size_bytes": 264581387,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-22",
+    "name": "tracks_2025-05-22.csv.gz",
+    "sha256": "5d2b9099ebee81ef4d95c183c2bdc1121f550ed99dd2891e47f1285023fc2a0e",
+    "size_bytes": 245444469,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-23",
+    "name": "tracks_2025-05-23.csv.gz",
+    "sha256": "f787b931b632eae1625cebaeb9a96967b6bcc1515e4e0d195a7461be6629ddbf",
+    "size_bytes": 263731156,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-24",
+    "name": "tracks_2025-05-24.csv.gz",
+    "sha256": "28f74403c1a7907376efdfae415f5e36dfd9677f9052c5dce605e9a956839b52",
+    "size_bytes": 206240606,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-25",
+    "name": "tracks_2025-05-25.csv.gz",
+    "sha256": "b4dcda25f6c36e7a853a415a2346afb6d0ab1e4b808810f8cf893040f1ae7039",
+    "size_bytes": 123055961,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-26",
+    "name": "tracks_2025-05-26.csv.gz",
+    "sha256": "5f5492f0b8a330e6db41645db1901d93c814497a297157ac9499c4609730f417",
+    "size_bytes": 258028959,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-27",
+    "name": "tracks_2025-05-27.csv.gz",
+    "sha256": "88b896e082b76ecedf945704cfe0c489b850d9da74fcbf0a43548062d1c06afe",
+    "size_bytes": 263546516,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-28",
+    "name": "tracks_2025-05-28.csv.gz",
+    "sha256": "6b83a22a4aab4330e12becd41360043f53af3d468a85f4f1c6cb5123b8db6ba3",
+    "size_bytes": 280865752,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-29",
+    "name": "tracks_2025-05-29.csv.gz",
+    "sha256": "7dd114f7aa1b73e86f6cbeeb8a43deb0b8926614771f353266f02f582b83a186",
+    "size_bytes": 137639474,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-30",
+    "name": "tracks_2025-05-30.csv.gz",
+    "sha256": "1e2fdc4db5650c45658f54c2bad7645872be17a530b6b94a1d65a3a759bb4b86",
+    "size_bytes": 262658488,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_05.zip",
+    "date_utc": "2025-05-31",
+    "name": "tracks_2025-05-31.csv.gz",
+    "sha256": "8aeefa1a95ba6afed530717aeca0c29c8ff99854201e7f02bb27748255fe03a7",
+    "size_bytes": 211075995,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-01",
+    "name": "tracks_2025-06-01.csv.gz",
+    "sha256": "e7b5d3a520a64379410924ffb55b130b6ceca0a085ab1dd11216223f63bddb96",
+    "size_bytes": 148664568,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-02",
+    "name": "tracks_2025-06-02.csv.gz",
+    "sha256": "e0d22321aadd24f4f38e266b6bacbd23d4a8e92ce4786ff38bcda143a6ac2cf1",
+    "size_bytes": 260645986,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-03",
+    "name": "tracks_2025-06-03.csv.gz",
+    "sha256": "06115b06bf8490f2aef811a0d58d75e5545da81cabce674b531ff653058d2ae5",
+    "size_bytes": 266692106,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-04",
+    "name": "tracks_2025-06-04.csv.gz",
+    "sha256": "e97d89bc2fb6ea335514fe50b1d71cd04fe138b2d37974de9942f293467667ca",
+    "size_bytes": 276389202,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-05",
+    "name": "tracks_2025-06-05.csv.gz",
+    "sha256": "ced58c392c496d3cf7ecda5dccff658e0e27e1f64a385a47db577fa467e1a7c0",
+    "size_bytes": 278308003,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-06",
+    "name": "tracks_2025-06-06.csv.gz",
+    "sha256": "80d8c9f4e8f12c7ab38d74341f9fbc086d722cf10b9431d5225596bf6d6e0a0b",
+    "size_bytes": 281522465,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-07",
+    "name": "tracks_2025-06-07.csv.gz",
+    "sha256": "999c8f2cb7de311ca399ec6bf9d093ccb310286f94ad956ea2519f58bd1ea0cc",
+    "size_bytes": 243166797,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-08",
+    "name": "tracks_2025-06-08.csv.gz",
+    "sha256": "c5f1aaf67b196f2be8724faf0824f0dbc6d2d8666877e8c7b56f25bbfb0b8e48",
+    "size_bytes": 145380929,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-09",
+    "name": "tracks_2025-06-09.csv.gz",
+    "sha256": "175c3d16a88f20903a59b25aa614ffd13a8beda2895aa43265a0928d924f48a9",
+    "size_bytes": 160792636,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-10",
+    "name": "tracks_2025-06-10.csv.gz",
+    "sha256": "289d4f7fd157593c18a17ea96ed13c2782c6638404e71138fc748f7eca1112c3",
+    "size_bytes": 286971640,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-11",
+    "name": "tracks_2025-06-11.csv.gz",
+    "sha256": "c511672fa2a84c67ff01e8cdb4ec33da092a1f0674ee53e0486ffa02fef54b20",
+    "size_bytes": 282158600,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-12",
+    "name": "tracks_2025-06-12.csv.gz",
+    "sha256": "485750847c1d54d548cf5e78eff44f7ec1f965fdcba81e4f576d3dbd4db69d45",
+    "size_bytes": 283876436,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-13",
+    "name": "tracks_2025-06-13.csv.gz",
+    "sha256": "289b12db38a61c3c71e09b13bc08403e7c23d6c65481b1d2fa81dc0c6add4ac6",
+    "size_bytes": 290437622,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-14",
+    "name": "tracks_2025-06-14.csv.gz",
+    "sha256": "d2a09765a0b665a0f7b8545a3242b77dd4f9eac84640bdc7f9d24dd1ee367d55",
+    "size_bytes": 231828887,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-15",
+    "name": "tracks_2025-06-15.csv.gz",
+    "sha256": "f332e031ad511a4159a7ebde689d97af7454cd5577411dd01769412ee3d60a66",
+    "size_bytes": 146331696,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-16",
+    "name": "tracks_2025-06-16.csv.gz",
+    "sha256": "99e495484ad337ab5a275260eebbe85595fcd7c3519e57139ed27407291c5e0f",
+    "size_bytes": 276476310,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-17",
+    "name": "tracks_2025-06-17.csv.gz",
+    "sha256": "d41391ed1971264682d35291de689ed5834cd1189b1e3681493aab1e5a49991e",
+    "size_bytes": 286106698,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-18",
+    "name": "tracks_2025-06-18.csv.gz",
+    "sha256": "1b279fe91fea709c01f83ea5a6055a50340f1ede2d563a1e5d4137979f4e061c",
+    "size_bytes": 303313947,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-19",
+    "name": "tracks_2025-06-19.csv.gz",
+    "sha256": "9bc569efeadc37f7b5d1f962b5b9a3371b43b6f7e3c68492421df1ddb5c8da11",
+    "size_bytes": 165036085,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-20",
+    "name": "tracks_2025-06-20.csv.gz",
+    "sha256": "e303a5e41d0890c628775c173b62c6c811eb35a3f54c40eea3c8b1131dba0e24",
+    "size_bytes": 257866569,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-21",
+    "name": "tracks_2025-06-21.csv.gz",
+    "sha256": "2a8ef2a02df3b1dad669ce85f1e6137818d6aea49cae0b5d48b0f47dc85f790a",
+    "size_bytes": 206414088,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-22",
+    "name": "tracks_2025-06-22.csv.gz",
+    "sha256": "963aa1a490311db4f9631258b9131fa6b207696456120e11543977667b578ebe",
+    "size_bytes": 147608534,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-23",
+    "name": "tracks_2025-06-23.csv.gz",
+    "sha256": "7612f6f391672da02663804cac0226d5a9b132536b1813b4fc724f8a473cffc3",
+    "size_bytes": 270678357,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-24",
+    "name": "tracks_2025-06-24.csv.gz",
+    "sha256": "77720618b8fff390a5c102d2810aba082f373b4912b8926aad046f758e77f00b",
+    "size_bytes": 278252768,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-25",
+    "name": "tracks_2025-06-25.csv.gz",
+    "sha256": "5364c821db0eb2a1d8d6aa972e36ed393adc6e40c1ba8bfea4214df2b1932f63",
+    "size_bytes": 270535906,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-26",
+    "name": "tracks_2025-06-26.csv.gz",
+    "sha256": "01fe91603589c22fc9ba7a882265a8111ac4b2eb88e8c56a84db0c53f1e8f020",
+    "size_bytes": 263761120,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-27",
+    "name": "tracks_2025-06-27.csv.gz",
+    "sha256": "aa680b9374da73430ea24c9554993c58b1dbe12a6929bad390f54fbaba247b04",
+    "size_bytes": 311146394,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-28",
+    "name": "tracks_2025-06-28.csv.gz",
+    "sha256": "660ee7377b5e0504f6573e89801354be866ed57bb7a445a55af5624c238d40b5",
+    "size_bytes": 261589577,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-29",
+    "name": "tracks_2025-06-29.csv.gz",
+    "sha256": "1e5bf3e1afcd462c694540feec29446f9458f1bc68cc958c02c5e9b0eff8423b",
+    "size_bytes": 192653471,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  },
+  {
+    "archive": "tracks_2025_06.zip",
+    "date_utc": "2025-06-30",
+    "name": "tracks_2025-06-30.csv.gz",
+    "sha256": "bb37a6087ec7f455c206765ab93a1efcd2fc578a3bf880c21cb5a7ec0aef9d54",
+    "size_bytes": 291112059,
+    "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
+  }
+]
