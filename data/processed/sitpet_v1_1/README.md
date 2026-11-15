@@ -10,6 +10,8 @@
 | [training_windows_with_history_signals.csv.gz](training_windows_with_history_signals.csv.gz) | 10,722 | 车流和天气合格的窗口，含过去四段灯态与完整性标记 |
 | [training_windows_with_pedestrians.csv.gz](training_windows_with_pedestrians.csv.gz) | 9,623 | 车流、天气、灯态和行人均通过覆盖检查的窗口 |
 
+对比行人特征的贡献时，先在含灯态的表中筛选 `usable_window_with_signals=True`，再按 `origin_timestamp_utc` 与含行人的表对齐。用相同的 9,623 个窗口和相同的时间划分评估两组模型。
+
 ## 字段和统计口径
 
 - 每个训练窗口以 `origin_timestamp_utc` 标识预测起点。`past_60m_`、`past_45m_`、`past_30m_`、`past_15m_` 对应之前四个 15 分钟段。四个 `*_target_first_touch` 列是下一段的四进口观测机动车数量。
@@ -27,9 +29,10 @@
 python scripts/package_sitpet.py --verify
 ```
 
-从原始数据重建需要 Python 3.9 或以上版本、NumPy、pandas，以及约 40 GB 的公开轨迹存储空间。下载脚本支持从已保存的数据块续传。
+从原始数据重建需要 Python 3.9 或以上版本和约 40 GB 的公开轨迹存储空间。下载脚本支持从已保存的数据块续传。使用仓库内的[小时天气 CSV 和请求说明](../../raw/README.md)完成天气匹配。
 
 ```bash
+python -m pip install -r requirements.txt
 python research/sitpet_three_months/download.py --full
 python research/sitpet_week_validation/signals/download_signals.py
 python research/sitpet_three_months/build.py --full

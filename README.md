@@ -38,7 +38,18 @@ SIT-PET 记录了同一路口的车辆、行人轨迹和历史信号灯状态。
 - 统一交通与天气的时间基准，在每个预测起点匹配过去的小时天气，并保留数据质量标记。
 - 训练和评估时按时间顺序划分训练集、验证集和测试集。
 
-在仓库根目录直接读取压缩训练表：
+### 3. 安装和读取训练数据
+
+只使用处理好的训练表时，可以跳过 Git LFS 下载。在 Git Bash、macOS 或 Linux 中可按以下步骤操作。
+
+```bash
+GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/ChristinaChenmohan/traffic-prediction-signal-control.git
+cd traffic-prediction-signal-control
+python -m pip install -r requirements.txt
+python scripts/package_sitpet.py --verify
+```
+
+使用 PowerShell 克隆时，先执行 `$env:GIT_LFS_SKIP_SMUDGE = '1'`，再运行 `git clone`。已克隆的队友可以直接在项目根目录安装依赖、校验数据并读取压缩训练表。
 
 ```python
 import pandas as pd
@@ -46,6 +57,12 @@ import pandas as pd
 windows = pd.read_csv("data/processed/sitpet_v1_1/training_windows_with_pedestrians.csv.gz")
 print(windows.shape)
 ```
+
+比较加入行人特征前后的表现时，在两张表中使用相同的 **9,623 个时间窗口**和相同的训练、验证、测试划分。[数据说明](data/processed/sitpet_v1_1/README.md)
+
+### 4. 从原始数据复现
+
+原始轨迹和信号记录可通过现有脚本从官方发布下载。半年小时天气 CSV、请求参数和路口区域文件已在仓库中。[原始数据来源](data/raw/README.md) · [完整重建步骤](data/processed/sitpet_v1_1/README.md#校验与复现)
 
 ## 时间与天气信息
 
