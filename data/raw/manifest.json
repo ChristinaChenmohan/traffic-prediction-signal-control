@@ -1,9 +1,5 @@
 {
   "sitpet_record": 19231310,
-  "target_period_start_utc": "2025-05-26T00:00:00Z",
-  "target_period_end_exclusive_utc": "2025-06-02T00:00:00Z",
-  "trajectory_buffer_utc_date": "2025-05-25",
-  "matched_weather_rows": 672,
   "files": [
     {
       "file": "sitpet/layout/intersection_layout.png",
@@ -78,60 +74,6 @@
       "source_url": "https://zenodo.org/records/19231310"
     },
     {
-      "file": "sitpet/tracks/tracks_2025-05-25.csv.gz",
-      "bytes": 123055961,
-      "sha256": "b4dcda25f6c36e7a853a415a2346afb6d0ab1e4b808810f8cf893040f1ae7039",
-      "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
-    },
-    {
-      "file": "sitpet/tracks/tracks_2025-05-26.csv.gz",
-      "bytes": 258028959,
-      "sha256": "5f5492f0b8a330e6db41645db1901d93c814497a297157ac9499c4609730f417",
-      "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
-    },
-    {
-      "file": "sitpet/tracks/tracks_2025-05-27.csv.gz",
-      "bytes": 263546516,
-      "sha256": "88b896e082b76ecedf945704cfe0c489b850d9da74fcbf0a43548062d1c06afe",
-      "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
-    },
-    {
-      "file": "sitpet/tracks/tracks_2025-05-28.csv.gz",
-      "bytes": 280865752,
-      "sha256": "6b83a22a4aab4330e12becd41360043f53af3d468a85f4f1c6cb5123b8db6ba3",
-      "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
-    },
-    {
-      "file": "sitpet/tracks/tracks_2025-05-29.csv.gz",
-      "bytes": 137639474,
-      "sha256": "7dd114f7aa1b73e86f6cbeeb8a43deb0b8926614771f353266f02f582b83a186",
-      "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
-    },
-    {
-      "file": "sitpet/tracks/tracks_2025-05-30.csv.gz",
-      "bytes": 262658488,
-      "sha256": "1e2fdc4db5650c45658f54c2bad7645872be17a530b6b94a1d65a3a759bb4b86",
-      "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
-    },
-    {
-      "file": "sitpet/tracks/tracks_2025-05-31.csv.gz",
-      "bytes": 211075995,
-      "sha256": "8aeefa1a95ba6afed530717aeca0c29c8ff99854201e7f02bb27748255fe03a7",
-      "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_05.zip/content"
-    },
-    {
-      "file": "sitpet/tracks/tracks_2025-06-01.csv.gz",
-      "bytes": 148664568,
-      "sha256": "e7b5d3a520a64379410924ffb55b130b6ceca0a085ab1dd11216223f63bddb96",
-      "source_url": "https://zenodo.org/api/records/19231310/files/tracks_2025_06.zip/content"
-    },
-    {
-      "file": "weather/freisaal_145/freisaal_202501_06_hourly.json",
-      "bytes": 299567,
-      "sha256": "141e22665a677e74505f30f0b99e2d0a2f1524cff7437924ca8a44ffd11522b9",
-      "source_url": "https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1h?parameters=tl%2Ctl_flag%2Crf%2Crf_flag%2Crr%2Crr_flag%2Cff%2Cff_flag%2Cdd%2Cdd_flag%2Cp%2Cp_flag&station_ids=145&start=2024-12-31T00%3A00&end=2025-06-30T23%3A00&output_format=geojson"
-    },
-    {
       "file": "weather/freisaal_145/freisaal_hourly_202501_06.csv",
       "bytes": 294228,
       "sha256": "35f60374527cf5107ee2c9f06acd965f723bcc1d36cdaf4356c30dd44b98221d",
@@ -141,18 +83,6 @@
       "file": "weather/freisaal_145/freisaal_request.json",
       "bytes": 524,
       "sha256": "8a752cfcc7cbbee2d568803b7116d60b1695a0ffbcb8dbb11ded378b8320f89b",
-      "source_url": "https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1h?parameters=tl%2Ctl_flag%2Crf%2Crf_flag%2Crr%2Crr_flag%2Cff%2Cff_flag%2Cdd%2Cdd_flag%2Cp%2Cp_flag&station_ids=145&start=2024-12-31T00%3A00&end=2025-06-30T23%3A00&output_format=geojson"
-    },
-    {
-      "file": "weather/freisaal_145/geosphere_hourly_metadata.json",
-      "bytes": 241424,
-      "sha256": "f835537213f031f9d0c03cdc5d1fa4354ca0b224667caf1408b9c45323a7a7b9",
-      "source_url": "https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1h?parameters=tl%2Ctl_flag%2Crf%2Crf_flag%2Crr%2Crr_flag%2Cff%2Cff_flag%2Cdd%2Cdd_flag%2Cp%2Cp_flag&station_ids=145&start=2024-12-31T00%3A00&end=2025-06-30T23%3A00&output_format=geojson"
-    },
-    {
-      "file": "weather/matched/weather_15min.csv",
-      "bytes": 162350,
-      "sha256": "1f85d304234c5e54cc21e8e52f30b903523c3e206ecfcc9f47781255d526be2e",
       "source_url": "https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1h?parameters=tl%2Ctl_flag%2Crf%2Crf_flag%2Crr%2Crr_flag%2Cff%2Cff_flag%2Cdd%2Cdd_flag%2Cp%2Cp_flag&station_ids=145&start=2024-12-31T00%3A00&end=2025-06-30T23%3A00&output_format=geojson"
     }
   ]

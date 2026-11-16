@@ -2,6 +2,11 @@ __pycache__/
 /.venv-preprocessing/
 /data/preprocessed/
 
+/data/raw/sitpet/tracks/
+/data/raw/weather/freisaal_145/freisaal_202501_06_hourly.json
+/data/raw/weather/freisaal_145/geosphere_hourly_metadata.json
+/data/raw/weather/matched/
+
 /research/sitpet_full_public/raw/
 /research/sitpet_full_public/daily/
 /research/sitpet_full_public/pedestrian_daily/

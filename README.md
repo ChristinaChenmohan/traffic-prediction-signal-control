@@ -2,7 +2,7 @@
 
 **Short-term Traffic Flow Prediction and Traffic Signal Assistance**
 
-本项目以奥地利萨尔茨堡（Salzburg）的一个信号路口为研究对象，使用 **SIT-PET** 作为主数据集。我们结合历史车流、时间和附近气象站的天气观测，利用传统机器学习预测四个进口未来 15 分钟的车流，并通过 **Blender 三维场景**展示车辆运动、预测结果与信号配时建议。
+本项目以奥地利萨尔茨堡（Salzburg）的一个信号路口为研究对象，使用 **SIT-PET** 作为主数据集。我们将历史车流、历史灯态、行人计数、天气和时间信息一起输入机器学习模型，预测四个进口未来 15 分钟的车流，并通过 **Blender 三维场景**展示车辆运动、预测结果与信号配时建议。
 
 ## 项目介绍
 
@@ -16,9 +16,8 @@ SIT-PET 记录了同一路口的车辆、行人轨迹和历史信号灯状态。
 
 ## 项目目标
 
-- 分别预测东、西、南、北四个进口的观测车流。
+- 利用过去一小时的车流、灯态和行人计数，以及预测起点匹配到的天气和时间信息，分别预测东、西、南、北四个进口接下来 15 分钟的观测车流。
 - 将传统机器学习模型与简单预测方法对照，分析预测误差与适用条件。
-- 比较加入时间、天气、历史灯态和行人信息前后的预测表现。
 - 根据预测结果提出信号配时建议，并用 Blender 展示。
 - 完成从数据获取、预处理到模型评估和结果解释的机器学习流程。
 
@@ -38,7 +37,18 @@ SIT-PET 记录了同一路口的车辆、行人轨迹和历史信号灯状态。
 - 统一交通与天气的时间基准，在每个预测起点匹配过去的小时天气，并保留数据质量标记。
 - 训练和评估时按时间顺序划分训练集、验证集和测试集。
 
-在仓库根目录直接读取压缩训练表：
+### 3. 安装和读取训练数据
+
+只使用处理好的训练表时，可以跳过 Git LFS 下载。在 Git Bash、macOS 或 Linux 中可按以下步骤操作。
+
+```bash
+GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/ChristinaChenmohan/traffic-prediction-signal-control.git
+cd traffic-prediction-signal-control
+python -m pip install -r requirements.txt
+python scripts/package_sitpet.py --verify
+```
+
+使用 PowerShell 克隆时，先执行 `$env:GIT_LFS_SKIP_SMUDGE = '1'`，再运行 `git clone`。已克隆的队友可以直接在项目根目录安装依赖、校验数据并读取压缩训练表。
 
 ```python
 import pandas as pd
@@ -46,6 +56,10 @@ import pandas as pd
 windows = pd.read_csv("data/processed/sitpet_v1_1/training_windows_with_pedestrians.csv.gz")
 print(windows.shape)
 ```
+
+### 4. 从原始数据复现
+
+原始轨迹和信号记录可通过现有脚本从官方发布下载。半年小时天气 CSV、请求参数和路口区域文件已在仓库中。[原始数据来源](data/raw/README.md) · [完整重建步骤](data/processed/sitpet_v1_1/README.md#校验与复现)
 
 ## 时间与天气信息
 
