@@ -1,0 +1,24 @@
+{
+  "source": "experiment/raw/tracks_2025-04-12.csv.gz",
+  "raw_rows": 13532664,
+  "ids": 76127,
+  "prefix_and_future_perturbation_checks": 400,
+  "audited_track_ids": 9,
+  "case_categories": {
+    "ordinary": 2,
+    "reference_disagreement": 2,
+    "across_bucket": 2,
+    "rule_changed": 2,
+    "long_delay": 2
+  },
+  "signature": {
+    "source_sha256": "09e703075ee177936664339a331fb117c2667d8578370cddff76bda8f2de41c9",
+    "source_bytes": 220896745,
+    "engine_v1_sha256": "9e6d4ff88b780895426339897b57f8713ed895cf836c9dcd7979bd2778278a64",
+    "engine_v2_sha256": "e8d21bb876dd6a65ea58e3800b8ea6709c3025c17ca273ad6c61fb176f1bd38b",
+    "runner_sha256": "fe940b5efc6aa156dd68e6140da112be9b1b1f394b038a6af7deb4ea3466622e",
+    "layout_sha256": "87d2c9b2890dd867ab0b1150c495249fa213268d392a0db1d105f92fdbf4fce5",
+    "protocol_sha256": "c22d96ebb78ed38d71a2838f084c0a942a0454e7971636a7ab7c840a44e1a3ca"
+  },
+  "events_sha256": "c3b8d03dbe03a624ec17bd881bbcc2f0ee7d1ea3642f69f59a2a180f05931d0f"
+}

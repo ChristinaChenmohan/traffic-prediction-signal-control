@@ -10,7 +10,7 @@
 | [training_windows_with_history_signals.csv.gz](training_windows_with_history_signals.csv.gz) | 10,722 | 车流和天气合格的窗口，含过去四段灯态与完整性标记 |
 | [training_windows_with_pedestrians.csv.gz](training_windows_with_pedestrians.csv.gz) | 9,623 | 车流、天气、灯态和行人均通过覆盖检查的窗口 |
 
-正式训练使用 `training_windows_with_pedestrians.csv.gz` 中的 9,623 个窗口。
+`training_windows_with_pedestrians.csv.gz` 中的9,623个窗口为离线来源/对照版本，历史计数采用完整轨迹分类。两轮车辆时间试验后，主方案改为A3前缀确认与按起点查询可用历史；完整半年as-of主训练表尚未生成。当前9,546行缓冲版也属于独立离线对照。[最新时间口径与交接方案](../../../experiment/docs/final_data_timing_solution.md)
 
 ## 字段和统计口径
 

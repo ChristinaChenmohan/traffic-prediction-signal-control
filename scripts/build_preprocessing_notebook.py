@@ -13,7 +13,7 @@ SOURCE = ROOT / "notebooks/01_sitpet_preprocessing.py"
 TARGET = SOURCE.with_suffix(".ipynb")
 
 
-def make_notebook():
+def make_notebook(source=SOURCE):
     cells, lines, kind = [], [], None
 
     def flush():
@@ -26,7 +26,7 @@ def make_notebook():
         else:
             cells.append(nbformat.v4.new_code_cell(content))
 
-    for line in SOURCE.read_text(encoding="utf-8").splitlines(keepends=True):
+    for line in source.read_text(encoding="utf-8").splitlines(keepends=True):
         if line.startswith("# %%"):
             flush()
             lines = []
@@ -43,8 +43,14 @@ def make_notebook():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--execute", action="store_true")
+    parser.add_argument("--source", type=Path, default=SOURCE, help="A # %% Python source within notebooks/")
     args = parser.parse_args()
-    notebook = make_notebook()
+    source = args.source.resolve()
+    allowed = [ROOT / "notebooks", ROOT / "experiment/notebooks"]
+    if source.suffix != ".py" or not any(source.is_relative_to(folder.resolve()) for folder in allowed):
+        raise ValueError("Notebook source must be a Python file within notebooks/ or experiment/notebooks/")
+    target = source.with_suffix(".ipynb")
+    notebook = make_notebook(source)
     if args.execute:
         from nbclient import NotebookClient
 
@@ -67,9 +73,9 @@ def main():
             on_cell_start=lambda cell, cell_index: print(f"Running cell {cell_index + 1}/{len(notebook.cells)}", flush=True),
         ).execute()
     nbformat.validate(notebook)
-    nbformat.write(notebook, TARGET)
+    nbformat.write(notebook, target)
     blocks = [cell.source if cell.cell_type == "markdown" else "```python\n" + cell.source + "\n```" for cell in notebook.cells]
-    (SOURCE.parent / "01_sitpet_preprocessing_cells.md").write_text("\n\n".join(blocks) + "\n", encoding="utf-8")
+    (source.parent / (source.stem + "_cells.md")).write_text("\n\n".join(blocks) + "\n", encoding="utf-8")
     print(f"Notebook saved; code cells: {sum(c.cell_type == 'code' for c in notebook.cells)}; executed: {args.execute}")
 
 

@@ -1,0 +1,13 @@
+phase,reference_dominant_class,A3_disagreement_events,median_vehicle_fraction_full_track
+development,misc,1131,0.30434782608695654
+development,pedestrian,371,0.19721577726218098
+development,two-wheeler,340,0.07014869490800171
+development,vehicle,83,0.47668393782383417
+selection,misc,536,0.30922050348801944
+selection,pedestrian,176,0.1815204446208813
+selection,two-wheeler,237,0.10416666666666667
+selection,vehicle,53,0.4807017543859649
+new_date_check,misc,1149,0.3175542406311637
+new_date_check,pedestrian,465,0.1772357723577236
+new_date_check,two-wheeler,588,0.07553038288522351
+new_date_check,vehicle,87,0.48148148148148145

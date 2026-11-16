@@ -1,0 +1,17 @@
+{
+  "source": "data/raw/sitpet/tracks/tracks_2025-05-29.csv.gz",
+  "raw_rows": 8348846,
+  "unique_ids": 58146,
+  "prefix_and_future_perturbation_checks": 84,
+  "sampled_real_tracks": 12,
+  "signature": {
+    "source_sha256": "7dd114f7aa1b73e86f6cbeeb8a43deb0b8926614771f353266f02f582b83a186",
+    "source_bytes": 137639474,
+    "engine_sha256": "9e6d4ff88b780895426339897b57f8713ed895cf836c9dcd7979bd2778278a64",
+    "runner_sha256": "8100dc223b34595accc6e50a9477f170aa99d99cd9ff1f50af98e9240585785d",
+    "layout_sha256": "87d2c9b2890dd867ab0b1150c495249fa213268d392a0db1d105f92fdbf4fce5",
+    "config_sha256": "384e847391834cdf562e7c78ce0d6362e5ae09cf1f73da23a57873768729bf98"
+  },
+  "events_sha256": "78599fa4e96e34d184477bcedb554293c93917c414b4b218eeee92a1dd6f1c06",
+  "elapsed_seconds": 9.19
+}

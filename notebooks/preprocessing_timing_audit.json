@@ -1,0 +1,82 @@
+{
+  "data_profile": "offline_buffered_history",
+  "observation_buffer_minutes": 15,
+  "vehicle_audits": [
+    {
+      "audit": "Original: latest bucket (EDA scope)",
+      "origins": 9623,
+      "late_vehicle_windows": 9592,
+      "missing_history_windows": 0,
+      "missing_nonempty_end_windows": 0,
+      "max_recorded_end_minus_origin_s": 117.675
+    },
+    {
+      "audit": "Original: all four buckets",
+      "origins": 9623,
+      "late_vehicle_windows": 9592,
+      "missing_history_windows": 0,
+      "missing_nonempty_end_windows": 0,
+      "max_recorded_end_minus_origin_s": 117.675
+    },
+    {
+      "audit": "Buffered: same original origins, four buckets",
+      "origins": 9623,
+      "late_vehicle_windows": 0,
+      "missing_history_windows": 0,
+      "missing_nonempty_end_windows": 0,
+      "max_recorded_end_minus_origin_s": -789.823
+    },
+    {
+      "audit": "Retained buffered dataset: all four buckets",
+      "origins": 9546,
+      "late_vehicle_windows": 0,
+      "missing_history_windows": 0,
+      "missing_nonempty_end_windows": 0,
+      "max_recorded_end_minus_origin_s": -789.823
+    }
+  ],
+  "checks": [
+    {
+      "check": "archived_counted_vehicle_completion",
+      "status": "passed",
+      "scope": "All four history buckets at retained buffered origins; recorded track-end proxy only"
+    },
+    {
+      "check": "weather_assumed_release_alignment",
+      "status": "passed",
+      "scope": "Archive timestamps with an assumed 60-minute publication buffer; checked in load_sources"
+    },
+    {
+      "check": "saved_processor_reproduction",
+      "status": "passed",
+      "scope": "Reloaded processor matches exported validation inputs"
+    },
+    {
+      "check": "pedestrian_actual_availability",
+      "status": "not_verified",
+      "scope": "No per-track completion or actual release timestamps in packaged pedestrian data"
+    },
+    {
+      "check": "weather_actual_publication_and_revision",
+      "status": "not_verified",
+      "scope": "Assumed release time is not a historical publication log"
+    },
+    {
+      "check": "signal_actual_availability",
+      "status": "not_verified",
+      "scope": "Archived interval inference and coverage checks do not prove online availability"
+    },
+    {
+      "check": "archive_selection_online_equivalence",
+      "status": "not_verified",
+      "scope": "Retrospective source classification, filtering and target-coverage selection remain offline"
+    },
+    {
+      "check": "runtime_per_feature_available_at_guard",
+      "status": "not_implemented",
+      "scope": "transform_inputs accepts pre-aggregated inputs without actual per-feature release timestamps"
+    }
+  ],
+  "full_real_time_acceptance": "not_passed_pending_availability_evidence",
+  "interpretation": "Vehicle proxy passes; this is not evidence that a trained model leaked, nor a live-system certificate."
+}

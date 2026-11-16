@@ -1,0 +1,15 @@
+{
+  "unique_tracks": 160,
+  "checks": 2048,
+  "failed": 0,
+  "sampled_categories": {
+    "confirmed_across_bucket_boundary": 32,
+    "confirmed_reference_disagreement": 32,
+    "reference_vehicle_not_confirmed": 32,
+    "long_confirmation_delay": 32,
+    "ordinary_confirmed_vehicle": 32
+  },
+  "raw_rows_read_in_additional_audit": 86000000,
+  "prefix_rule": "Only observations whose timestamp + assumed processing latency <= origin are received",
+  "engine_sha256": "9e6d4ff88b780895426339897b57f8713ed895cf836c9dcd7979bd2778278a64"
+}

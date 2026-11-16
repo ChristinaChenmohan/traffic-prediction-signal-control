@@ -1,0 +1,24 @@
+{
+  "selected_rule": "A3",
+  "selection_metric": {
+    "phase": "selection",
+    "rule": "A3",
+    "reference_count": 40909,
+    "confirmed_count": 41726,
+    "confirmed_not_reference": 1002,
+    "reference_not_confirmed": 185,
+    "reference_confirmation_fraction": 0.9954777677283727,
+    "confirmed_reference_agreement": 0.9759861956573839,
+    "disagreement_ratio": 0.029015620034711188,
+    "median_delay_s": 0.0,
+    "p95_delay_s": 0.3,
+    "p99_delay_s": 2.19975,
+    "maximum_delay_s": 98.701,
+    "valid_bucket_count_mae": 1.6744186046511629,
+    "signed_valid_bucket_count_difference": 780
+  },
+  "protocol_sha256": "c22d96ebb78ed38d71a2838f084c0a942a0454e7971636a7ab7c840a44e1a3ca",
+  "engine_sha256": "e8d21bb876dd6a65ea58e3800b8ea6709c3025c17ca273ad6c61fb176f1bd38b",
+  "selection_only": true,
+  "new_dates_cannot_change_choice": true
+}

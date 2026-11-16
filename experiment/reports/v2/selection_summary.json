@@ -1,0 +1,637 @@
+{
+  "protocol": {
+    "schema_version": 2,
+    "output_directory": "experiment/work/v2",
+    "assumed_processing_latency_ms": 200,
+    "maximum_confirmation_gap_ms": 500,
+    "tracking_status": "TRACKING",
+    "vehicle_class": "vehicle",
+    "chunksize": 500000,
+    "rules": [
+      {
+        "name": "A3",
+        "points": 3,
+        "minimum_run_ms": 0,
+        "minimum_prefix_vehicle_share": 0.0
+      },
+      {
+        "name": "B5",
+        "points": 5,
+        "minimum_run_ms": 300,
+        "minimum_prefix_vehicle_share": 0.75
+      },
+      {
+        "name": "B10",
+        "points": 10,
+        "minimum_run_ms": 800,
+        "minimum_prefix_vehicle_share": 0.8
+      },
+      {
+        "name": "B20",
+        "points": 20,
+        "minimum_run_ms": 1800,
+        "minimum_prefix_vehicle_share": 0.8
+      }
+    ],
+    "development": [
+      [
+        "2025-05-26T00:00:00Z",
+        "2025-05-29T00:00:00Z"
+      ]
+    ],
+    "selection": [
+      [
+        "2025-05-29T00:00:00Z",
+        "2025-05-31T00:00:00Z"
+      ]
+    ],
+    "new_date_check": [
+      [
+        "2025-04-07T00:00:00Z",
+        "2025-04-10T00:00:00Z"
+      ],
+      [
+        "2025-04-12T00:00:00Z",
+        "2025-04-13T00:00:00Z"
+      ]
+    ],
+    "new_source_dates": [
+      "2025-04-06",
+      "2025-04-07",
+      "2025-04-08",
+      "2025-04-09",
+      "2025-04-11",
+      "2025-04-12"
+    ],
+    "existing_source_dates": [
+      "2025-05-25",
+      "2025-05-26",
+      "2025-05-27",
+      "2025-05-28",
+      "2025-05-29",
+      "2025-05-30",
+      "2025-05-31",
+      "2025-06-01"
+    ],
+    "selection_gates": {
+      "minimum_reference_vehicle_confirmation_fraction": 0.98,
+      "maximum_p95_confirmation_delay_seconds": 3.0
+    },
+    "selection_objective": "Minimize (confirmed_not_reference + reference_not_confirmed) / reference_count on selection dates; tie-break by p95 delay then rule name. New-date results cannot change this choice.",
+    "new_date_acceptance": "Same gates, zero as-of future use, reproduced reference counts, and disagreement ratio no worse than A3; otherwise retain baseline and report failure, without tuning on new dates.",
+    "scope": "Vehicle-only archive replay. Old dates were already explored in v1. New raw dates are independent of v1 rule evaluation but belong to training months and had source EDA; no claim of a blind final forecasting test. Actual reception timestamps are unavailable."
+  },
+  "protocol_sha256": "c22d96ebb78ed38d71a2838f084c0a942a0454e7971636a7ab7c840a44e1a3ca",
+  "engine_sha256": "e8d21bb876dd6a65ea58e3800b8ea6709c3025c17ca273ad6c61fb176f1bd38b",
+  "raw_rows_read": 102880850,
+  "real_prefix_and_future_perturbation_checks": 2976,
+  "reference_checks": [
+    {
+      "phase": "development",
+      "grid_bins": 288,
+      "valid_target_bins": 212,
+      "common_prediction_origins": 187,
+      "reference_mismatch_cells": 0
+    },
+    {
+      "phase": "selection",
+      "grid_bins": 192,
+      "valid_target_bins": 129,
+      "common_prediction_origins": 110,
+      "reference_mismatch_cells": 0
+    }
+  ],
+  "asof_future_uses": 0,
+  "selected_rule": "A3",
+  "selected_on": "selection dates only; new dates cannot change the frozen choice",
+  "new_date_acceptance": null,
+  "stricter_rule_selected": false,
+  "retained_baseline": true,
+  "candidate_metrics": [
+    {
+      "phase": "development",
+      "rule": "A3",
+      "reference_count": 78300,
+      "confirmed_count": 79855,
+      "confirmed_not_reference": 1925,
+      "reference_not_confirmed": 370,
+      "reference_confirmation_fraction": 0.9952745849297573,
+      "confirmed_reference_agreement": 0.9758938075261411,
+      "disagreement_ratio": 0.029310344827586206,
+      "median_delay_s": 0.0,
+      "p95_delay_s": 0.301,
+      "p99_delay_s": 2.298,
+      "maximum_delay_s": 99.5,
+      "valid_bucket_count_mae": 1.9080188679245282,
+      "signed_valid_bucket_count_difference": 1512
+    },
+    {
+      "phase": "development",
+      "rule": "B5",
+      "reference_count": 78300,
+      "confirmed_count": 76598,
+      "confirmed_not_reference": 121,
+      "reference_not_confirmed": 1823,
+      "reference_confirmation_fraction": 0.9767177522349936,
+      "confirmed_reference_agreement": 0.9984203242904515,
+      "disagreement_ratio": 0.02482758620689655,
+      "median_delay_s": 0.0,
+      "p95_delay_s": 0.8,
+      "p99_delay_s": 5.500029999999999,
+      "maximum_delay_s": 94.596,
+      "valid_bucket_count_mae": 2.0341981132075473,
+      "signed_valid_bucket_count_difference": -1663
+    },
+    {
+      "phase": "development",
+      "rule": "B10",
+      "reference_count": 78300,
+      "confirmed_count": 75647,
+      "confirmed_not_reference": 53,
+      "reference_not_confirmed": 2706,
+      "reference_confirmation_fraction": 0.9654406130268199,
+      "confirmed_reference_agreement": 0.999299377371211,
+      "disagreement_ratio": 0.035236270753512135,
+      "median_delay_s": 0.0,
+      "p95_delay_s": 1.603,
+      "p99_delay_s": 6.401,
+      "maximum_delay_s": 97.297,
+      "valid_bucket_count_mae": 3.053066037735849,
+      "signed_valid_bucket_count_difference": -2573
+    },
+    {
+      "phase": "development",
+      "rule": "B20",
+      "reference_count": 78300,
+      "confirmed_count": 75028,
+      "confirmed_not_reference": 27,
+      "reference_not_confirmed": 3299,
+      "reference_confirmation_fraction": 0.95786717752235,
+      "confirmed_reference_agreement": 0.9996401343498428,
+      "disagreement_ratio": 0.04247765006385696,
+      "median_delay_s": 0.0,
+      "p95_delay_s": 2.902,
+      "p99_delay_s": 7.201,
+      "maximum_delay_s": 97.297,
+      "valid_bucket_count_mae": 3.748820754716981,
+      "signed_valid_bucket_count_difference": -3169
+    },
+    {
+      "phase": "selection",
+      "rule": "A3",
+      "reference_count": 40909,
+      "confirmed_count": 41726,
+      "confirmed_not_reference": 1002,
+      "reference_not_confirmed": 185,
+      "reference_confirmation_fraction": 0.9954777677283727,
+      "confirmed_reference_agreement": 0.9759861956573839,
+      "disagreement_ratio": 0.029015620034711188,
+      "median_delay_s": 0.0,
+      "p95_delay_s": 0.3,
+      "p99_delay_s": 2.19975,
+      "maximum_delay_s": 98.701,
+      "valid_bucket_count_mae": 1.6744186046511629,
+      "signed_valid_bucket_count_difference": 780
+    },
+    {
+      "phase": "selection",
+      "rule": "B5",
+      "reference_count": 40909,
+      "confirmed_count": 40076,
+      "confirmed_not_reference": 74,
+      "reference_not_confirmed": 907,
+      "reference_confirmation_fraction": 0.9778288396196436,
+      "confirmed_reference_agreement": 0.998153508334165,
+      "disagreement_ratio": 0.02398005328900731,
+      "median_delay_s": 0.0,
+      "p95_delay_s": 0.603,
+      "p99_delay_s": 4.602,
+      "maximum_delay_s": 72.099,
+      "valid_bucket_count_mae": 1.6046511627906976,
+      "signed_valid_bucket_count_difference": -784
+    },
+    {
+      "phase": "selection",
+      "rule": "B10",
+      "reference_count": 40909,
+      "confirmed_count": 39610,
+      "confirmed_not_reference": 48,
+      "reference_not_confirmed": 1347,
+      "reference_confirmation_fraction": 0.9670732601628004,
+      "confirmed_reference_agreement": 0.9987881848018177,
+      "disagreement_ratio": 0.03410007577794617,
+      "median_delay_s": 0.0,
+      "p95_delay_s": 1.401,
+      "p99_delay_s": 5.200909999999996,
+      "maximum_delay_s": 74.9,
+      "valid_bucket_count_mae": 2.4089147286821704,
+      "signed_valid_bucket_count_difference": -1221
+    },
+    {
+      "phase": "selection",
+      "rule": "B20",
+      "reference_count": 40909,
+      "confirmed_count": 39302,
+      "confirmed_not_reference": 28,
+      "reference_not_confirmed": 1635,
+      "reference_confirmation_fraction": 0.9600332445183212,
+      "confirmed_reference_agreement": 0.999287568062694,
+      "disagreement_ratio": 0.04065120144711433,
+      "median_delay_s": 0.0,
+      "p95_delay_s": 2.701,
+      "p99_delay_s": 6.198,
+      "maximum_delay_s": 75.099,
+      "valid_bucket_count_mae": 2.934108527131783,
+      "signed_valid_bucket_count_difference": -1502
+    }
+  ],
+  "prediction_metrics": [
+    {
+      "phase": "development",
+      "rule": "A3",
+      "arm": "overall",
+      "origins": 187,
+      "mae": 11.307486631016042,
+      "rmse": 14.8901503531733
+    },
+    {
+      "phase": "development",
+      "rule": "A3",
+      "arm": "north",
+      "origins": 187,
+      "mae": 13.962566844919786,
+      "rmse": 18.22218780339633
+    },
+    {
+      "phase": "development",
+      "rule": "A3",
+      "arm": "east",
+      "origins": 187,
+      "mae": 8.737967914438503,
+      "rmse": 10.897676738129556
+    },
+    {
+      "phase": "development",
+      "rule": "A3",
+      "arm": "south",
+      "origins": 187,
+      "mae": 8.481283422459892,
+      "rmse": 10.536415082026176
+    },
+    {
+      "phase": "development",
+      "rule": "A3",
+      "arm": "west",
+      "origins": 187,
+      "mae": 14.04812834224599,
+      "rmse": 18.028942862759955
+    },
+    {
+      "phase": "development",
+      "rule": "B5",
+      "arm": "overall",
+      "origins": 187,
+      "mae": 11.009358288770054,
+      "rmse": 14.736409491659844
+    },
+    {
+      "phase": "development",
+      "rule": "B5",
+      "arm": "north",
+      "origins": 187,
+      "mae": 13.850267379679144,
+      "rmse": 18.30519636343034
+    },
+    {
+      "phase": "development",
+      "rule": "B5",
+      "arm": "east",
+      "origins": 187,
+      "mae": 8.315508021390375,
+      "rmse": 10.519907280858561
+    },
+    {
+      "phase": "development",
+      "rule": "B5",
+      "arm": "south",
+      "origins": 187,
+      "mae": 7.957219251336898,
+      "rmse": 10.223701099461143
+    },
+    {
+      "phase": "development",
+      "rule": "B5",
+      "arm": "west",
+      "origins": 187,
+      "mae": 13.914438502673796,
+      "rmse": 17.843047148701988
+    },
+    {
+      "phase": "development",
+      "rule": "B10",
+      "arm": "overall",
+      "origins": 187,
+      "mae": 11.193850267379679,
+      "rmse": 14.971854164140774
+    },
+    {
+      "phase": "development",
+      "rule": "B10",
+      "arm": "north",
+      "origins": 187,
+      "mae": 14.502673796791443,
+      "rmse": 18.883260844116723
+    },
+    {
+      "phase": "development",
+      "rule": "B10",
+      "arm": "east",
+      "origins": 187,
+      "mae": 8.20855614973262,
+      "rmse": 10.47763087072176
+    },
+    {
+      "phase": "development",
+      "rule": "B10",
+      "arm": "south",
+      "origins": 187,
+      "mae": 7.967914438502674,
+      "rmse": 10.258164871167951
+    },
+    {
+      "phase": "development",
+      "rule": "B10",
+      "arm": "west",
+      "origins": 187,
+      "mae": 14.096256684491978,
+      "rmse": 18.028794556350135
+    },
+    {
+      "phase": "development",
+      "rule": "B20",
+      "arm": "overall",
+      "origins": 187,
+      "mae": 11.37566844919786,
+      "rmse": 15.211213496719475
+    },
+    {
+      "phase": "development",
+      "rule": "B20",
+      "arm": "north",
+      "origins": 187,
+      "mae": 15.058823529411764,
+      "rmse": 19.471904894331825
+    },
+    {
+      "phase": "development",
+      "rule": "B20",
+      "arm": "east",
+      "origins": 187,
+      "mae": 8.262032085561497,
+      "rmse": 10.50973574618056
+    },
+    {
+      "phase": "development",
+      "rule": "B20",
+      "arm": "south",
+      "origins": 187,
+      "mae": 7.957219251336898,
+      "rmse": 10.25451511354407
+    },
+    {
+      "phase": "development",
+      "rule": "B20",
+      "arm": "west",
+      "origins": 187,
+      "mae": 14.224598930481283,
+      "rmse": 18.18679076386953
+    },
+    {
+      "phase": "development",
+      "rule": "buffer15",
+      "arm": "overall",
+      "origins": 187,
+      "mae": 11.661764705882353,
+      "rmse": 15.488696930998453
+    },
+    {
+      "phase": "selection",
+      "rule": "A3",
+      "arm": "overall",
+      "origins": 110,
+      "mae": 9.781818181818181,
+      "rmse": 12.336199503162154
+    },
+    {
+      "phase": "selection",
+      "rule": "A3",
+      "arm": "north",
+      "origins": 110,
+      "mae": 10.5,
+      "rmse": 12.617087979835485
+    },
+    {
+      "phase": "selection",
+      "rule": "A3",
+      "arm": "east",
+      "origins": 110,
+      "mae": 7.9,
+      "rmse": 10.134997869668341
+    },
+    {
+      "phase": "selection",
+      "rule": "A3",
+      "arm": "south",
+      "origins": 110,
+      "mae": 7.763636363636364,
+      "rmse": 10.071562124931942
+    },
+    {
+      "phase": "selection",
+      "rule": "A3",
+      "arm": "west",
+      "origins": 110,
+      "mae": 12.963636363636363,
+      "rmse": 15.664667828646039
+    },
+    {
+      "phase": "selection",
+      "rule": "B5",
+      "arm": "overall",
+      "origins": 110,
+      "mae": 9.422727272727272,
+      "rmse": 12.094702070816718
+    },
+    {
+      "phase": "selection",
+      "rule": "B5",
+      "arm": "north",
+      "origins": 110,
+      "mae": 9.636363636363637,
+      "rmse": 12.151318671425972
+    },
+    {
+      "phase": "selection",
+      "rule": "B5",
+      "arm": "east",
+      "origins": 110,
+      "mae": 7.663636363636364,
+      "rmse": 9.997727014404097
+    },
+    {
+      "phase": "selection",
+      "rule": "B5",
+      "arm": "south",
+      "origins": 110,
+      "mae": 7.827272727272727,
+      "rmse": 9.8834112624042
+    },
+    {
+      "phase": "selection",
+      "rule": "B5",
+      "arm": "west",
+      "origins": 110,
+      "mae": 12.563636363636364,
+      "rmse": 15.486651143367427
+    },
+    {
+      "phase": "selection",
+      "rule": "B10",
+      "arm": "overall",
+      "origins": 110,
+      "mae": 9.477272727272727,
+      "rmse": 12.210464960248425
+    },
+    {
+      "phase": "selection",
+      "rule": "B10",
+      "arm": "north",
+      "origins": 110,
+      "mae": 10.145454545454545,
+      "rmse": 12.917922715077966
+    },
+    {
+      "phase": "selection",
+      "rule": "B10",
+      "arm": "east",
+      "origins": 110,
+      "mae": 7.590909090909091,
+      "rmse": 9.8585449783885
+    },
+    {
+      "phase": "selection",
+      "rule": "B10",
+      "arm": "south",
+      "origins": 110,
+      "mae": 7.8,
+      "rmse": 9.81927603330214
+    },
+    {
+      "phase": "selection",
+      "rule": "B10",
+      "arm": "west",
+      "origins": 110,
+      "mae": 12.372727272727273,
+      "rmse": 15.359036428109675
+    },
+    {
+      "phase": "selection",
+      "rule": "B20",
+      "arm": "overall",
+      "origins": 110,
+      "mae": 9.631818181818181,
+      "rmse": 12.438576358176277
+    },
+    {
+      "phase": "selection",
+      "rule": "B20",
+      "arm": "north",
+      "origins": 110,
+      "mae": 10.690909090909091,
+      "rmse": 13.634848400664046
+    },
+    {
+      "phase": "selection",
+      "rule": "B20",
+      "arm": "east",
+      "origins": 110,
+      "mae": 7.581818181818182,
+      "rmse": 9.840546917542929
+    },
+    {
+      "phase": "selection",
+      "rule": "B20",
+      "arm": "south",
+      "origins": 110,
+      "mae": 7.8,
+      "rmse": 9.788676203562042
+    },
+    {
+      "phase": "selection",
+      "rule": "B20",
+      "arm": "west",
+      "origins": 110,
+      "mae": 12.454545454545455,
+      "rmse": 15.501906041164451
+    },
+    {
+      "phase": "selection",
+      "rule": "buffer15",
+      "arm": "overall",
+      "origins": 110,
+      "mae": 10.068181818181818,
+      "rmse": 13.063481368094244
+    }
+  ],
+  "v1_disagreement_reference_classes": [
+    {
+      "phase": "development",
+      "reference_dominant_class": "misc",
+      "A3_disagreement_events": 1131,
+      "median_vehicle_fraction_full_track": 0.30434782608695654
+    },
+    {
+      "phase": "development",
+      "reference_dominant_class": "pedestrian",
+      "A3_disagreement_events": 371,
+      "median_vehicle_fraction_full_track": 0.19721577726218098
+    },
+    {
+      "phase": "development",
+      "reference_dominant_class": "two-wheeler",
+      "A3_disagreement_events": 340,
+      "median_vehicle_fraction_full_track": 0.07014869490800171
+    },
+    {
+      "phase": "development",
+      "reference_dominant_class": "vehicle",
+      "A3_disagreement_events": 83,
+      "median_vehicle_fraction_full_track": 0.47668393782383417
+    },
+    {
+      "phase": "selection",
+      "reference_dominant_class": "misc",
+      "A3_disagreement_events": 536,
+      "median_vehicle_fraction_full_track": 0.30922050348801944
+    },
+    {
+      "phase": "selection",
+      "reference_dominant_class": "pedestrian",
+      "A3_disagreement_events": 176,
+      "median_vehicle_fraction_full_track": 0.1815204446208813
+    },
+    {
+      "phase": "selection",
+      "reference_dominant_class": "two-wheeler",
+      "A3_disagreement_events": 237,
+      "median_vehicle_fraction_full_track": 0.10416666666666667
+    },
+    {
+      "phase": "selection",
+      "reference_dominant_class": "vehicle",
+      "A3_disagreement_events": 53,
+      "median_vehicle_fraction_full_track": 0.4807017543859649
+    }
+  ],
+  "scope": "Causal archived-vehicle replay; independent raw dates belong to training months and are not a blind final ML test. Actual network/ingestion logs and other feature families remain outside certification."
+}

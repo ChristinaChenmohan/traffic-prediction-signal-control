@@ -2,6 +2,8 @@
 
 本模块处理仓库现有半年派生表，输出四进口车流预测的标准输入与标签。EDA 由组员独立完成；本模块只做质量检查、时间对齐、划分、编码、缺失策略与缩放，不训练预测模型。
 
+此页描述现有十五分钟缓冲版离线对照。两轮原始轨迹实验后的主线为A3车辆前缀确认与as-of历史，见[最终时间口径方案](../experiment/docs/final_data_timing_solution.md)；新主线的半年训练表尚待重建，不能将此页147列输出直接当作新主模型输入。
+
 ## 运行
 
 本次实测环境为 Python 3.14.3。首次使用在仓库根目录执行：
@@ -19,7 +21,22 @@ python -m venv .venv-preprocessing
 .\.venv-preprocessing\Scripts\python.exe scripts/build_preprocessing_notebook.py --execute
 ```
 
-同目录 `01_sitpet_preprocessing_cells.md` 提供相同内容的 10 个 Markdown Python 代码块，方便阅读或逐块复制。三种形式由同一分块源码生成。
+同目录 `01_sitpet_preprocessing_cells.md` 提供相同内容的 Markdown Python 代码块，方便阅读或逐块复制。三种形式由同一分块源码生成；当前含 15 个代码单元。
+
+## Notebook 处理诊断图与时间验收
+
+Notebook 在组员 EDA 之外增加四张处理诊断图，均从实际数据或当前配置生成，嵌入执行输出，并保存到 `notebooks/figures/preprocessing/`：
+
+| 图 | 解释的问题 |
+| --- | --- |
+| `01_prediction_timeline.png` | 原版与带缓冲版历史区间如何变化，未来目标区间保持一致 |
+| `02_vehicle_timing_audit.png` | 同一批原版起点上的四桶车辆完成时间对比，以及原版最近桶的延迟分布 |
+| `03_quality_filter_funnel.png` | 各质量条件按顺序如何改变样本量，不重复累计剔除原因 |
+| `04_training_scaling_comparison.png` | 仅训练期的三项输入在标准化前后的尺度变化；不用于宣称模型精度改善 |
+
+原版 EDA 最近桶审计与当前保留缓冲样本的四桶审计分别报告，避免把不同分母混为同一实验。时间单位显式统一为毫秒；缺少历史或非空桶完成时间时单独报告，不能当作通过。
+
+Notebook 同时导出 `notebooks/preprocessing_timing_audit.json`，分开记录已通过的车辆完成时间代理、假设天气连接及处理器复现检查，与尚未验证的行人、天气、灯态实际可用时间和发布筛选限制。当前 `transform_inputs` 接收已汇总输入，没有逐特征实际发布时间及相应运行时校验。因此，当前可交付离线带缓冲版本，完整实时输入可用性尚未通过验收；不能用“零晚结束车辆窗口”替代这一验收。
 
 ## 本次运行结果
 

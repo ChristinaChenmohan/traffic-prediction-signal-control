@@ -1,6 +1,9 @@
 __pycache__/
 /.venv-preprocessing/
 /data/preprocessed/
+/experiment/raw/
+/experiment/cache/
+/experiment/work/
 
 /data/raw/sitpet/tracks/
 /data/raw/weather/freisaal_145/freisaal_202501_06_hourly.json
