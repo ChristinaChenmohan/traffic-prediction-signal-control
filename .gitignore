@@ -1,4 +1,6 @@
 __pycache__/
+/.venv-preprocessing/
+/data/preprocessed/
 
 /research/sitpet_full_public/raw/
 /research/sitpet_full_public/daily/
