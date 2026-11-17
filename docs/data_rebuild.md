@@ -2,6 +2,8 @@
 
 主数据覆盖 2025 年 1 月 1 日至 6 月 30 日（UTC），按仓库的[冻结协议](../experiment/configs/data_timing_solution.json)执行。车辆使用连续三个稳定机动车观测确认，点间间隔超过 500 毫秒重置。按首次入区时间归桶，按预测时刻筛选已可用事件。公开轨迹回放采用确认时间加 200 毫秒的模拟延迟，真实接收和处理时间需实测。
 
+共用训练包已提交至`data/training/sitpet_asof_v1/`。只做建模与预处理交接无需再次下载/重建半年原始轨迹；可运行`python -m traffic_preprocessing.asof --stage verify`。严格接口、起点时刻覆盖代理与已执行Notebook见[数据复用与验收补充](data_preparation.md)。本页`query_history`沿用事后档案覆盖筛选；新增`query_history_asof`只使用起点已模拟接收的观测，不能将两种覆盖口径混同。
+
 [70 条轨迹抽查](../experiment/reports/category_audit/REPORT.md)发现短暂机动车标签可能触发确认，且样本集中在少数时段。逐月、逐进口的档案参考差异随数据发布，作为质量线索。标签保持四进口未来 15 分钟的档案参考车流。
 
 ## 本地重建
@@ -9,7 +11,7 @@
 从仓库根目录执行。将两个原始目录改为本地存放 181 个 `tracks_*.csv.gz` 分区的位置，可重复传入 `--raw-dir`。使用已有的[预处理依赖](../requirements-preprocessing.txt)。
 
 ```powershell
-python -m traffic_preprocessing.a3_events --workers 8 --raw-dir '../../research/sitpet_full_public/raw' --raw-dir '../../research/sitpet_three_months/raw'
+python -m traffic_preprocessing.a3_events --workers 2 --raw-dir data/raw/sitpet/tracks --raw-dir experiment/raw
 python -m traffic_preprocessing.asof_pipeline
 ```
 

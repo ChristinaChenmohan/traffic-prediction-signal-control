@@ -2,69 +2,94 @@
 
 **Short-term Traffic Flow Prediction and Traffic Signal Assistance**
 
-本项目以奥地利萨尔茨堡（Salzburg）的一个信号路口为研究对象，使用 **SIT-PET** 作为主数据集。我们将历史车流、历史灯态、行人计数、天气和时间信息一起输入机器学习模型，预测四个进口未来 15 分钟的车流，并通过 **Blender 三维场景**展示车辆运动、预测结果与信号配时建议。
+本项目使用奥地利萨尔茨堡信号路口的 **SIT-PET v1.1** 数据，以**过去一小时的四进口车辆历史和当地日历信息**预测东、西、南、北未来15分钟的观测车流。预测结果用于研究信号配时建议，并通过 **Blender 三维场景**展示车辆运动、预测和配时之间的关系。
 
-## 项目介绍
-
-城市路口的车流会随早晚高峰、工作日与周末、天气等因素发生变化。不同方向的通行需求也不总是均衡，因此，提前了解各方向的车流变化，可以为信号灯时间分配提供参考。
-
-SIT-PET 记录了同一路口的车辆、行人轨迹和历史信号灯状态。我们按 15 分钟统计四进口机动车流量和四条斑马线的行人轨迹，再把历史车流、灯态、行人、时刻和天气对齐到下一时段的车流目标。
-
-项目将探索如何根据各进口的预测流量提出绿灯时间分配建议，同时兼顾其他进口、行人通行和基本信号切换规则。
-
-最终使用 Blender 制作路口、车辆和红绿灯的三维场景，让观众直观看到各方向的车流变化、模型预测和配时建议之间的关系。预测是否准确，以及建议是否改善通行，将分别评估。
+历史灯态、行人计数和天气已保留在来源数据中，作为**离线扩展与对照**。它们暂不进入主模型，待各自的输入可用时间得到验证后再评估加入。
 
 ## 项目目标
 
-- 利用过去一小时的车流、灯态和行人计数，以及预测起点匹配到的天气和时间信息，分别预测东、西、南、北四个进口接下来 15 分钟的观测车流。
-- 将传统机器学习模型与简单预测方法对照，分析预测误差与适用条件。
-- 根据预测结果提出信号配时建议，并用 Blender 展示。
-- 完成从数据获取、预处理到模型评估和结果解释的机器学习流程。
+- 用四段15分钟车辆历史和日历预测四进口下一段15分钟的观测车流。
+- 将传统机器学习模型与持续性等简单方法对照，分析整体及各方向误差。
+- 根据预测结果、场景当前状态及信号切换和行人约束提出配时建议。
+- 使用Blender展示，并分别评价预测与场景中的控制效果。
 
-## 数据准备
+## 当前共用训练数据
 
-### 1. 数据集
+训练包位于 [`data/training/sitpet_asof_v1/`](data/training/sitpet_asof_v1/README.md)，已随Git提交，覆盖2025年1—6月（UTC）。
 
-- **来源**　奥地利萨尔茨堡路口的 SIT-PET v1.1，公开观测期为 2025 年 1 至 6 月，采用 CC BY 4.0 许可。[SIT-PET 数据集](https://zenodo.org/records/19231310)
-- **预测目标**　分别预测东、西、南、北四个进口接下来 15 分钟的观测车流。对应列为 `east_target_first_touch`、`west_target_first_touch`、`south_target_first_touch` 和 `north_target_first_touch`。
-- **样本数**　2025 年 1 月 1 日至 6 月 30 日（UTC）一共 **17,376 个** 15 分钟时段，包含 **10,722 个**车流和天气候选窗口，其中 **9,623 个**窗口的历史灯态和行人数据也完整。[半年数据与复核说明](data/processed/sitpet_v1_1/README.md)
-- **输入**　过去一小时的四进口车流、六组历史灯态和四条斑马线行人计数，以及预测起点匹配到的六项天气和当地日历信息。
+| 集合 | 月份 | 样本数 |
+| --- | --- | ---: |
+| 训练 | 1—4月 | 7,031 |
+| 验证 | 5月 | 1,851 |
+| 测试 | 6月 | 1,840 |
+| 合计 | 半年 | **10,722** |
 
-### 2. 数据预处理
+每个起点有16个车辆历史计数和5个日历业务字段，编码后为 **27个模型特征**。四个标签依次为`east_target_first_touch`、`west_target_first_touch`、`south_target_first_touch`、`north_target_first_touch`，保持原计数单位。历史和目标区间完整落在各自集合内；处理器只在训练集拟合。
 
-- 根据机动车轨迹首次出现在进口区域的时间，按进口和 15 分钟时段汇总，每个轨迹编号计一次。
-- 检查各时段的轨迹覆盖情况，对覆盖不足的时段保留空目标值。
-- 统一交通与天气的时间基准，在每个预测起点匹配过去的小时天气，并保留数据质量标记。
-- 训练和评估时按时间顺序划分训练集、验证集和测试集。
+机动车采用冻结的 **A3连续三点确认**，相邻间隔不超过500ms。按首次入区时间归桶、按`available_at <= 预测起点`查询历史，迟确认不会回写过去的输入。
 
-### 3. 安装和读取训练数据
+## 安装、核验与读取
 
-**时间口径更新（2026-11-16）**：下方读取的9,623行表是离线来源/对照窗口。两轮轨迹试验后，主方案已冻结为A3前缀车辆确认、按`available_at`查询历史，主模型先用车辆历史与日历。[最终时间口径方案](experiment/docs/final_data_timing_solution.md) · [第二轮试验协议](experiment/docs/online_counting_v2.md)。半年as-of主训练表尚未生成；现有9,546行/147特征缓冲版保留为独立离线对照，勿将两者混为已通过实时验收的同一数据集。
+在仓库根目录执行；依赖同时包含预处理和Notebook运行环境：
 
-只使用处理好的训练表时，可以跳过 Git LFS 下载。在 Git Bash、macOS 或 Linux 中可按以下步骤操作。
+```powershell
+python -m pip install -r requirements-notebook.txt
+python -m traffic_preprocessing.asof --stage verify
+```
 
-```bash
-GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/ChristinaChenmohan/traffic-prediction-signal-control.git
-cd traffic-prediction-signal-control
-python -m pip install -r requirements.txt
+该命令校验共用训练表，重建并验证训练期处理器，不启动原始数据下载。产物位于Git忽略的`data/preprocessed/sitpet_asof_handoff_v1/`。有本地周期缓存时会追加覆盖核验；没有缓存时明确记录未执行该项检查。
+
+```python
+from pathlib import Path
+import pandas as pd
+
+data = Path("data/training/sitpet_asof_v1")
+X_train = pd.read_csv(data / "X_train_standardized.csv.gz", index_col=0, parse_dates=True)
+y_train = pd.read_csv(data / "y_train.csv.gz", index_col=0, parse_dates=True)
+assert X_train.index.equals(y_train.index)
+```
+
+线性、KNN等模型可读取`standardized`版本；树模型可读取`unscaled`版本。模型输入已编码为27列，再次变换业务输入时应使用21列原业务字段和同版本处理器。
+
+## 文档与目录
+
+| 位置 | 用途 |
+| --- | --- |
+| [数据准备与交接](docs/data_preparation.md) | 主流程、严格接口、时间覆盖与验收边界 |
+| [完整重建](docs/data_rebuild.md) | 有需要时从181个原始分区重建半年事件与训练表 |
+| [主流程Notebook](notebooks/preprocessing/01_asof_preprocessing.ipynb) | 已执行的A3数据核验、案例、处理器复现及图表 |
+| [Notebook目录](notebooks/README.md) | 主流程与旧离线对照分开存放，三种交付形式由同一源码生成 |
+| [`traffic_preprocessing/`](traffic_preprocessing/README.md) | A3提取、训练表构建、覆盖检查及交接接口 |
+| [`data/`](data/README.md) | 共用训练包、来源派生表、原始来源与本地生成数据 |
+| [`eda/`](eda/README.md) | 组员负责的来源数据EDA |
+| [`experiment/`](experiment/README.md) | 两轮规则试验、3月复核、类别抽查与冻结证据 |
+| [`research/`](research/README.md) | 来源数据重建脚本、下载索引和基础审计 |
+| [旧缓冲版说明](docs/offline_baseline.md) | 9,546行/147特征的独立离线对照 |
+
+重新执行主流程Notebook：
+
+```powershell
+python scripts/build_preprocessing_notebook.py --execute
+```
+
+测试与已发布试验证据校验。全套回归包含旧缓冲版的产物检查，首次运行先生成该本地对照输出：
+
+```powershell
+python -m traffic_preprocessing
+python -m unittest discover -s tests -v
+python -m unittest discover -s experiment/tests -v
+python experiment/verify_reports.py
 python scripts/package_sitpet.py --verify
 ```
 
-使用 PowerShell 克隆时，先执行 `$env:GIT_LFS_SKIP_SMUDGE = '1'`，再运行 `git clone`。已克隆的队友可以直接在项目根目录安装依赖、校验数据并读取压缩训练表。
+## 数据范围与结果解释
 
-```python
-import pandas as pd
+200ms处理延迟是档案回放假设，实际接收日志尚未验证。发布训练包的历史覆盖沿用事后档案标记；新增`query_history_asof`仅根据起点前已模拟接收的周期判断覆盖。当前本地缓存支持核验5,130个起点、82,080个历史计数，结果一致；其余5,592个起点尚未完成该覆盖核验，不能称全半年实时可用性已经通过。
 
-windows = pd.read_csv("data/processed/sitpet_v1_1/training_windows_with_pedestrians.csv.gz")
-print(windows.shape)
-```
+公开轨迹经过空间筛选，完整轨迹参考也不是人工真值。目标是已发布观测轨迹的进口首触计数，不等于完整上游需求或排队长度。五月参与过规则选择，六月一日及半年来源EDA已有接触，六月是时间留出，不是完全未接触的盲测。场景中的效果另行评价。
 
-### 4. 从原始数据复现
+## 来源与许可
 
-原始轨迹和信号记录可通过现有脚本从官方发布下载。半年小时天气 CSV、请求参数和路口区域文件已在仓库中。[原始数据来源](data/raw/README.md) · [完整重建步骤](data/processed/sitpet_v1_1/README.md#校验与复现)
-
-## 时间与天气信息
-
-天气由 **GeoSphere Austria 的 Salzburg Freisaal 气象站（站号 145）**补充。该站距路口约 **2.2 公里**，提供同期的小时气温、相对湿度、降水量、风速、风向和气压。[GeoSphere Austria 小时气象站数据](https://data.hub.geosphere.at/en/dataset/klima-v2-1h?lang=en)
-
-将轨迹和天气时间统一为 UTC 后，在每个 15 分钟预测起点向过去匹配已结束的小时观测。半年数据沿用一小时的发布缓冲假设，**17,376 个预测起点都匹配到了天气**。时刻、星期、周末和公共假日按萨尔茨堡当地时间标记。
+- 主数据：[SIT-PET v1.1](https://zenodo.org/records/19231310)，公开半年轨迹及灯态，采用CC BY 4.0；详见[原始来源清单](data/raw/README.md)。
+- 离线天气扩展：GeoSphere Austria Freisaal 145站同期小时观测；来源请求和发布时间假设保留在原始及派生数据说明中。
+- 来源派生表中的9,623个多数据族窗口，以及旧9,546行缓冲版用于离线对照。主模型使用本页指定的10,722行A3共用训练包。

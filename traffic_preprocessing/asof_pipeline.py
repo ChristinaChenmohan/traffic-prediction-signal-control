@@ -25,6 +25,8 @@ ORIGIN = "origin_timestamp_utc"
 BASIS = "archive_replay_confirmed_at_plus_200ms"
 EVENT_COLUMNS = ("object_id", "event_time_ms", "arm", "confirmed_at_ms",
                  "available_at_ms", "reference_vehicle")
+COUNT_COLUMNS = [f"past_{lag}m_{arm}_confirmed" for lag in (60, 45, 30, 15) for arm in ARMS]
+RAW_COLUMNS = COUNT_COLUMNS + ["local_hour", "local_minute", "local_weekday", "is_weekend", "is_public_holiday"]
 
 
 def load_grid(solution):
@@ -89,6 +91,11 @@ def bucket_counts(events, mask, grid, bin_minutes):
 
 
 def query_history(grid, events, offsets):
+    """Archived comparison profile: coverage comes from retrospective flags.
+
+    Runtime-style availability checks must use query_history_asof instead.
+    Keeping this entry point preserves the published 10,722-row dataset.
+    """
     lookup = count_index(events)
     origins = grid.index.as_unit("ms").asi8
     inputs, audit = pd.DataFrame(index=grid.index), pd.DataFrame(index=grid.index)
@@ -113,6 +120,16 @@ def query_history(grid, events, offsets):
             inputs.loc[~covered, f"past_{lag}m_{arm}_confirmed"] = pd.NA
     require(np.all(max_used <= origins), "A snapshot consumed a future-available event")
     return inputs, audit, pd.Series(max_used, index=grid.index, name="max_available_at_ms_used")
+
+
+def query_history_asof(events, cycles, origins):
+    """Count and assess occupied-cycle coverage using only observations received by t.
+
+    No target or retrospective coverage flags are accepted. Cycles remain an
+    archive-selected observation proxy, not measured detector health logs.
+    """
+    from .asof.history import build_history
+    return build_history(events, cycles, origins)
 
 
 def split_metadata(index, solution):
@@ -187,7 +204,24 @@ def validate_published_snapshots(inputs, grid):
     return checked, len(origins)
 
 
+def validate_main_inputs(inputs):
+    require(list(inputs.columns) == RAW_COLUMNS, "Expected the exact 21 upstream raw columns in order; extra/legacy fields rejected")
+    require(isinstance(inputs.index, pd.DatetimeIndex) and inputs.index.tz is not None
+            and inputs.index.is_unique and inputs.index.is_monotonic_increasing,
+            "Inputs need ordered unique timezone-aware forecast origins")
+    require((inputs.index.as_unit("ns").asi8 % 900000000000 == 0).all(), "Origins must follow the UTC 15-minute grid")
+    require(np.isfinite(inputs.to_numpy(dtype=float)).all(), "Required history/calendar cannot be missing or non-finite")
+    counts = inputs[COUNT_COLUMNS].to_numpy(float)
+    require(((counts >= 0) & (counts == np.floor(counts))).all(), "History counts must be nonnegative integers")
+    local = inputs.index.tz_convert(TZ)
+    for field, expected in (("local_hour", local.hour), ("local_minute", local.minute),
+                            ("local_weekday", local.dayofweek), ("is_weekend", local.dayofweek >= 5)):
+        require(np.array_equal(inputs[field], expected), f"Calendar disagrees with forecast origin: {field}")
+    require(inputs.is_public_holiday.isin([0, 1, False, True]).all(), "Public holiday flag must be binary")
+
+
 def encode_inputs(inputs):
+    validate_main_inputs(inputs)
     degrees = 2 * np.pi * (inputs.local_hour.to_numpy() * 60 + inputs.local_minute.to_numpy()) / 1440
     features = inputs.drop(columns=["local_hour", "local_minute", "local_weekday"]).astype(float)
     features["time_of_day_sin"], features["time_of_day_cos"] = np.sin(degrees), np.cos(degrees)
@@ -198,6 +232,10 @@ def encode_inputs(inputs):
 
 
 def fit_main_processor(train_inputs):
+    validate_main_inputs(train_inputs)
+    start, end = map(pd.Timestamp, frozen_solution()["splits"]["train"])
+    require(len(train_inputs) > 0 and (train_inputs.index - pd.Timedelta(hours=1) >= start).all()
+            and (train_inputs.index + pd.Timedelta(minutes=15) <= end).all(), "Processor fit must use the frozen training split only")
     encoded = encode_inputs(train_inputs)
     kept, dropped = training_selection(encoded)
     numeric = [column for column in kept
@@ -211,6 +249,12 @@ def fit_main_processor(train_inputs):
 
 
 def transform_main(inputs, bundle, standardized=True):
+    validate_main_inputs(inputs)
+    require(bundle.get("raw_columns") == RAW_COLUMNS, "Incompatible or legacy processor schema")
+    selected, numeric = bundle["selected_columns"], bundle["continuous_columns"]
+    require(len(selected) == len(set(selected)) and set(selected).issubset(bundle["encoded_columns"]), "Invalid selected feature schema")
+    require(numeric == [c for c in selected if c.startswith(("past_", "time_of_day_"))], "Invalid scaler column schema")
+    require(list(bundle["scaler"].feature_names_in_) == numeric, "Scaler/schema order mismatch")
     encoded = encode_inputs(inputs[bundle["raw_columns"]])
     result = encoded[bundle["selected_columns"]].copy()
     if standardized:

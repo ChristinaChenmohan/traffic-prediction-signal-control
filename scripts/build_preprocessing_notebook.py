@@ -9,8 +9,7 @@ import sys
 import nbformat
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "notebooks/01_sitpet_preprocessing.py"
-TARGET = SOURCE.with_suffix(".ipynb")
+SOURCE = ROOT / "notebooks/preprocessing/01_asof_preprocessing.py"
 
 
 def make_notebook(source=SOURCE):
