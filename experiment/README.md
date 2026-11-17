@@ -1,11 +1,13 @@
 # 车辆计数时间审计实验
 
-这里独立保存两轮实验的实现、协议、测试、Notebook、报告、图表及少量审计快照。主工程的批量预处理仍在 `traffic_preprocessing/`，组员EDA仍在 `eda/`。
+这里独立保存两轮实验及补充复核的实现、协议、测试、Notebook、报告、图表及少量审计快照。主工程的批量预处理仍在 `traffic_preprocessing/`，组员 EDA 在 `eda/`。
 
 ## 查看结果
 
 - [第一轮报告](reports/v1/REPORT.md)：八日原始轨迹、实时前缀确认与十五分钟缓冲对照。
 - [第二轮报告](reports/v2/REPORT.md)：四种确认规则、旧日期锁定选择与新增四月日期复核。
+- [3 月七日独立复核](reports/march_validation/REPORT.md)：用冻结的 A3 在另一批训练期日期验证计数可用时间和持续性预测。
+- [70 条轨迹的逐案证据抽查](reports/category_audit/REPORT.md)：类别分歧、对照轨迹及带人工复核栏的 AI 辅助判读记录。
 - [第二轮已执行Notebook](notebooks/02_online_counting_v2.ipynb)；同目录 `.py` 和 `_cells.md` 为同步源码与代码块。
 - [最终整体方案](docs/final_data_timing_solution.md) 与 [冻结配置](configs/data_timing_solution.json)。
 
@@ -18,8 +20,8 @@
 | `online_counting*.py` | 两轮计数规则；只用当前及此前观测确认 |
 | `run_*.py`、`audit_*.py` | 原始轨迹重放、案例审查与评估入口 |
 | `configs/`、`docs/` | 冻结协议和解释 |
-| `tests/` | 八项时间属性与回归测试 |
-| `reports/v1/`、`reports/v2/` | 已发布报告、CSV/JSON结果、图表、快照与来源回执 |
+| `tests/` | 时间属性与回归测试 |
+| `reports/` | 各轮实验和补充复核的报告、结果与证据 |
 | `raw/` | 新下载的原始分区；Git忽略 |
 | `work/` | 从当前代码重新运行的完整输出；Git忽略 |
 | `cache/` | 目录整理前的本地历史输出；Git忽略，不作为当前复跑输入 |
