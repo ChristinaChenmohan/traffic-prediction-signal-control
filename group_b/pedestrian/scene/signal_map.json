@@ -1,0 +1,119 @@
+{
+  "links": {
+    "0": {
+      "kind": "car",
+      "arm": "north"
+    },
+    "1": {
+      "kind": "car",
+      "arm": "east"
+    },
+    "2": {
+      "kind": "car",
+      "arm": "south"
+    },
+    "3": {
+      "kind": "car",
+      "arm": "west"
+    },
+    "4": {
+      "kind": "ped",
+      "arm": "north"
+    },
+    "5": {
+      "kind": "ped",
+      "arm": "east"
+    },
+    "6": {
+      "kind": "ped",
+      "arm": "south"
+    },
+    "7": {
+      "kind": "ped",
+      "arm": "west"
+    }
+  },
+  "crossings": {
+    "west": {
+      "edge": ":J_c3",
+      "length": 6.4,
+      "endpoints": [
+        [
+          244.8,
+          253.2
+        ],
+        [
+          244.8,
+          246.8
+        ]
+      ]
+    },
+    "north": {
+      "edge": ":J_c0",
+      "length": 6.4,
+      "endpoints": [
+        [
+          253.2,
+          255.2
+        ],
+        [
+          246.8,
+          255.2
+        ]
+      ]
+    },
+    "east": {
+      "edge": ":J_c1",
+      "length": 6.4,
+      "endpoints": [
+        [
+          255.2,
+          246.8
+        ],
+        [
+          255.2,
+          253.2
+        ]
+      ]
+    },
+    "south": {
+      "edge": ":J_c2",
+      "length": 6.4,
+      "endpoints": [
+        [
+          246.8,
+          244.8
+        ],
+        [
+          253.2,
+          244.8
+        ]
+      ]
+    }
+  },
+  "vehicle_incoming_lanes": {
+    "east": [
+      "east_in_1"
+    ],
+    "west": [
+      "west_in_1"
+    ],
+    "south": [
+      "south_in_1"
+    ],
+    "north": [
+      "north_in_1"
+    ]
+  },
+  "sidewalk_lengths": {
+    "east_in": 242.8,
+    "east_out": 242.8,
+    "west_in": 242.8,
+    "west_out": 242.8,
+    "south_in": 242.8,
+    "south_out": 242.8,
+    "north_in": 242.8,
+    "north_out": 242.8
+  },
+  "clearance_s": 9
+}
