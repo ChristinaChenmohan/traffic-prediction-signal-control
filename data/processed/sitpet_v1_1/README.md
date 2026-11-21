@@ -12,6 +12,8 @@
 
 `training_windows_with_pedestrians.csv.gz` 中的9,623个窗口为离线来源/对照版本，历史计数采用完整轨迹分类。两轮车辆时间试验后，主方案改为A3前缀确认与按起点查询可用历史；共用10,722行/27特征训练包位于`data/training/sitpet_asof_v1/`，复用和验收见[新版预处理说明](../../../docs/data_preparation.md)。当前9,546行缓冲版也属于独立离线对照。[冻结时间口径](../../../experiment/docs/final_data_timing_solution.md)
 
+本目录的完整轨迹行人表用于离线分析和 SUMO 仿真需求。车流预测实验使用[训练包内按预测时刻对齐的行人和天气特征](../../training/sitpet_asof_v1/README.md#行人和天气扩展特征)。
+
 ## 字段和统计口径
 
 - 每个训练窗口以 `origin_timestamp_utc` 标识预测起点。`past_60m_`、`past_45m_`、`past_30m_`、`past_15m_` 对应之前四个 15 分钟段。四个 `*_target_first_touch` 列是下一段的四进口观测机动车数量。

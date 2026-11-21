@@ -7,7 +7,7 @@
 - `y_<split>.csv.gz`：原计数单位的east/west/south/north未来15分钟参考目标。
 - `feature_schema.json`：21列业务输入、27列编码特征、顺序及训练期拟合信息。
 
-主输入是车辆历史与日历。历史灯态、行人和天气只保留在独立离线来源/对照中。X/y均以`origin_timestamp_utc`索引，读取后先检查索引一致。
+基线输入是车辆历史与日历。行人和天气各自提供按预测时刻对齐的扩展文件，历史灯态保留在离线来源表。X/y 均以 `origin_timestamp_utc` 为索引，读取后先检查索引一致。
 
 ```python
 from pathlib import Path
@@ -19,3 +19,15 @@ assert X.index.equals(y.index)
 ```
 
 文件已发布，不要求建模成员重跑半年轨迹。校验、处理器重建、覆盖限制见[数据准备与交接](../../../docs/data_preparation.md)；完整原始重建见[重建说明](../../../docs/data_rebuild.md)。
+
+## 行人和天气扩展特征
+
+两组扩展均覆盖现有 10,722 个预测时刻，训练 7,031 行、验证 1,851 行、测试 1,840 行，全部特征齐全。各组按 `origin_timestamp_utc` 与对应的 X 和 y 一对一对齐。做对照实验时，按需求合并对应分集的扩展列。
+
+| 特征 | 训练 | 验证 | 测试 | 核验说明 |
+| --- | --- | --- | --- | --- |
+| 行人历史（16 列） | [训练](X_train_pedestrian.csv.gz) | [验证](X_validation_pedestrian.csv.gz) | [测试](X_test_pedestrian.csv.gz) | [计数规则与截断验证](pedestrian_asof_summary.json) |
+| 天气（6 列） | [训练](X_train_weather.csv.gz) | [验证](X_validation_weather.csv.gz) | [测试](X_test_weather.csv.gz) | [匹配规则与截断验证](weather_asof_summary.json) |
+
+- **行人**按首次进入斑马线的时段归桶，使用连续 3 个稳定行人点确认，相邻点间隔不超过 500 毫秒。首次进入和类别确认都发生后，再加 200 毫秒模拟延迟才可用。半年回放跨月抽取 24 个时刻截断原始轨迹复算，结果一致。真实接收延迟和三点规则的分类准确性尚未验证。来源目录的完整轨迹行人汇总可用于离线分析及 SUMO 仿真需求。
+- **天气**来自 [Freisaal 145 站小时观测](../../raw/weather/freisaal_145/freisaal_hourly_202501_06.csv)，六列依次为气温 `tl`（°C）、相对湿度 `rf`（%）、小时降水量 `rr`（mm）、平均风速 `ff`（m/s）、平均风向 `dd`（°）和站点气压 `p`（hPa）。按 60 分钟发布延迟假设选择预测时刻已可用的最近一条观测，跨月抽取 18 个时刻截断复算，结果一致。真实发布时刻尚未验证。
