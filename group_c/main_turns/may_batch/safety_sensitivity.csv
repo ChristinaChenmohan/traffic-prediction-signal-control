@@ -1,0 +1,3 @@
+population,hours,paired_cohorts,hour_equal_delta_s,cohort_equal_delta_s,vehicle_weighted_delta_s,rf_wins,ties,xgb_wins
+all_paired_cohorts,12,120,0.25293934616786423,0.2529393461678643,-0.11028198248367337,45,50,25
+no_safety_flag_in_any_controller,12,120,0.25293934616786423,0.2529393461678643,-0.11028198248367337,45,50,25

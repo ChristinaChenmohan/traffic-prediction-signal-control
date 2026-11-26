@@ -19,18 +19,13 @@ import argparse
 from sklearn.tree import DecisionTreeRegressor
 from threadpoolctl import threadpool_limits
 from xgboost import XGBRegressor
+from forecast_metrics import ARMS, ROOT, TARGETS, local_slot, scores
 
-ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT.parent / "data/training/sitpet_asof_v1"
 TAG = "b12_train_validation_v1"
 
-ARMS = ["east", "west", "south", "north"]
-TARGETS = [f"{a}_target_first_touch" for a in ARMS]
-schema = json.loads((DATA / "feature_schema.json").read_text(encoding="utf-8-sig"))
-hashes = {}
 
-
-def read(name):
+def read(name, hashes):
     p = DATA / (name + ".csv.gz")
     hashes[p.name] = hashlib.sha256(p.read_bytes()).hexdigest()
     frame = pd.read_csv(p, index_col=0)
@@ -42,25 +37,15 @@ def read(name):
     return frame
 
 
-def scores(y, pred):
-    err = pred - y
-    return dict(mae=float(np.abs(err).mean()), rmse=float(np.sqrt(np.mean(err**2))),
-                bias_pred_minus_actual=float(err.mean()), underprediction_pct=float(100*(err < 0).mean()))
-
-
-def local_slot(index):
-    local = index.tz_convert("Europe/Vienna")
-    return local.strftime("%H:%M")
-
-
 def run(output):
     MODELS = output / "models" / TAG
     RESULTS = output / "results" / "forecast_may"
     if MODELS.exists() or RESULTS.exists():
         raise FileExistsError("Use a fresh experiment tag or archive the prior run first.")
-    splits = {}
+    schema = json.loads((DATA / "feature_schema.json").read_text(encoding="utf-8-sig"))
+    hashes, splits = {}, {}
     for split, months in [("train", [1, 2, 3, 4]), ("validation", [5])]:
-        raw, std, y = (read(f) for f in [f"X_{split}_unscaled", f"X_{split}_standardized", f"y_{split}"])
+        raw, std, y = (read(f, hashes) for f in [f"X_{split}_unscaled", f"X_{split}_standardized", f"y_{split}"])
         if not (raw.index.equals(y.index) and std.index.equals(y.index)):
             raise ValueError('Check failed: raw.index.equals(y.index) and std.index.equals(y.index)')
         if not (raw.columns.tolist() == std.columns.tolist() == schema['selected_columns']):

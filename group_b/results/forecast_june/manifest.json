@@ -1,0 +1,62 @@
+{
+  "source_commit": "ea409b53c72e9591afd8fe31851650763471b8c2",
+  "protocol_sha256": "5a7e2f3c7c16fbdc2c0b185ddae2fbe48081365375e4e9ef499f42391d635d62",
+  "prediction_sha256_before_labels": "a42d550bf4aab2ee0514132c9b09ec1a59fdcbc89bfe2e672098c4339d76f0d6",
+  "runtime": {
+    "python": "3.14.6",
+    "scikit-learn": "1.9.0",
+    "xgboost": "3.4.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.3",
+    "joblib": "1.5.3",
+    "matplotlib": "3.11.0"
+  },
+  "valid_windows": 1840,
+  "calendar_days_with_windows": 30,
+  "first_origin_utc": "2025-06-01T07:00:00+00:00",
+  "last_origin_utc": "2025-06-30T22:00:00+00:00",
+  "approach_order": [
+    "east",
+    "west",
+    "south",
+    "north"
+  ],
+  "approach_predictions_per_model": 7360,
+  "models": [
+    "persistence",
+    "linear",
+    "knn",
+    "tree",
+    "rf",
+    "xgb"
+  ],
+  "peak_total_threshold": 420.0,
+  "peak_clock_slots_vienna": [
+    "14:15",
+    "14:30",
+    "14:45",
+    "15:15",
+    "15:30",
+    "15:45",
+    "16:00",
+    "16:15",
+    "16:30",
+    "16:45",
+    "17:00",
+    "17:15",
+    "17:30",
+    "17:45"
+  ],
+  "windows_by_subset": {
+    "overall": 1840,
+    "high_volume": 426,
+    "peak_clock": 394,
+    "from_june02": 1783
+  },
+  "output_sha256": {
+    "june_mae.png": "36c58a5395c0cfeace123eab8e0e89c3dedda5b118947e1d81c9c43d5830cd48",
+    "metrics.csv": "c3af7cf37430c6ac80ef2088f800a2954bffbc900dd4f4cd24e7beaf14b9b344",
+    "paired_rf_xgb.csv": "95ed7944da57b8040f55eb14a6f0daf106c8ba95359f0cc35b8eb0cfd10bc392",
+    "predictions.csv.gz": "a42d550bf4aab2ee0514132c9b09ec1a59fdcbc89bfe2e672098c4339d76f0d6"
+  }
+}

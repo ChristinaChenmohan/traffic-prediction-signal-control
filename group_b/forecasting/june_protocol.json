@@ -1,0 +1,36 @@
+{
+  "source_commit": "ea409b53c72e9591afd8fe31851650763471b8c2",
+  "data_package": "data/training/sitpet_asof_v1",
+  "model_tag": "b12_train_validation_v1",
+  "main_model": "xgb",
+  "reference_model": "rf",
+  "models": ["persistence", "linear", "knn", "tree", "rf", "xgb"],
+  "utc_start": "2025-06-01T00:00:00Z",
+  "utc_end_exclusive": "2025-07-01T00:00:00Z",
+  "supplement_history_start": "2025-06-02T00:00:00Z",
+  "expected_windows": 1840,
+  "primary_metric": "Mean absolute error per approach per 15 minutes, weighted equally over all four approaches and all published June windows.",
+  "secondary_metrics": ["RMSE", "mean prediction minus actual", "percentage of underpredictions"],
+  "subsets": {
+    "overall": "All published June windows with one hour of history and a 15-minute target inside the UTC split.",
+    "high_volume": "Actual total across four approaches reaches the training 80th percentile (420). Used only for scoring.",
+    "peak_clock": "The 14 Europe/Vienna quarter-hour slots already selected from training and recorded in the May manifest.",
+    "from_june02": "Supplementary check: both the history and the target fall within June 2 to June 30 UTC. Same saved predictions."
+  },
+  "paired_gain": "RF absolute error minus XGBoost absolute error on the same timestamps and approaches. Positive favors XGBoost.",
+  "paired_interval": {"block_days": 3, "resamples": 20000, "seed": 42, "confidence": 0.95, "calendar": "circular contiguous UTC day blocks; weight by number of scored observations"},
+  "scope": "One evaluation of May-selected model packages. No fit or parameter selection on June. Archived windows have retrospective coverage eligibility. Earlier source diagnostics included June 1 and half-year EDA.",
+  "git_blobs": {
+    "data/training/sitpet_asof_v1/feature_schema.json": "3492d52cc9105f0fcd45bd158d14d8f62ea87333",
+    "data/training/sitpet_asof_v1/X_test_unscaled.csv.gz": "81eb28c0edb03c5c48c2bb5ef596035316abb741",
+    "data/training/sitpet_asof_v1/X_test_standardized.csv.gz": "3d1ccdb9f552a47c51a4df782fea298d250e6fb0",
+    "data/training/sitpet_asof_v1/y_test.csv.gz": "db7e7b0f4cbe452568ed057cc7df31c99eb18bb0",
+    "group_b/results/forecast_may/manifest.json": "068141e3d8373bca7e4a21d5093852c75d448103",
+    "group_b/models/b12_train_validation_v1/persistence.joblib": "8c681d56cac9cd94f1c098df9bdcc149c8792dd5",
+    "group_b/models/b12_train_validation_v1/linear.joblib": "768f3c45e6cae0cde164c2d1dbdfca27562c36ef",
+    "group_b/models/b12_train_validation_v1/knn.joblib": "6c5b026278ba7b08169daa6fc85100d1a80367af",
+    "group_b/models/b12_train_validation_v1/tree.joblib": "f226335325c38719b8f29b038eb728d55b0861bc",
+    "group_b/models/b12_train_validation_v1/rf.joblib": "3f3a9f53c61b6d7a19958a83ff7f4f3756dddfd0",
+    "group_b/models/b12_train_validation_v1/xgb.joblib": "722b8ad782317cd60d3b54067260e5dd8425362c"
+  }
+}

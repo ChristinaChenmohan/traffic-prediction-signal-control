@@ -1,0 +1,158 @@
+{
+  "scope": "Main signalized junction and its four pedestrian crossings",
+  "reference": "Local west_then_east release before removing the three static NW slip-road meshes",
+  "pilot_utc": [
+    "2025-05-01T07:45:00Z",
+    "2025-05-01T08:45:00Z"
+  ],
+  "seed": 42,
+  "scheme": "west_then_east",
+  "templates_reopened": 2,
+  "turn_replays_reopened": 3,
+  "legacy_slip_meshes_per_old_file": 3,
+  "legacy_slip_meshes_per_new_file": 0,
+  "motion_fingerprint_definition": "SHA-256 of the same replay IDs, frame-one values, timing, animation channels, keyframe frames/values and their interpolation",
+  "animation_fingerprints": {
+    "blender/fixed_replay_nw.blend": {
+      "before": {
+        "vehicles": "ccc3ca93bffbccc717ed055006adc42382093091c374de5630ffcc97a905f66f",
+        "pedestrians": "50baf678dcdfdf2fca9ab94b9e412caea6e6e164c53fe1edbe57f3adfddc104b",
+        "signals": "3bc88385546b9563f31bb40ad5fc6e6f52b9a623f5f356003551ace1aaf16b13"
+      },
+      "after": {
+        "vehicles": "ccc3ca93bffbccc717ed055006adc42382093091c374de5630ffcc97a905f66f",
+        "pedestrians": "50baf678dcdfdf2fca9ab94b9e412caea6e6e164c53fe1edbe57f3adfddc104b",
+        "signals": "3bc88385546b9563f31bb40ad5fc6e6f52b9a623f5f356003551ace1aaf16b13"
+      }
+    },
+    "blender/xgb_replay_nw.blend": {
+      "before": {
+        "vehicles": "d675e91d0205eb902b229d9426ed28b4391ebb6da7cdfa9ae601b6e9e8e4efcf",
+        "pedestrians": "191f1023845c69acc12eda7d2380c1917fc7d3fb23bc0cc5f429fc7cf7eec474",
+        "signals": "75865c897d1bb61dec26247dfe003827b64e76d601d6fd75ac06f72bc77235e8"
+      },
+      "after": {
+        "vehicles": "d675e91d0205eb902b229d9426ed28b4391ebb6da7cdfa9ae601b6e9e8e4efcf",
+        "pedestrians": "191f1023845c69acc12eda7d2380c1917fc7d3fb23bc0cc5f429fc7cf7eec474",
+        "signals": "75865c897d1bb61dec26247dfe003827b64e76d601d6fd75ac06f72bc77235e8"
+      }
+    },
+    "main_turns/pilot/fixed/fixed_turns.blend": {
+      "before": {
+        "vehicles": "81fdfc1bdbcf3a28c7afc96fafc16f361034dffd321e6535ff234e856d3b5471",
+        "pedestrians": "1e3aecc103a52a31dbf9021cbc9e4b13b4f6ae39d24b894615f43e366bbfa5f5",
+        "signals": "537a2f51482dec0287ee109bf9b7734e4119b1d7b03860dcfd1ef352367d8a16"
+      },
+      "after": {
+        "vehicles": "81fdfc1bdbcf3a28c7afc96fafc16f361034dffd321e6535ff234e856d3b5471",
+        "pedestrians": "1e3aecc103a52a31dbf9021cbc9e4b13b4f6ae39d24b894615f43e366bbfa5f5",
+        "signals": "537a2f51482dec0287ee109bf9b7734e4119b1d7b03860dcfd1ef352367d8a16"
+      }
+    },
+    "main_turns/pilot/rf/rf_turns.blend": {
+      "before": {
+        "vehicles": "3dbe10552a8fa40679a81e40a0becf602f1b28ccabb84f8fab552967c6ca4d38",
+        "pedestrians": "1e3aecc103a52a31dbf9021cbc9e4b13b4f6ae39d24b894615f43e366bbfa5f5",
+        "signals": "cf9e1974123ec1790c95046788b3a3b8996765b901482dff00377112e00c8f49"
+      },
+      "after": {
+        "vehicles": "3dbe10552a8fa40679a81e40a0becf602f1b28ccabb84f8fab552967c6ca4d38",
+        "pedestrians": "1e3aecc103a52a31dbf9021cbc9e4b13b4f6ae39d24b894615f43e366bbfa5f5",
+        "signals": "cf9e1974123ec1790c95046788b3a3b8996765b901482dff00377112e00c8f49"
+      }
+    },
+    "main_turns/pilot/xgb/xgb_turns.blend": {
+      "before": {
+        "vehicles": "882850fc20440158dc7b9a778537e9c2a92d892713830bb7324c58165aa2a176",
+        "pedestrians": "1e3aecc103a52a31dbf9021cbc9e4b13b4f6ae39d24b894615f43e366bbfa5f5",
+        "signals": "1fe6765b01d36367d1633c8205d35adf4086018bc31207442b750e6737d62a07"
+      },
+      "after": {
+        "vehicles": "882850fc20440158dc7b9a778537e9c2a92d892713830bb7324c58165aa2a176",
+        "pedestrians": "1e3aecc103a52a31dbf9021cbc9e4b13b4f6ae39d24b894615f43e366bbfa5f5",
+        "signals": "1fe6765b01d36367d1633c8205d35adf4086018bc31207442b750e6737d62a07"
+      }
+    }
+  },
+  "pilot_comparison": {
+    "fixed": {
+      "vehicles": 973,
+      "pedestrians": 217,
+      "trajectory_samples_checked": 180388,
+      "light_states_checked": 57600,
+      "individual_vehicle_wait_max_change_s": 0,
+      "individual_pedestrian_wait_max_change_s": 0,
+      "vehicle_mean_wait_recomputed_s": 219.10996916752313,
+      "pedestrian_mean_wait_recomputed_s": 43.53917050691244,
+      "archived_files_sha256_same_before_and_after": {
+        "trajectories.xml.gz": "18355b7e73fe9575a9346820c14c03f1839b8a9e3fb1fadf7a1937b870588deb",
+        "tls.xml": "5900d4d85671842783d1053250ac568fd8aa80ed018aba61b60b32cda45e1909",
+        "vehicle_events.csv": "0f74d7e297c3cf19d52ed22f25a7512969263b13093a3579e97d72d85e206d03",
+        "pedestrian_events.csv": "240bab7329fd772dc87cffda462cf127d9c28f08db575176f322da42d88afa7b",
+        "trips.xml": "3b97488825f3fcf229b082e4b923ab2c8e3e23c8407d964b2c720c460d767e7c",
+        "checks.json": "a3a2d53cfa482d997a946c99a5d8df5544ebf0ace39cc201e58f5c32265a06ba",
+        "control.add.xml": "44d8141e9939fa2d38dfd3b7b149a527ea3e0bb5f297a8816d412d9b113a09f9"
+      }
+    },
+    "rf": {
+      "vehicles": 973,
+      "pedestrians": 217,
+      "trajectory_samples_checked": 89705,
+      "light_states_checked": 57600,
+      "individual_vehicle_wait_max_change_s": 0,
+      "individual_pedestrian_wait_max_change_s": 0,
+      "vehicle_mean_wait_recomputed_s": 39.24665981500514,
+      "pedestrian_mean_wait_recomputed_s": 43.53917050691244,
+      "archived_files_sha256_same_before_and_after": {
+        "trajectories.xml.gz": "de345f01ae941b86069925a82ffc02847d0fa415934871a47ea6737bda512f31",
+        "tls.xml": "ecdacb97931da835b583f96406ec88dd35b55909e3cfdb5527d8d65f42adb2cb",
+        "vehicle_events.csv": "72b618009c8ce31ead7d67c7d7bcbfc010f36b904226a64c49d7f31d218d243b",
+        "pedestrian_events.csv": "240bab7329fd772dc87cffda462cf127d9c28f08db575176f322da42d88afa7b",
+        "trips.xml": "88b41a0ee446fca11fed67327f352c615a0d7307a8af9ac1619340a5a4bbacfa",
+        "checks.json": "a3a2d53cfa482d997a946c99a5d8df5544ebf0ace39cc201e58f5c32265a06ba",
+        "control.add.xml": "d6fd1e2a4949784e6d17bc85212de077efbe205fb47d0514f30e61e97ba52e38"
+      }
+    },
+    "xgb": {
+      "vehicles": 973,
+      "pedestrians": 217,
+      "trajectory_samples_checked": 95590,
+      "light_states_checked": 57600,
+      "individual_vehicle_wait_max_change_s": 0,
+      "individual_pedestrian_wait_max_change_s": 0,
+      "vehicle_mean_wait_recomputed_s": 44.776978417266186,
+      "pedestrian_mean_wait_recomputed_s": 43.53917050691244,
+      "archived_files_sha256_same_before_and_after": {
+        "trajectories.xml.gz": "b13c3218a3f59c0f4c47dcc9122737bbbe94cdccf6021d92784ef593b1731367",
+        "tls.xml": "e8fd95ea2337cbdd11c3621a8d7d890adb1c8f2d1f028b1c0eabaf5f7537af85",
+        "vehicle_events.csv": "142403bc8dd0f10c91321964b7368afea0c9228247aa48200cfbd07589a7d2fe",
+        "pedestrian_events.csv": "240bab7329fd772dc87cffda462cf127d9c28f08db575176f322da42d88afa7b",
+        "trips.xml": "bd95662cddbd69e738b66ed1dc4ee6a76eb1099ae61b0832c8c3639eaf9d98a0",
+        "checks.json": "a3a2d53cfa482d997a946c99a5d8df5544ebf0ace39cc201e58f5c32265a06ba",
+        "control.add.xml": "14d6b4ca187f4ca5c5faf93c80f0c6c2ce227c59ee258d2d48923b23ac136c62"
+      }
+    }
+  },
+  "may_batch": {
+    "archived_runs": 360,
+    "paired_cohorts": 120,
+    "recomputed_sumo_runs": 0,
+    "archived_files_sha256_same_before_and_after": {
+      "summary.csv": "5b93600ae43784d6f87bf2d0ef6293c486762b25e1005ea0df070e22fd75632c",
+      "runs.csv": "2081f1f56f1667b7a08172e729c9a1aefbb0d17ffd7b0742f530654fe4a9ab6a",
+      "directions.csv": "b1e2d48402758d50b68e95a8fa23119e3d03d3dacc504d821c7bd65762fc88ad",
+      "verification.json": "a65a51f95a1698edb53ddfaa2b64c5703494d17024aca0edeebec3f8ed099aeb"
+    }
+  },
+  "retained_classification_records": {
+    "c_evidence_file_count": 22,
+    "b_audit_file_count": 6,
+    "identical_to_reference": true,
+    "key_evidence_sha256": {
+      "main_turns/training/slip_passages.csv.gz": "31776e463b810c1cfdc72df88290280bf0ffc591fff908d7dcd183c2824b457a",
+      "main_turns/training/training_entry_ledger.csv.gz": "37cfab560bba42e6642234a35b0373a5dd91d85c09b397b5c1b71cb9ad12ade5",
+      "main_turns/pilot_input_audit/slip_membership.csv": "0ceb6bfecc79bacb0b0d4d907c05f99e8731a034284de53e8dd501bf46abb34d",
+      "main_turns/may_batch/slip_passages.csv": "8bc8785da0d370217c5ebd067dfe47beb7a1f18d0df3bfc2525fa1f995303280"
+    }
+  }
+}

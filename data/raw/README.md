@@ -13,11 +13,11 @@
 
 ## 下载原始轨迹与信号
 
-在仓库根目录运行以下命令，从 [SIT-PET v1.1](https://zenodo.org/records/19231310) 下载 181 天轨迹和官方信号压缩包。原始轨迹放在本地 `research/sitpet_full_public/raw/`，下载支持断点续传。[原始轨迹索引](../processed/sitpet_v1_1/raw_tracks_index.json)
+在仓库根目录运行以下命令，从 [SIT-PET v1.1](https://zenodo.org/records/19231310) 下载 181 天轨迹和官方信号压缩包。原始轨迹放在本地 `group_a/research/sitpet_full_public/raw/`，下载支持断点续传。[原始轨迹索引](../processed/sitpet_v1_1/raw_tracks_index.json)
 
 ```bash
-python research/sitpet_three_months/download.py --full
-python research/sitpet_week_validation/signals/download_signals.py
+python group_a/research/sitpet_three_months/download.py --full
+python group_a/research/sitpet_week_validation/signals/download_signals.py
 ```
 
 完整的处理步骤见[半年数据复现说明](../processed/sitpet_v1_1/README.md#校验与复现)。轨迹、信号和[小时气象站数据](https://data.hub.geosphere.at/en/dataset/klima-v2-1h)均采用 CC BY 4.0 许可。

@@ -26,7 +26,7 @@ A 组每条斑马线每 15 分钟记录进入次数。每次进入对应一个�
 
 ## 本地复现
 
-从本目录执行。SUMO 部分使用上级 requirements-sumo.txt 的环境，绘图使用含 matplotlib 的模型环境。默认行人输入指向仓库内 A 组派生表，读取在五月最后一个窗口停止。建议使用新的输出目录，避免覆盖已有结果。
+从本目录执行。SUMO 使用上级 requirements-sumo.txt 的环境，绘图使用含 matplotlib 的模型环境。行人需求来自 A 组派生表，读取至五月最后一个窗口。下列命令将单小时和批量结果分别写入 `pilot_rerun` 和 `batch_rerun`。
 
 ```powershell
 python run_pedestrians.py pilot --output pilot_rerun
@@ -35,7 +35,7 @@ python run_pedestrians.py batch --output batch_rerun --cache "$env:TEMP/group_b_
 python summarize.py batch_rerun --plot
 
 blender -b --factory-startup --python-exit-code 1 -P blender_replay.py -- pilot_rerun/xgb
-blender -b pilot_rerun/xgb/xgb_replay.blend --python-exit-code 1 -P verify_blend.py
+blender -b pilot_rerun/xgb/xgb_replay.blend --python-exit-code 1 -P ../../group_c/blender/verify_replay.py -- pilot_rerun/xgb --original-scene
 ```
 
 ped_scene.py 可从 B3 源路网重新生成含行人的 scene；ped_inputs.py 负责按窗口匹配和选时，ped_run.py 负责配对需求与信号，ped_measure.py 从实际轨迹和行程表提取等待、队列与核查结果。fixed 文件的烘焙与验证命令使用相同格式，将 xgb 替换为 fixed 即可。

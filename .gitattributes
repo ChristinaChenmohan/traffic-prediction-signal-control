@@ -3,3 +3,18 @@ data/raw/sitpet/signals/signal_states.csv.gz filter=lfs diff=lfs merge=lfs -text
 data/processed/sitpet_v1_1/*.csv.gz -text
 data/processed/sitpet_v1_1/*.json text eol=lf
 experiment/reports/** -text
+group_b/forecasting/june_protocol.json -text
+group_b/results/forecast_june/*.csv -text
+
+# Preserve the exact inputs and source files identified in the SUMO run receipts.
+*.rou.xml -text
+group_b/simulation/sumo_core.py -text
+group_b/pedestrian/ped_run.py -text
+group_b/pedestrian/ped_scene.py -text
+group_b/pedestrian/scene/signal_map.json -text
+group_b/pedestrian/batch/selection.json -text
+group_c/main_turns/src/*.py text eol=lf
+group_c/main_turns/scene/junction.net.xml -text
+group_c/main_turns/scene/signal_map.json -text
+group_c/main_turns/training/routing_policy.json -text
+group_c/main_turns/training/turn_shares.csv -text

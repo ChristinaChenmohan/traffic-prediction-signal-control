@@ -20,3 +20,6 @@ if __name__ == "__main__":
                     link_index_to_approach=sim.link_map(net),
                     sumo_version=subprocess.check_output([sim.binary("sumo"),"--version"]).decode().splitlines()[0])
     (out/"manifest.json").write_text(json.dumps(manifest,indent=2),encoding="utf8")
+    for log in out.glob("*/sumo.log"):
+        if not log.stat().st_size:
+            log.unlink()

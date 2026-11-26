@@ -16,7 +16,7 @@
 .\.venv-preprocessing\Scripts\python.exe experiment/run_online_counting_v2.py --existing-only
 # 上一步生成selection_lock.json；只有锁定后才处理和评价新日期。
 .\.venv-preprocessing\Scripts\python.exe experiment/run_online_counting_v2.py
-.\.venv-preprocessing\Scripts\python.exe -m unittest discover -s tests -v
+.\.venv-preprocessing\Scripts\python.exe -m unittest discover -s group_a/tests -v
 .\.venv-preprocessing\Scripts\python.exe -m unittest discover -s experiment/tests -v
 ```
 

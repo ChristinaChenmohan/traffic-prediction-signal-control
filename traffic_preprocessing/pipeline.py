@@ -452,7 +452,7 @@ def run(config_path, output_override=None):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--config", type=Path, default=ROOT / "configs/preprocessing.json")
+    parser.add_argument("--config", type=Path, default=ROOT / "group_a/configs/preprocessing.json")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     run(args.config, args.output)

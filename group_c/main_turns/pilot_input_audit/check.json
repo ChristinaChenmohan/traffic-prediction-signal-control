@@ -1,0 +1,17 @@
+{
+  "origins": [
+    "2025-05-01 07:45:00+00:00",
+    "2025-05-01 08:00:00+00:00",
+    "2025-05-01 08:15:00+00:00",
+    "2025-05-01 08:30:00+00:00"
+  ],
+  "B_entries": 973,
+  "reconciled_cells": 16,
+  "classification": {
+    "straight": 401,
+    "left": 391,
+    "no_continuous_outlet": 125,
+    "right": 55,
+    "pass_class_uncertain": 1
+  }
+}

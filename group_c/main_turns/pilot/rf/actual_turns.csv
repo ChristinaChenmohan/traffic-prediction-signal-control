@@ -1,0 +1,13 @@
+arm,move,planned,observed_out,arrived,mean_wait_s
+north,right,0,0,0,
+north,straight,90,88,88,29.133333333333333
+north,left,165,159,159,35.67878787878788
+east,right,37,36,36,42.75675675675676
+east,straight,94,93,93,50.351063829787236
+east,left,13,13,13,41.53846153846154
+south,right,0,0,0,
+south,straight,71,70,70,24.95774647887324
+south,left,4,4,4,28.0
+west,right,8,8,8,47.625
+west,straight,283,269,269,41.86219081272085
+west,left,208,204,204,41.87980769230769

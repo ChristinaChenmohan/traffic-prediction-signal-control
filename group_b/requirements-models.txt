@@ -6,4 +6,5 @@ xgboost==3.4.1
 joblib==1.5.3
 threadpoolctl==3.5.0
 matplotlib==3.11.0
+pillow==12.2.0
 tzdata==2026.2

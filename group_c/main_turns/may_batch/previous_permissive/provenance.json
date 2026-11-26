@@ -1,0 +1,32 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "selection_sha256": "45ac905580da566fff3f800785500dce87e82a466e52b242be7702b62c08ded8",
+  "hours": 12,
+  "paired_cohorts": 120,
+  "runs": 360,
+  "hashes": {
+    "group_c/main_turns/may_batch/run_batch.py": "9e674468cd1b1487bad9e30da69d49d710fde74a6a8ffd57a5095fb41d571531",
+    "group_c/main_turns/src/pilot.py": "aa9800b9eb164817eef03b04c2f831abff90c615a4a4bef582a8ab03571e4e5e",
+    "group_c/main_turns/src/calibrate.py": "2a94d34dac3d45d12946a29f8bec4142136995aa6ca56288c8188aba358e38cc",
+    "group_c/main_turns/src/verify_sumo.py": "d94b705b238a6f5f40e04e24bc4ae413602f100f6f3486dfce0327d343964ebb",
+    "group_b/simulation/sumo_core.py": "3815b1b99c116abb5c6b9e18661f5848e346b5b19df9142a90ff1684aab24fa8",
+    "group_b/pedestrian/ped_run.py": "3a39cf2b3903feb2de4ae20afb855be596bc21cea96670a5485b5109c7a34ef2",
+    "group_b/pedestrian/ped_scene.py": "b0ba8839da9db7805720d1091a0d656fbe0e784b3ab455e968f213bf6b8a5b77",
+    "group_b/pedestrian/scene/signal_map.json": "8d8bc1a550e28bfeedc51a7f9f70b4a6b540be00052c634df03ee9be1c9c01f8",
+    "group_c/main_turns/scene/junction.net.xml": "119527645714020ab1e295bdaf2e5d35b90385cd818efef8fdb39305fb4988f0",
+    "group_c/main_turns/scene/signal_map.json": "47ef143c8a7e2e98b38ce4825f0e6ba4b931e736abe0d0d9e139186b27e4be71",
+    "group_c/main_turns/training/routing_policy.json": "450178363197e2b59096eb75e5f7eb94af0bd8492d0555b649d892b9be072832",
+    "SUMO executable": "6913a1825c0eba84de8e0520f728e4ec57a469267a5465dbf5f4306870c10d07"
+  }
+}

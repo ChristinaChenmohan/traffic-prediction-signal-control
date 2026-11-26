@@ -14,7 +14,7 @@ def main():
     parser.add_argument("--group", choices=("v1", "v2", "all"), default="v2")
     args = parser.parse_args()
     config = json.loads((ROOT / "experiment/configs/online_counting_v2.json").read_text(encoding="utf-8"))
-    spec = importlib.util.spec_from_file_location("sitpet_limited_download", ROOT / "research/sitpet_three_months/download.py")
+    spec = importlib.util.spec_from_file_location("sitpet_limited_download", ROOT / "group_a/research/sitpet_three_months/download.py")
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     downloader = module.download_week

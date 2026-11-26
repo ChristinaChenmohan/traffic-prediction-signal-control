@@ -1,0 +1,13 @@
+classification,retained_B_entries
+entry_on_confirmed_slip,7
+entry_on_possible_slip,1
+left,798213
+no_continuous_outlet,280131
+no_main_core_evidence,2135
+other_inlet_before_outlet,966
+overlaps_confirmed_slip,1
+pass_class_uncertain,1129
+returned_to_inlet,317
+right,105647
+straight,1206552
+u_turn,268

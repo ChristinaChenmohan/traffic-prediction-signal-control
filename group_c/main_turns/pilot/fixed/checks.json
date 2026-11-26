@@ -1,0 +1,13 @@
+{
+  "ew_simultaneous_release_seconds": 0,
+  "pedestrian_signal_mismatch_seconds": 0,
+  "red_car_entries": [],
+  "red_ped_entries": [],
+  "occupied_crossing_with_conflicting_release": [],
+  "car_body_on_occupied_crossing": [],
+  "collisions": 0,
+  "FCD_absolute_stop_difference_s": 0.0,
+  "FCD_outside_rounding_bounds": [],
+  "waiting_area_person_seconds": 9448,
+  "pedestrian_event_wait_sum_s": 9448
+}

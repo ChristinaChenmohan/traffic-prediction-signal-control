@@ -10,7 +10,7 @@
 | [training_windows_with_history_signals.csv.gz](training_windows_with_history_signals.csv.gz) | 10,722 | 车流和天气合格的窗口，含过去四段灯态与完整性标记 |
 | [training_windows_with_pedestrians.csv.gz](training_windows_with_pedestrians.csv.gz) | 9,623 | 车流、天气、灯态和行人均通过覆盖检查的窗口 |
 
-`training_windows_with_pedestrians.csv.gz` 中的9,623个窗口为离线来源/对照版本，历史计数采用完整轨迹分类。两轮车辆时间试验后，主方案改为A3前缀确认与按起点查询可用历史；共用10,722行/27特征训练包位于`data/training/sitpet_asof_v1/`，复用和验收见[新版预处理说明](../../../docs/data_preparation.md)。当前9,546行缓冲版也属于独立离线对照。[冻结时间口径](../../../experiment/docs/final_data_timing_solution.md)
+`training_windows_with_pedestrians.csv.gz` 中的9,623个窗口为离线来源/对照版本，历史计数采用完整轨迹分类。两轮车辆时间试验后，主方案改为A3前缀确认与按起点查询可用历史；共用10,722行/27特征训练包位于`data/training/sitpet_asof_v1/`，复用和验收见[新版预处理说明](../../../group_a/docs/data_preparation.md)。当前9,546行缓冲版也属于独立离线对照。[冻结时间口径](../../../experiment/docs/final_data_timing_solution.md)
 
 本目录的完整轨迹行人表用于离线分析和 SUMO 仿真需求。车流预测实验使用[训练包内按预测时刻对齐的行人和天气特征](../../training/sitpet_asof_v1/README.md#行人和天气扩展特征)。
 
@@ -28,19 +28,19 @@
 在仓库根目录校验已入库的汇总文件，无须下载原始轨迹：
 
 ```bash
-python scripts/package_sitpet.py --verify
+python group_a/scripts/package_sitpet.py --verify
 ```
 
 从原始数据重建需要 Python 3.9 或以上版本和约 40 GB 的公开轨迹存储空间。下载脚本支持从已保存的数据块续传。使用仓库内的[小时天气 CSV 和请求说明](../../raw/README.md)完成天气匹配。
 
 ```bash
 python -m pip install -r requirements.txt
-python research/sitpet_three_months/download.py --full
-python research/sitpet_week_validation/signals/download_signals.py
-python research/sitpet_three_months/build.py --full
-python research/sitpet_full_public/match_history_signals.py
-python research/sitpet_full_public/match_pedestrians.py
-python scripts/package_sitpet.py
+python group_a/research/sitpet_three_months/download.py --full
+python group_a/research/sitpet_week_validation/signals/download_signals.py
+python group_a/research/sitpet_three_months/build.py --full
+python group_a/research/sitpet_full_public/match_history_signals.py
+python group_a/research/sitpet_full_public/match_pedestrians.py
+python group_a/scripts/package_sitpet.py
 ```
 
 ## 数据来源和许可
