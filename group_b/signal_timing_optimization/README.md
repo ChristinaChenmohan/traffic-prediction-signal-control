@@ -19,4 +19,8 @@ python -m group_b.signal_timing_optimization.pipeline.train fit --output runs/ti
 
 在 SUMO 中加载 `simulation/junction.net.xml` 和 `simulation/signal_programs.add.xml`，并提供该次回放的需求文件。模型调用在 `pipeline/apply_timing.py`。也可从仓库根目录运行 `python -m group_b.signal_timing_optimization.pipeline.apply_timing input.json --run path/to/timing` 得到信号方案编号。
 
+### C 组直接使用
+
+定版模型在 [artifacts/svr.joblib](artifacts/svr.joblib)。调用 `choose_plan(forecast, queues)` 或运行 `python -m group_b.signal_timing_optimization.pipeline.apply_timing input.json` 即可用这份模型选配时。若要使用自己训练目录中的模型，再指定 `--run`。
+
 全量 5 月验证选中 SVR。相对同规则下的固定配时，车辆等待降低 **9.7%**，期末排队降低 **13.0%**。6 月留给 C 组独立检验。 [配时报告](REPORT.md)

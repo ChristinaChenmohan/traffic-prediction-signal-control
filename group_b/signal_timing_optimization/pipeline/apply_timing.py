@@ -36,8 +36,8 @@ MODELS = ("svr", "knn", "xgb", "linear", "rf")
 
 
 @lru_cache(maxsize=5)
-def load_model(run, model):
-    return joblib.load(run / "models" / f"{model}.joblib")
+def load_model(path):
+    return joblib.load(path)
 
 
 def choose_plan(forecast, queues, model="svr", run=None):
@@ -50,9 +50,13 @@ def choose_plan(forecast, queues, model="svr", run=None):
         return f"pilot_{FIXED}"
     if model not in MODELS:
         raise ValueError(f"Unknown model {model!r}")
-    if run is None:
-        raise ValueError("Supply the timing training output directory.")
-    saved = load_model(Path(run).resolve(), model)
+    if run is not None:
+        model_path = Path(run).resolve() / "models" / f"{model}.joblib"
+    elif model == "svr":
+        model_path = Path(__file__).resolve().parents[1] / "artifacts" / "svr.joblib"
+    else:
+        raise ValueError("Supply --run for models other than the bundled SVR.")
+    saved = load_model(model_path)
     rows = pd.DataFrame([forecast | queues | dict(zip(GREEN_COLUMNS, green)) for green in ACTIONS])
     if model == "linear":
         from ..models.ridge_regression import add_interactions
@@ -71,7 +75,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("input", type=Path, help="JSON with forecast and queues")
     parser.add_argument("--model", choices=(*MODELS, "fixed"), default="svr")
-    parser.add_argument("--run", type=Path, help="Timing output directory")
+    parser.add_argument("--run", type=Path, help="Use a training output directory instead of the bundled SVR")
     args = parser.parse_args()
     data = json.loads(args.input.read_text(encoding="utf-8-sig"))
     print(choose_plan(data["forecast"], data["queues"], args.model, args.run))
