@@ -1,5 +1,0 @@
-group,hour_utc,seed,mode,second,kind,lane,collider,collider_move,victim,victim_move
-regular,2025-05-04 15:00:00+00:00,42,rf,2740.0,junction,:J_19_0,west.2.99,west.left,east.3.34,east.straight
-regular,2025-05-04 15:00:00+00:00,42,xgb,2740.0,junction,:J_19_0,west.2.99,west.left,east.3.34,east.straight
-peak,2025-05-28 11:00:00+00:00,46,rf,580.0,junction,:J_10_0,west.0.191,west.straight,east.0.24,east.left
-peak,2025-05-28 11:00:00+00:00,46,xgb,580.0,junction,:J_10_0,west.0.191,west.straight,east.0.24,east.left

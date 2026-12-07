@@ -1,0 +1,20 @@
+# Group B environment tested with Python 3.10.
+
+# Data processing and local time zones
+numpy==2.2.6
+pandas==2.3.3
+tzdata==2026.3
+
+# Machine learning, model persistence, and thread limits
+scipy==1.15.3
+scikit-learn==1.7.2
+xgboost==3.1.3
+joblib==1.5.3
+threadpoolctl==3.6.0
+
+# SUMO binaries and Python interface
+eclipse-sumo==1.28.0
+libsumo==1.28.0
+traci==1.29.0
+sumolib==1.29.0
+sumo-data==1.29.0

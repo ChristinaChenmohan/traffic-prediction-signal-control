@@ -1,2 +1,0 @@
-object_id,evidence,start_ms,first_gate_ms,last_gate_ms,end_ms,whole_majority_vehicle,first_in_ms,in_arm,classification,out_arm,first_out_ms,start_utc,end_utc,first_in_utc,first_out_utc
-303738111,three_gates,1746086237195,1746086240396,1746086242095,1746086243297,True,1746086206795,west,left,north,1746086234298.0,2025-05-01 07:57:17.195000+00:00,2025-05-01 07:57:23.297000+00:00,2025-05-01 07:56:46.795000+00:00,2025-05-01 07:57:14.298000+00:00
