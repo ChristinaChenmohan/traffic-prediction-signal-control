@@ -1,0 +1,26 @@
+model,parameters,may_mae,seconds
+persistence,{},4.720151269584009,0.023
+linear,{},3.7751785890625253,0.149
+knn,"{""n_neighbors"": 3, ""weights"": ""uniform""}",4.234798007083259,2.952
+knn,"{""n_neighbors"": 3, ""weights"": ""distance""}",4.237162964785987,0.198
+knn,"{""n_neighbors"": 5, ""weights"": ""uniform""}",4.033126238069512,0.181
+knn,"{""n_neighbors"": 5, ""weights"": ""distance""}",4.0329414517452635,0.188
+knn,"{""n_neighbors"": 10, ""weights"": ""uniform""}",3.8934224743381955,0.182
+knn,"{""n_neighbors"": 10, ""weights"": ""distance""}",3.8917898857622295,0.204
+knn,"{""n_neighbors"": 20, ""weights"": ""uniform""}",3.8162367188906896,0.222
+knn,"{""n_neighbors"": 20, ""weights"": ""distance""}",3.8116552181673544,0.204
+tree,"{""max_depth"": 3, ""min_samples_leaf"": 5}",4.278214209986016,0.181
+tree,"{""max_depth"": 3, ""min_samples_leaf"": 20}",4.2785852457187135,0.18
+tree,"{""max_depth"": 5, ""min_samples_leaf"": 5}",3.9442015998155067,0.233
+tree,"{""max_depth"": 5, ""min_samples_leaf"": 20}",3.9375988537813282,0.222
+tree,"{""max_depth"": 8, ""min_samples_leaf"": 5}",4.00247927270601,0.416
+tree,"{""max_depth"": 8, ""min_samples_leaf"": 20}",3.9162408006577176,0.315
+rf,"{""n_estimators"": 120, ""max_depth"": 6, ""min_samples_leaf"": 5, ""max_features"": 0.6}",3.6586684491882906,8.352
+rf,"{""n_estimators"": 120, ""max_depth"": 12, ""min_samples_leaf"": 5, ""max_features"": 0.6}",3.5893305098023487,16.234
+rf,"{""n_estimators"": 120, ""max_depth"": null, ""min_samples_leaf"": 10, ""max_features"": 0.6}",3.590869341522793,16.708
+xgb,"{""n_estimators"": 80, ""max_depth"": 2, ""learning_rate"": 0.05}",3.7157408623924195,3.788
+xgb,"{""n_estimators"": 180, ""max_depth"": 2, ""learning_rate"": 0.05}",3.6473086697986745,0.925
+xgb,"{""n_estimators"": 80, ""max_depth"": 4, ""learning_rate"": 0.05}",3.610301729151415,0.684
+xgb,"{""n_estimators"": 180, ""max_depth"": 4, ""learning_rate"": 0.05}",3.591208980879957,1.017
+xgb,"{""n_estimators"": 80, ""max_depth"": 6, ""learning_rate"": 0.05}",3.5907026416658034,1.017
+xgb,"{""n_estimators"": 180, ""max_depth"": 6, ""learning_rate"": 0.05}",3.587901701358505,1.498

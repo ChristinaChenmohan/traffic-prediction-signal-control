@@ -8,4 +8,4 @@ python data/preprocessing/scripts/process_months.py --raw path/to/tracks --outpu
 python data/preprocessing/scripts/apply_turn_repairs.py --baseline runs/raw/monthly_baseline --output runs/raw/rebuilt_data
 ```
 
-`raw_reference/` 提供原始文件清单、路口围栏和入口计数核对。修订脚本默认从 `data/model_data/` 读取已核准的修订表，生成新的月度 ZIP。重建六个月后，在[车流预测](../../group_b/traffic_flow_forecasting/README.md)和[配时](../../group_b/signal_timing_optimization/README.md)的准备命令中，将 `--data` 指向 `runs/raw/rebuilt_data`。 [数据处理报告](../REPORT.md)
+`raw_reference/` 提供原始文件清单、路口围栏和入口计数核对。修订脚本默认从 `data/model_data/` 读取已核准的修订表，生成新的月度 ZIP。重建六个月后，在[车流预测](../../group_b/forecast/README.md)和[配时](../../group_b/timing/README.md)的准备命令中，将 `--data` 指向 `runs/raw/rebuilt_data`。 [数据处理报告](../REPORT.md)

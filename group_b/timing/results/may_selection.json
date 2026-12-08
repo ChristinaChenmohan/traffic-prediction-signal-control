@@ -1,0 +1,26 @@
+{
+  "models": [
+    "mlp",
+    "knn",
+    "svr",
+    "rf",
+    "xgb"
+  ],
+  "selected_model": "svr",
+  "full_hours": true,
+  "validation_hours": 422,
+  "validation_windows_per_model": 1266,
+  "selection_metric": "Vehicle waiting seconds plus 60 seconds per vehicle left queued at each window end.",
+  "shortlist": [
+    "svr",
+    "xgb"
+  ],
+  "cycle_seconds": 180,
+  "green_caps": {
+    "north_straight_right": 48,
+    "north_south_left": 45,
+    "east_west_straight_right": 52,
+    "east_west_left": 40
+  },
+  "test_month_accessed": false
+}

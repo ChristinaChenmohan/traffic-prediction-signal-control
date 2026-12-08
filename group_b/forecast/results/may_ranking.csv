@@ -1,0 +1,7 @@
+model,may_mae,parameters,artifact_sha256
+xgb,3.587901701358505,"{'n_estimators': 180, 'max_depth': 6, 'learning_rate': 0.05}",a6c87f51ffe3d45c1a7f72ba8427eff7abda489c6ec3c41e3a98c0f3254003b2
+rf,3.5893305098023487,"{'n_estimators': 120, 'max_depth': 12, 'min_samples_leaf': 5, 'max_features': 0.6}",7f97320a2218f84dee3dc43684ce635f4f0df89cb72d461545b17ef039c97198
+linear,3.7751785890625253,{},9f1e1d13c4438c3f7d91f230df643cd7c9bf34c87c7767656e3137c12a1cdacc
+knn,3.8116552181673544,"{'n_neighbors': 20, 'weights': 'distance'}",47d96ae7f0b9e7eb0c7efedd59feb61fe89f1161bbf806f833a2c57b05a5527d
+tree,3.9162408006577176,"{'max_depth': 8, 'min_samples_leaf': 20}",89da49779360fc8087e622cbbb0af29ce57fbf66042ca0441084452a411542e0
+persistence,4.720151269584009,{},4716fb9cf82b8276471b0c6c9b1ba90d216bb26fb562f5b5463e5bbffd2f71cb
