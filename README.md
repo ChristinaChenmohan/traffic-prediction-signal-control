@@ -27,6 +27,12 @@ flowchart LR
 
 北进口是数据修订重点。一些车辆进入中央区后缺少稳定出口点，我们核查了指向东出口的短尾迹、短时间断点和孤立跳点，只在有附加证据时恢复转向。**北进口分类覆盖率从 77.46% 提高到 82.70%，全路口达到 91.03%**。北侧渠化道在观测入口之前分流，主路口数据里的北进口右转本来就少。 [数据处理和覆盖率报告](data/REPORT.md) · [A 组 EDA 数据](data/eda/README.md)
 
+### Exploratory Data Analysis
+
+The January–June 2025 SIT-PET analysis covers 12 turning movements across four approaches. **12,215 of 17,376** 15-minute windows passed vehicle observation checks (**70.30%**), with the lowest availability overnight. The west approach had the highest classified flow in valid windows, and trajectory repairs raised junction-wide turn classification coverage from **87.30% to 91.03%**. [Full EDA report](data/eda/EDA_REPORT.md)
+
+[Window availability](data/eda/figures/01_window_availability.png) · [Turning movements](data/eda/figures/02_turning_movements.png) · [Daily traffic profiles](data/eda/figures/03_daily_profiles.png) · [Classification coverage](data/eda/figures/04_classification_coverage.png) · [Approved turn repairs](data/eda/figures/05_approved_repairs.png)
+
 ## B 组 · 先预测车流，再给绿灯分秒数
 
 ### 车流预测：接下来各方向会来多少车
