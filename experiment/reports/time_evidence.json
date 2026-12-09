@@ -1,0 +1,28 @@
+{
+  "evidence_type": "historical_summary_not_reexecuted",
+  "source_repository": "ChristinaChenmohan/traffic-prediction-signal-control",
+  "source_commit": "eefec423152c4830229c9b6fc966108018978a9d",
+  "scope": "Temporal leakage checks only; historical A3 vehicle entry counting, not current 12-turn model accuracy or actual live reception.",
+  "simulated_processing_delay_ms": 200,
+  "actual_reception_logs_verified": false,
+  "v1": {
+    "source_path": "experiment/reports/v1/pilot_summary.json",
+    "evaluated_origins": 414,
+    "origins_using_future_available_events": 0,
+    "real_track_prefix_and_future_perturbation_checks": 672,
+    "additional_targeted_checks": 2048,
+    "additional_targeted_failures": 0
+  },
+  "v2": {
+    "source_path": "experiment/reports/v2/v2_summary.json",
+    "real_prefix_and_future_perturbation_checks": 5696,
+    "asof_future_uses": 0
+  },
+  "march": {
+    "source_path": "experiment/reports/march_validation/results.json",
+    "evaluated_origins": 401,
+    "late_input_windows": 0,
+    "prefix_checks": 2354
+  },
+  "caution": "Checks used archival trajectories and a simulated delay, not real ingestion logs; past A3 findings do not independently validate the new turn-classification method."
+}

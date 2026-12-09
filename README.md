@@ -59,7 +59,7 @@ B 组回放还发现，北口步道连接处有双向行人迎面卡住的情况
 - [group_b/forecast/](group_b/forecast/README.md) 放车流预测的代码、XGBoost 成品模型和对比结果。
 - [group_b/timing/](group_b/timing/README.md) 放配时的代码、SUMO 路网和放行规则、SVR 成品模型和回放结果。
 - [group_c/](group_c/README.md) 放 6 月独立验证与展示的交接说明。
-- [experiment/](experiment/README.md) 放独立车辆计数实验及其结果。 [实验数据与复现环境](data/experiment_data/README.md)
+- [experiment/](experiment/README.md) 只保留历史实验中与预测时间截断、事件时间和可用时间相关的核心示例、测试及证据摘要。 [旧实验辅助资料](data/experiment_data/README.md)
 
 ## 复现
 

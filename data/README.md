@@ -6,4 +6,4 @@
 - **写报告**： [数据处理报告](REPORT.md) 说明原始轨迹怎么分类、北西进口为什么修订、修订了多少以及北口右转的观测范围。
 - **看逐车证据**： [六个月的成品包](model_data/) 保留逐车转向、数据质量、行人、日历和每条获准修订，按月打包。
 - **重新处理或刷新 EDA**： [数据处理代码与复现步骤](preprocessing/README.md)。
-- **独立计数实验**： [实验参考数据](experiment_data/README.md)。
+- **旧版时间泄漏检查**： [精简后的时间原则与测试](../experiment/README.md)；[归档参考资料](experiment_data/README.md)。

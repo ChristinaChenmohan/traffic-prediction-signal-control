@@ -1,36 +1,29 @@
-# Vehicle Counting Timing Experiments
+# 历史实验：预测时刻的数据可用性
 
-These archived SIT-PET experiments examine when an entering vehicle can first be counted using the trajectory observations available at that moment. The replay assumes a 200 ms processing delay. The comparison labels come from complete archived trajectories. See the current [data preparation pipeline](../data/preprocessing/README.md) and [turning-movement EDA](../data/eda/EDA_REPORT.md) for the main project.
+本目录已精简，只保留对**当前 12 类转向车流预测**仍有帮助的两个时间原则，以及一份历史示例与可运行测试。其他旧版 A3/B5/B10/B20 选型、MAE 对比、类别抽查、完整回放脚本与图表已从当前分支移除；如需追溯，可从 [精简前的固定提交](https://github.com/ChristinaChenmohan/traffic-prediction-signal-control/blob/eefec423152c4830229c9b6fc966108018978a9d/experiment/README.md) 查看。
 
-## Published results
+## 只保留两条原则
 
-| Report | Scope |
-| --- | --- |
-| [V1 pilot](reports/v1/REPORT.md) | Eight source partitions for prefix confirmation, confirmation delay and comparison with a 15-minute buffer. [Protocol](docs/online_counting_pilot.md) |
-| [V2 rule selection](reports/v2/REPORT.md) | Comparison of four rules on the original dates, followed by validation of the frozen choice on additional April dates. [Protocol](docs/online_counting_v2.md) · [Executed notebook](notebooks/02_online_counting_v2.ipynb) |
-| [March validation](reports/march_validation/REPORT.md) | A separate seven-day replay of the frozen A3 rule and its persistence baseline. |
-| [Category audit](reports/category_audit/REPORT.md) | A 70-trajectory review of classification disagreements, with case evidence, plots and review notes. |
+1. **预测不能使用预测时刻以后才获得的信息。** 生成历史特征时，要检查每条记录在预测起点 `t` 是否已经可用：`available_at <= t`。未来才确认的车辆/转向不能倒填之前生成的输入。
+2. **事件发生时间和信息可用时间分开。** `event_time`（首次入区）决定统计属于哪个 15 分钟窗口；`confirmed_at`（足够证据首次确认）和 `available_at`（确认后可读取）决定某次预测能否使用它。晚确认不意味着换一个统计窗口。
 
-V2 retained **A3**, the three-consecutive-point rule. On the original selection dates, A3 confirmed 99.55% of reference vehicles. B5 had higher agreement among confirmed events and reached 97.78% reference-vehicle coverage, below the predefined 98% minimum. The frozen A3 choice passed the April validation. [Decision record](docs/final_data_timing_solution.md) · [Frozen settings](configs/data_timing_solution.json)
+详细解释、边界例子及新版适用范围见 [时间口径说明](docs/time_rules.md)。历史实测回放的时间一致性检查汇总见 [简化证据](reports/time_evidence.json)。
 
-## Files and entry points
+## 当前保留文件
 
-| Path | Contents |
-| --- | --- |
-| [`configs/`](configs/) and [`docs/`](docs/) | Frozen protocols, the decision record and replay instructions. |
-| `online_counting*.py` and `online_*_evaluation.py` | Counting rules, as-of snapshots and evaluation. |
-| `run_*.py`, `audit_*.py` and `download_sources.py` | Replay, audit and source-download commands. |
-| [`tests/`](tests/) | Tests for timing, deduplication and counting behavior. |
-| [`notebooks/`](notebooks/) | Executed V2 notebook and its cell-based Python source. |
-| [`reports/`](reports/) | Published reports, figures, machine-readable results and provenance. |
-| `raw/`, `work/` and `cache/` | Git-ignored raw inputs, replay outputs and legacy local caches, respectively. |
+- `online_counting.py`：**旧 A3 车辆首入区**的独立历史示例，不是新版转向识别的生产算法。
+- `tests/test_online_counting.py`：合成轨迹测试，覆盖延迟确认、不回填旧快照、未来观察变化不影响既有结果、时间间隔重置和首次入区去重。
+- `docs/time_rules.md`：两条原则及与现行代码的关系。
+- `reports/time_evidence.json`：精简前 V1/V2/3 月回放报告中的时间审计结果摘要，附原始版本路径；**不是**重新运行的检查。
 
-## Verify or replay
+## 测试
 
-Run the following command from the repository root to verify the published V1 and V2 artifact hashes and frozen protocols with the Python standard library.
+在仓库根目录、安装 `requirements.txt` 所列的 Python 依赖后运行：
 
 ```sh
-python -m experiment.verify_reports
+python -m unittest experiment.tests.test_online_counting -v
 ```
 
-For tests or a full replay, follow the [reproduction guide](docs/reproduce.md) to stage the archived data and support files in a separate working directory.
+该测试使用合成数据，不需要下载 SIT-PET 原始文件。当前正式的数据构建在 [data/preprocessing/](../data/preprocessing/README.md)，预测历史特征的时间截断在 [group_b/forecast/training/prepare_data.py](../group_b/forecast/training/prepare_data.py)。旧 A3 三点车辆确认方法**没有被新版 12 转向分类直接沿用**。归档回放假设的 200 ms 处理延迟并非真实接收时间验证。
+
+独立实验的旧参考资料仍在 [data/experiment_data/](../data/experiment_data/README.md)，未在本次精简中删除。
