@@ -158,7 +158,7 @@ def plot_availability(windows, availability):
         f"{total.expected_windows:,.0f} UTC windows passed vehicle checks ({total.vehicle_coverage_ok_pct:.2f}%).",
         (13, 6.1),
         "Sources: window_availability_monthly.csv and traffic_by_approach_15min.csv",
-        "Coverage is the share of expected 15-minute windows. Each UTC window is counted once across the four approaches.",
+        "Monthly labels show vehicle availability. Each UTC window is counted once across the four approaches.",
     )
     grid = fig.add_gridspec(1, 2, left=0.081, right=0.955, bottom=0.19, top=0.78,
                            width_ratios=(1, 1.4), wspace=0.30)
@@ -197,18 +197,20 @@ def plot_availability(windows, availability):
 
 def plot_turns(valid):
     n_windows = valid.entry_bin_utc.nunique()
+    amounts = valid.groupby("approach")[list(TURNS)].sum().reindex(APPROACHES)
+    shares = 100 * amounts.div(amounts.sum(axis=1), axis=0)
     fig = figure(
         "Turning movements by approach",
         f"SIT-PET · Jan–Jun 2025  |  {n_windows:,} valid 15-minute windows per approach, including observed zeros.",
         (13, 7.4),
         "Source: traffic_by_approach_15min.csv · left, straight and right where vehicle_coverage_ok is True",
-        "North right counts cover the observed main junction. A channelized lane branches off before the north observation point.",
+        f"North right accounted for {amounts.at['north', 'right']:,.0f} records "
+        f"({shares.at['north', 'right']:.3f}% of classified North traffic). "
+        "A channelized lane branches off upstream of the observation point.",
     )
     grid = fig.add_gridspec(1, 2, left=0.145, right=0.955, bottom=0.165, top=0.80,
                            width_ratios=(1.18, 1), wspace=0.33)
     left, right = (fig.add_subplot(cell) for cell in grid)
-    amounts = valid.groupby("approach")[list(TURNS)].sum().reindex(APPROACHES)
-    shares = 100 * amounts.div(amounts.sum(axis=1), axis=0)
 
     positions, labels = [], []
     for arm_index, arm in enumerate(APPROACHES):
