@@ -17,15 +17,6 @@
 3. 原样本、十五分钟缓冲和方案 A 使用共同覆盖合格的起点比较持续性基线 MAE/RMSE；原档案即时计数只作带未来信息风险的诊断参照。模型未训练，这不是最终测试成绩。
 4. 区分档案回放因果检查与真实系统可用性：方案 A 本轮只修复车辆类别等待全轨迹的依赖，不替代行人、灯态、天气发布延迟审查。
 
-## 运行
+## Replay
 
-```powershell
-.\.venv-preprocessing\Scripts\python.exe -m unittest discover -s experiment/tests -p test_online_counting.py -v
-.\.venv-preprocessing\Scripts\python.exe experiment/run_online_counting_pilot.py
-.\.venv-preprocessing\Scripts\python.exe experiment/audit_online_counting_samples.py
-.\.venv-preprocessing\Scripts\python.exe experiment/run_online_counting_pilot.py
-```
-
-中间事件、逐起点快照、机器可读结果、报告和图表保存到独立的 `experiment/work/v1/`（Git 忽略）。输入源码或协议变化使缓存失效。无需新增下载；当前不扩展半年、不改正式模型特征、运行脚本不自动推送远端。
-
-第二条原始回放命令之后的定向审查会重新读取各文件中的选定轨迹，按模拟接收时间截断，并检查尚未收到的观测不能改变已可见事件。最后一条命令复用事件缓存，将定向审查结果纳入报告。
+Follow the [V1 and V2 replay guide](reproduce.md#replay-v1-and-v2) from a prepared workspace. The targeted audit rereads the selected trajectories, cuts them at simulated receipt time and checks that future observations leave visible events unchanged. The final V1 run reuses the event cache to include the audit results in the report. Changes to the source or protocol invalidate the cache.

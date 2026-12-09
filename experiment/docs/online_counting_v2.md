@@ -9,15 +9,6 @@
 - 完整参考只参与评价，车辆投票和持续时间只用当前及此前观测。实际接收日志缺失，available_at采用观测时间加200ms模拟延迟。
 - 同时比较确认不一致、参考车辆未确认、桶计数差、确认延迟、同批起点的持续性基线；检查源参考重建、A3回归一致、前缀与未来扰动不改变当前快照。
 
-运行：
+## Replay
 
-```powershell
-.\.venv-preprocessing\Scripts\python.exe experiment/download_sources.py --group v2
-.\.venv-preprocessing\Scripts\python.exe experiment/run_online_counting_v2.py --existing-only
-# 上一步生成selection_lock.json；只有锁定后才处理和评价新日期。
-.\.venv-preprocessing\Scripts\python.exe experiment/run_online_counting_v2.py
-.\.venv-preprocessing\Scripts\python.exe -m unittest discover -s group_a/tests -v
-.\.venv-preprocessing\Scripts\python.exe -m unittest discover -s experiment/tests -v
-```
-
-原始新增文件在忽略目录 `experiment/raw/`，实验结果在 `experiment/work/v2/`，第一版保留。正式半年表、组员EDA和现有缓冲版不会被覆盖。新日期复核已经完成，整体方案见 `experiment/docs/final_data_timing_solution.md`。
+Follow the [V1 and V2 replay guide](reproduce.md#replay-v1-and-v2) from a prepared workspace. The existing-date phase writes `experiment/work/v2/selection_lock.json` before the April evaluation. See the [published V2 results](../reports/v2/REPORT.md) and the [frozen timing decision](final_data_timing_solution.md).
