@@ -1,0 +1,1047 @@
+{
+  "splits": {
+    "train": {
+      "origins": 7031,
+      "expected_origins": 7031,
+      "history": {
+        "cells": 337488,
+        "mismatch_count": 0,
+        "examples": []
+      },
+      "calendar": {
+        "cells": 77341,
+        "mismatch_count": 0,
+        "examples": []
+      },
+      "labels": {
+        "cells": 84372,
+        "mismatch_count": 0,
+        "examples": []
+      },
+      "out_of_split_origins": [],
+      "missing_origins": [],
+      "unexpected_origins": [],
+      "history_starts_before_split": [],
+      "eligible_labels_after_end": [],
+      "all_grid_labels_after_end": [],
+      "retained_labels_after_end": [],
+      "official_boundary_purged": 0,
+      "crosses_utc_day": 0
+    },
+    "validation": {
+      "origins": 1851,
+      "expected_origins": 1851,
+      "history": {
+        "cells": 88848,
+        "mismatch_count": 0,
+        "examples": []
+      },
+      "calendar": {
+        "cells": 20361,
+        "mismatch_count": 0,
+        "examples": []
+      },
+      "labels": {
+        "cells": 22212,
+        "mismatch_count": 0,
+        "examples": []
+      },
+      "out_of_split_origins": [],
+      "missing_origins": [],
+      "unexpected_origins": [],
+      "history_starts_before_split": [],
+      "eligible_labels_after_end": [],
+      "all_grid_labels_after_end": [
+        "2025-05-31T23:45:00.000+00:00"
+      ],
+      "retained_labels_after_end": [],
+      "official_boundary_purged": 0,
+      "crosses_utc_day": 0
+    },
+    "test": {
+      "origins": 1840,
+      "expected_origins": 1840,
+      "history": {
+        "cells": 88320,
+        "mismatch_count": 0,
+        "examples": []
+      },
+      "calendar": {
+        "cells": 20240,
+        "mismatch_count": 0,
+        "examples": []
+      },
+      "labels": {
+        "cells": 22080,
+        "mismatch_count": 0,
+        "examples": []
+      },
+      "out_of_split_origins": [],
+      "missing_origins": [],
+      "unexpected_origins": [],
+      "history_starts_before_split": [],
+      "eligible_labels_after_end": [],
+      "all_grid_labels_after_end": [],
+      "retained_labels_after_end": [],
+      "official_boundary_purged": 0,
+      "crosses_utc_day": 0
+    }
+  },
+  "sample": {
+    "seed": 20261209,
+    "unique_sampled_origins": 690,
+    "random_per_split": {
+      "train": 256,
+      "validation": 64,
+      "test": 64
+    },
+    "targeted_candidates": {
+      "entry_within_1s_of_boundary": 3155,
+      "late_for_first_forecast": 10667,
+      "availability_equals_origin": 2,
+      "post_midnight": 0,
+      "first_retained_after_month_boundary": 5,
+      "inferred_east_outlet": 10722,
+      "observed_after_short_gap": 8998,
+      "observed_after_isolated_jump": 3892
+    },
+    "sample_values": 33120,
+    "sample_mismatch_count": 0
+  },
+  "quality_selection": {
+    "grid_windows": 17376,
+    "target_quality_pass": 12215,
+    "history_only_pass": 11003,
+    "history_and_target_pass": 10722,
+    "removed_only_by_future_target_quality": 281,
+    "examples_utc": [
+      "2025-01-01T01:00:00.000+00:00",
+      "2025-01-01T19:45:00.000+00:00",
+      "2025-01-02T20:00:00.000+00:00",
+      "2025-01-02T21:45:00.000+00:00",
+      "2025-01-03T21:30:00.000+00:00",
+      "2025-01-04T20:30:00.000+00:00",
+      "2025-01-05T20:15:00.000+00:00",
+      "2025-01-06T09:00:00.000+00:00",
+      "2025-01-06T19:00:00.000+00:00",
+      "2025-01-06T20:30:00.000+00:00"
+    ],
+    "by_split": {
+      "train": 182,
+      "validation": 50,
+      "test": 49
+    }
+  },
+  "formal_ref": "583b9a21d716a31dc55fca20c7bc5092c08b38b2",
+  "formal_source_sha256": {
+    "prepare_data.py": "974589a4858c023b4f43f09e675a7561e8177f07e867e1358bbec227bbf20e41",
+    "data_and_metrics.py": "f76ef2644bf1c40c4dfb28dbf85145357947b608dc642a39769b2acc77859382"
+  },
+  "monthly_zip_sha256": {
+    "2025-01.zip": "52cd7140bc6f896a4180ab69d6a9a2cde78a48f53ab1977b51a16c62cee89dd7",
+    "2025-02.zip": "e76fbbf943216216b8d1f1c7e82fd0925f98de4e8e9e51e6a7c10e8ab1ec9d16",
+    "2025-03.zip": "885277808d6de1ae1a8a0d2137676a825fbfa70e5f0a71b984d2c509e7eba7b3",
+    "2025-04.zip": "323e7f281fe9d8ad18d0524dbbf95bfee36a12ed6b9b24eb91512545267b43ab",
+    "2025-05.zip": "b0ee1cf5bb11f34e1f305d241c6dea02fa45e17e2e037e9f6b4dbb560aa8f2ba",
+    "2025-06.zip": "35587afcd8aa8b7c2562ae112ea57ae2cd8a8cbf9c035cdb3ec5ade02285b60b"
+  },
+  "evidence": {
+    "ledger_rows": 4203494,
+    "classified": 3826503,
+    "repairs": 156841,
+    "unknown": 376439,
+    "u_turn": 552,
+    "excluded_turns_with_availability": {
+      "u_turn": 552
+    },
+    "repair_methods": {
+      "inferred_east_outlet": 148180,
+      "observed_after_short_gap": 7286,
+      "observed_after_isolated_jump": 1375
+    },
+    "duplicate_rows": 0,
+    "violations": {
+      "missing_or_reordered_time": 0,
+      "ordinary_missing_or_reordered_outlet": 0,
+      "availability_earlier_or_later_than_archived_rule": 0,
+      "unknown_repair_method": 0,
+      "repair_evidence_timestamp": 0,
+      "inferred_outlet_should_lack_observed_confirmation": 0,
+      "patch_table_disagreement": 0
+    },
+    "examples": {
+      "missing_or_reordered_time": [],
+      "ordinary_missing_or_reordered_outlet": [],
+      "availability_earlier_or_later_than_archived_rule": [],
+      "unknown_repair_method": [],
+      "repair_evidence_timestamp": [],
+      "inferred_outlet_should_lack_observed_confirmation": [],
+      "patch_table_disagreement": []
+    }
+  },
+  "synthetic": {
+    "checks": [
+      {
+        "name": "late 10:59:59 turn is absent at 11:00",
+        "category": "boundary",
+        "status": "pass",
+        "observed": 0,
+        "expected": 0
+      },
+      {
+        "name": "available exactly at origin is included",
+        "category": "boundary",
+        "status": "pass",
+        "observed": 1,
+        "expected": 1
+      },
+      {
+        "name": "inclusive left boundary of oldest bucket",
+        "category": "boundary",
+        "status": "pass",
+        "observed": 1,
+        "expected": 1
+      },
+      {
+        "name": "inclusive left boundary of final bucket",
+        "category": "boundary",
+        "status": "pass",
+        "observed": 1,
+        "expected": 1
+      },
+      {
+        "name": "one millisecond too old is omitted",
+        "category": "boundary",
+        "status": "pass",
+        "observed": 0,
+        "expected": 0
+      },
+      {
+        "name": "event exactly at origin is target and not history",
+        "category": "boundary",
+        "status": "pass",
+        "observed": [
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "repair uses prior evidence and unknown/U-turn are excluded",
+        "category": "boundary",
+        "status": "pass",
+        "observed": {
+          "past_60m_south_right": 1,
+          "past_45m_east_right": 1,
+          "past_15m_east_straight": 1,
+          "past_15m_west_left": 1,
+          "past_15m_west_straight": 1
+        },
+        "expected": {
+          "past_60m_south_right": 1,
+          "past_45m_east_right": 1,
+          "past_15m_east_straight": 1,
+          "past_15m_west_left": 1,
+          "past_15m_west_straight": 1
+        }
+      },
+      {
+        "name": "late labels enter original bucket later",
+        "category": "boundary",
+        "status": "pass",
+        "observed": [
+          1,
+          0,
+          1
+        ],
+        "expected": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "name": "known turn with completion in a later bucket keeps entry bucket",
+        "category": "boundary",
+        "status": "pass",
+        "observed": 1,
+        "expected": 1
+      },
+      {
+        "name": "UTC midnight uses prior-day history",
+        "category": "boundary",
+        "status": "pass",
+        "observed": 1,
+        "expected": 1
+      },
+      {
+        "name": "UTC May boundary assigns first window to validation and holds late train label",
+        "category": "boundary",
+        "status": "pass",
+        "observed": [
+          true,
+          false,
+          false,
+          0,
+          1,
+          1
+        ],
+        "expected": [
+          true,
+          false,
+          false,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "UTC June boundary admits labels equal to cut and permits prior-month history",
+        "category": "boundary",
+        "status": "pass",
+        "observed": [
+          true,
+          true,
+          1,
+          1,
+          0
+        ],
+        "expected": [
+          true,
+          true,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "name": "same history, change only target quality, origin drops",
+        "category": "boundary",
+        "status": "pass",
+        "observed": [
+          true,
+          false
+        ],
+        "expected": [
+          true,
+          false
+        ]
+      },
+      {
+        "name": "missing observation inside four history buckets prevents retention",
+        "category": "boundary",
+        "status": "pass",
+        "observed": [
+          true,
+          false,
+          true
+        ],
+        "expected": [
+          true,
+          false,
+          true
+        ]
+      },
+      {
+        "name": "future_retag_and_add leaves all 48 historical values unchanged at 11:00",
+        "category": "future_perturbation",
+        "status": "pass",
+        "observed": {},
+        "expected": {}
+      },
+      {
+        "name": "future_retag_and_add changes later history once evidence is available",
+        "category": "sensitivity_control",
+        "status": "pass",
+        "observed": true,
+        "expected": true
+      },
+      {
+        "name": "future_delete leaves all 48 historical values unchanged at 11:00",
+        "category": "future_perturbation",
+        "status": "pass",
+        "observed": {},
+        "expected": {}
+      },
+      {
+        "name": "future_delete changes later history once evidence is available",
+        "category": "sensitivity_control",
+        "status": "pass",
+        "observed": true,
+        "expected": true
+      }
+    ],
+    "passed": 18,
+    "failed": 0,
+    "future_perturbation_passed": 2,
+    "future_perturbation_total": 2,
+    "origin_utc": "2025-05-18T11:00:00.000+00:00"
+  },
+  "raw_replay": {
+    "partitions": [
+      {
+        "date_utc": "2025-03-15",
+        "split": "train",
+        "status": "verified",
+        "sha256": "5f792934ee1e4f9c89bfdb2c7922e520e41b245d8a711f0e73d77ee5223ad221",
+        "raw_rows_used": 1008547,
+        "published_ids_selected": 2685,
+        "raw_ids_found": 2685,
+        "missing_ids": [],
+        "repair_methods": {
+          "inferred_east_outlet": 116,
+          "observed_after_short_gap": 3,
+          "observed_after_isolated_jump": 1
+        },
+        "full_archive_publication_id_mismatches": 0,
+        "full_archive_publication_examples": []
+      },
+      {
+        "date_utc": "2025-05-17",
+        "split": "validation",
+        "status": "verified",
+        "sha256": "1b69980f0f4a5df426c9193b0b95167dbcc486d4258cb0e89f06bf82c6b609d5",
+        "raw_rows_used": 1344984,
+        "published_ids_selected": 3186,
+        "raw_ids_found": 3186,
+        "missing_ids": [],
+        "repair_methods": {
+          "inferred_east_outlet": 134,
+          "observed_after_short_gap": 10,
+          "observed_after_isolated_jump": 1
+        },
+        "full_archive_publication_id_mismatches": 0,
+        "full_archive_publication_examples": []
+      },
+      {
+        "date_utc": "2025-06-14",
+        "split": "test",
+        "status": "verified",
+        "sha256": "d2a09765a0b665a0f7b8545a3242b77dd4f9eac84640bdc7f9d24dd1ee367d55",
+        "raw_rows_used": 1063829,
+        "published_ids_selected": 2762,
+        "raw_ids_found": 2762,
+        "missing_ids": [],
+        "repair_methods": {
+          "inferred_east_outlet": 122,
+          "observed_after_short_gap": 7,
+          "observed_after_isolated_jump": 2
+        },
+        "full_archive_publication_id_mismatches": 0,
+        "full_archive_publication_examples": []
+      }
+    ],
+    "origins": 6,
+    "feature_values": 288,
+    "prefix_failures": 6,
+    "prefix_cell_mismatches": 11,
+    "prefix_id_mismatches": 22,
+    "full_archive_publication_id_mismatches": 0,
+    "closed_control_id_mismatches": 0,
+    "raw_source_failures": 0,
+    "origin_details": [
+      {
+        "origin_utc": "2025-03-15T15:00:00.000+00:00",
+        "cutoff_utc": "2025-03-15T14:59:59.800+00:00",
+        "prefix_raw_rows": 516421,
+        "archive_visible": 1294,
+        "prefix_visible": 1298,
+        "prefix_feature_value_mismatches": 3,
+        "archive_vs_published_feature_value_mismatches": 0,
+        "selected_published_vs_production_feature_value_mismatches": 0,
+        "closed_control_ids": 1407,
+        "closed_control_mismatches": 0,
+        "prefix_object_id_mismatches": 4,
+        "feature_examples": [
+          {
+            "field": "past_15m_east_straight",
+            "actual": 42,
+            "expected": 40
+          },
+          {
+            "field": "past_15m_east_right",
+            "actual": 8,
+            "expected": 7
+          },
+          {
+            "field": "past_15m_west_straight",
+            "actual": 82,
+            "expected": 81
+          }
+        ],
+        "object_examples": [
+          {
+            "object_id": 284783746,
+            "origin_utc": "2025-03-15T15:00:00.000+00:00",
+            "prefix_visible": [
+              "east",
+              "right",
+              1742050788081,
+              1742050799982
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "east",
+              "right",
+              1742050788081,
+              1742050800783
+            ],
+            "archive_track_end_ms": 1742050800583,
+            "archive_outlet_confirmation_ms": 1742050793782
+          },
+          {
+            "object_id": 284783759,
+            "origin_utc": "2025-03-15T15:00:00.000+00:00",
+            "prefix_visible": [
+              "east",
+              "straight",
+              1742050785984,
+              1742050799982
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "east",
+              "straight",
+              1742050785984,
+              1742050800582
+            ],
+            "archive_track_end_ms": 1742050800382,
+            "archive_outlet_confirmation_ms": 1742050791381
+          },
+          {
+            "object_id": 284783760,
+            "origin_utc": "2025-03-15T15:00:00.000+00:00",
+            "prefix_visible": [
+              "east",
+              "straight",
+              1742050788384,
+              1742050799982
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "east",
+              "straight",
+              1742050788384,
+              1742050802983
+            ],
+            "archive_track_end_ms": 1742050802783,
+            "archive_outlet_confirmation_ms": 1742050793580
+          },
+          {
+            "object_id": 284783926,
+            "origin_utc": "2025-03-15T15:00:00.000+00:00",
+            "prefix_visible": [
+              "west",
+              "straight",
+              1742050785984,
+              1742050799982
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "west",
+              "straight",
+              1742050785984,
+              1742050835082
+            ],
+            "archive_track_end_ms": 1742050834882,
+            "archive_outlet_confirmation_ms": 1742050792380
+          }
+        ],
+        "published_comparison": [],
+        "formal_comparison": []
+      },
+      {
+        "origin_utc": "2025-03-15T18:00:00.000+00:00",
+        "cutoff_utc": "2025-03-15T17:59:59.800+00:00",
+        "prefix_raw_rows": 1005962,
+        "archive_visible": 1169,
+        "prefix_visible": 1172,
+        "prefix_feature_value_mismatches": 1,
+        "archive_vs_published_feature_value_mismatches": 0,
+        "selected_published_vs_production_feature_value_mismatches": 0,
+        "closed_control_ids": 1259,
+        "closed_control_mismatches": 0,
+        "prefix_object_id_mismatches": 3,
+        "feature_examples": [
+          {
+            "field": "past_15m_west_left",
+            "actual": 46,
+            "expected": 43
+          }
+        ],
+        "object_examples": [
+          {
+            "object_id": 284846197,
+            "origin_utc": "2025-03-15T18:00:00.000+00:00",
+            "prefix_visible": [
+              "west",
+              "left",
+              1742061589278,
+              1742061599976
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "west",
+              "left",
+              1742061589278,
+              1742061605578
+            ],
+            "archive_track_end_ms": 1742061605378,
+            "archive_outlet_confirmation_ms": 1742061596277
+          },
+          {
+            "object_id": 284846201,
+            "origin_utc": "2025-03-15T18:00:00.000+00:00",
+            "prefix_visible": [
+              "west",
+              "left",
+              1742061586177,
+              1742061599976
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "west",
+              "left",
+              1742061586177,
+              1742061601577
+            ],
+            "archive_track_end_ms": 1742061601377,
+            "archive_outlet_confirmation_ms": 1742061592477
+          },
+          {
+            "object_id": 284846262,
+            "origin_utc": "2025-03-15T18:00:00.000+00:00",
+            "prefix_visible": [
+              "west",
+              "left",
+              1742061592278,
+              1742061599976
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "west",
+              "left",
+              1742061592278,
+              1742061610578
+            ],
+            "archive_track_end_ms": 1742061610378,
+            "archive_outlet_confirmation_ms": 1742061598377
+          }
+        ],
+        "published_comparison": [],
+        "formal_comparison": []
+      },
+      {
+        "origin_utc": "2025-05-17T11:45:00.000+00:00",
+        "cutoff_utc": "2025-05-17T11:44:59.800+00:00",
+        "prefix_raw_rows": 646352,
+        "archive_visible": 1444,
+        "prefix_visible": 1448,
+        "prefix_feature_value_mismatches": 2,
+        "archive_vs_published_feature_value_mismatches": 0,
+        "selected_published_vs_production_feature_value_mismatches": 0,
+        "closed_control_ids": 1570,
+        "closed_control_mismatches": 0,
+        "prefix_object_id_mismatches": 4,
+        "feature_examples": [
+          {
+            "field": "past_15m_east_straight",
+            "actual": 42,
+            "expected": 39
+          },
+          {
+            "field": "past_15m_west_straight",
+            "actual": 124,
+            "expected": 123
+          }
+        ],
+        "object_examples": [
+          {
+            "object_id": 310835402,
+            "origin_utc": "2025-05-17T11:45:00.000+00:00",
+            "prefix_visible": [
+              "east",
+              "straight",
+              1747482287580,
+              1747482299979
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "east",
+              "straight",
+              1747482287580,
+              1747482301480
+            ],
+            "archive_track_end_ms": 1747482301280,
+            "archive_outlet_confirmation_ms": 1747482292679
+          },
+          {
+            "object_id": 310835409,
+            "origin_utc": "2025-05-17T11:45:00.000+00:00",
+            "prefix_visible": [
+              "west",
+              "straight",
+              1747482295479,
+              1747482299979
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "west",
+              "straight",
+              1747482295479,
+              1747482301379
+            ],
+            "archive_track_end_ms": 1747482301179,
+            "archive_outlet_confirmation_ms": 1747482299480
+          },
+          {
+            "object_id": 310835439,
+            "origin_utc": "2025-05-17T11:45:00.000+00:00",
+            "prefix_visible": [
+              "east",
+              "straight",
+              1747482287780,
+              1747482299979
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "east",
+              "straight",
+              1747482287780,
+              1747482307179
+            ],
+            "archive_track_end_ms": 1747482306979,
+            "archive_outlet_confirmation_ms": 1747482295680
+          },
+          {
+            "object_id": 310835473,
+            "origin_utc": "2025-05-17T11:45:00.000+00:00",
+            "prefix_visible": [
+              "east",
+              "straight",
+              1747482293580,
+              1747482299979
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "east",
+              "straight",
+              1747482293580,
+              1747482311579
+            ],
+            "archive_track_end_ms": 1747482311379,
+            "archive_outlet_confirmation_ms": 1747482299480
+          }
+        ],
+        "published_comparison": [],
+        "formal_comparison": []
+      },
+      {
+        "origin_utc": "2025-05-17T13:45:00.000+00:00",
+        "cutoff_utc": "2025-05-17T13:44:59.800+00:00",
+        "prefix_raw_rows": 1342842,
+        "archive_visible": 1456,
+        "prefix_visible": 1461,
+        "prefix_feature_value_mismatches": 2,
+        "archive_vs_published_feature_value_mismatches": 0,
+        "selected_published_vs_production_feature_value_mismatches": 0,
+        "closed_control_ids": 1598,
+        "closed_control_mismatches": 0,
+        "prefix_object_id_mismatches": 5,
+        "feature_examples": [
+          {
+            "field": "past_15m_east_straight",
+            "actual": 28,
+            "expected": 24
+          },
+          {
+            "field": "past_15m_west_left",
+            "actual": 57,
+            "expected": 56
+          }
+        ],
+        "object_examples": [
+          {
+            "object_id": 310895320,
+            "origin_utc": "2025-05-17T13:45:00.000+00:00",
+            "prefix_visible": [
+              "east",
+              "straight",
+              1747489469587,
+              1747489499988
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "east",
+              "straight",
+              1747489469587,
+              1747489502988
+            ],
+            "archive_track_end_ms": 1747489502788,
+            "archive_outlet_confirmation_ms": 1747489475088
+          },
+          {
+            "object_id": 310895355,
+            "origin_utc": "2025-05-17T13:45:00.000+00:00",
+            "prefix_visible": [
+              "west",
+              "left",
+              1747489436388,
+              1747489499988
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "west",
+              "left",
+              1747489436388,
+              1747489503887
+            ],
+            "archive_track_end_ms": 1747489503687,
+            "archive_outlet_confirmation_ms": 1747489498787
+          },
+          {
+            "object_id": 310895358,
+            "origin_utc": "2025-05-17T13:45:00.000+00:00",
+            "prefix_visible": [
+              "east",
+              "straight",
+              1747489469487,
+              1747489499988
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "east",
+              "straight",
+              1747489469487,
+              1747489505688
+            ],
+            "archive_track_end_ms": 1747489505488,
+            "archive_outlet_confirmation_ms": 1747489475888
+          },
+          {
+            "object_id": 310895472,
+            "origin_utc": "2025-05-17T13:45:00.000+00:00",
+            "prefix_visible": [
+              "east",
+              "straight",
+              1747489476488,
+              1747489499988
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "east",
+              "straight",
+              1747489476488,
+              1747489527487
+            ],
+            "archive_track_end_ms": 1747489527287,
+            "archive_outlet_confirmation_ms": 1747489499188
+          },
+          {
+            "object_id": 310895481,
+            "origin_utc": "2025-05-17T13:45:00.000+00:00",
+            "prefix_visible": [
+              "east",
+              "straight",
+              1747489475988,
+              1747489499988
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "east",
+              "straight",
+              1747489475988,
+              1747489519888
+            ],
+            "archive_track_end_ms": 1747489519688,
+            "archive_outlet_confirmation_ms": 1747489496888
+          }
+        ],
+        "published_comparison": [],
+        "formal_comparison": []
+      },
+      {
+        "origin_utc": "2025-06-14T15:45:00.000+00:00",
+        "cutoff_utc": "2025-06-14T15:44:59.800+00:00",
+        "prefix_raw_rows": 541129,
+        "archive_visible": 1308,
+        "prefix_visible": 1310,
+        "prefix_feature_value_mismatches": 1,
+        "archive_vs_published_feature_value_mismatches": 0,
+        "selected_published_vs_production_feature_value_mismatches": 0,
+        "closed_control_ids": 1403,
+        "closed_control_mismatches": 0,
+        "prefix_object_id_mismatches": 2,
+        "feature_examples": [
+          {
+            "field": "past_15m_west_straight",
+            "actual": 98,
+            "expected": 96
+          }
+        ],
+        "object_examples": [
+          {
+            "object_id": 324875510,
+            "origin_utc": "2025-06-14T15:45:00.000+00:00",
+            "prefix_visible": [
+              "west",
+              "straight",
+              1749915882997,
+              1749915899698
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "west",
+              "straight",
+              1749915882997,
+              1749915900599
+            ],
+            "archive_track_end_ms": 1749915900399,
+            "archive_outlet_confirmation_ms": 1749915897198
+          },
+          {
+            "object_id": 324875744,
+            "origin_utc": "2025-06-14T15:45:00.000+00:00",
+            "prefix_visible": [
+              "west",
+              "straight",
+              1749915888097,
+              1749915899999
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "west",
+              "straight",
+              1749915888097,
+              1749915922597
+            ],
+            "archive_track_end_ms": 1749915922397,
+            "archive_outlet_confirmation_ms": 1749915895397
+          }
+        ],
+        "published_comparison": [],
+        "formal_comparison": []
+      },
+      {
+        "origin_utc": "2025-06-14T17:15:00.000+00:00",
+        "cutoff_utc": "2025-06-14T17:14:59.800+00:00",
+        "prefix_raw_rows": 1061608,
+        "archive_visible": 1242,
+        "prefix_visible": 1246,
+        "prefix_feature_value_mismatches": 2,
+        "archive_vs_published_feature_value_mismatches": 0,
+        "selected_published_vs_production_feature_value_mismatches": 0,
+        "closed_control_ids": 1342,
+        "closed_control_mismatches": 0,
+        "prefix_object_id_mismatches": 4,
+        "feature_examples": [
+          {
+            "field": "past_15m_east_right",
+            "actual": 16,
+            "expected": 15
+          },
+          {
+            "field": "past_15m_west_left",
+            "actual": 41,
+            "expected": 38
+          }
+        ],
+        "object_examples": [
+          {
+            "object_id": 324923754,
+            "origin_utc": "2025-06-14T17:15:00.000+00:00",
+            "prefix_visible": [
+              "west",
+              "left",
+              1749921288907,
+              1749921299872
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "west",
+              "left",
+              1749921288907,
+              1749921302008
+            ],
+            "archive_track_end_ms": 1749921301808,
+            "archive_outlet_confirmation_ms": 1749921297110
+          },
+          {
+            "object_id": 324923766,
+            "origin_utc": "2025-06-14T17:15:00.000+00:00",
+            "prefix_visible": [
+              "west",
+              "left",
+              1749921230509,
+              1749921299872
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "west",
+              "left",
+              1749921230509,
+              1749921303408
+            ],
+            "archive_track_end_ms": 1749921303208,
+            "archive_outlet_confirmation_ms": 1749921295707
+          },
+          {
+            "object_id": 324923817,
+            "origin_utc": "2025-06-14T17:15:00.000+00:00",
+            "prefix_visible": [
+              "west",
+              "left",
+              1749921291709,
+              1749921299872
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "west",
+              "left",
+              1749921291709,
+              1749921306008
+            ],
+            "archive_track_end_ms": 1749921305808,
+            "archive_outlet_confirmation_ms": 1749921299008
+          },
+          {
+            "object_id": 324923863,
+            "origin_utc": "2025-06-14T17:15:00.000+00:00",
+            "prefix_visible": [
+              "east",
+              "right",
+              1749921270110,
+              1749921299872
+            ],
+            "archive_visible": null,
+            "archive_turn": [
+              "east",
+              "right",
+              1749921270110,
+              1749921311507
+            ],
+            "archive_track_end_ms": 1749921311307,
+            "archive_outlet_confirmation_ms": 1749921279008
+          }
+        ],
+        "published_comparison": [],
+        "formal_comparison": []
+      }
+    ],
+    "raw_classifier_sha256": {
+      "traffic_day.py": "464abfe949fc454d9fbfe95a00fd84fefa542027c2347a30e3bf3258ae6fb003",
+      "review_turn_repairs.py": "56ee2391e3004b03d02e236c8881e4d1bbae10348e5e7d400fdceb3bc0b087ae"
+    },
+    "geometry_sha256": "ae7a3392bcb5b98213923c5a3a8cb0a4a4cc7912d0a55fe9fd8e49154b5f7bd4",
+    "status": "fail"
+  },
+  "status": {
+    "published_table_audit": "pass",
+    "published_ledger_time_checks": "pass",
+    "synthetic_checks": "pass",
+    "raw_point_only_replay": "fail"
+  }
+}

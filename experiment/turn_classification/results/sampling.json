@@ -1,0 +1,70 @@
+{
+  "source_ref": "583b9a21d716a31dc55fca20c7bc5092c08b38b2",
+  "monthly_zip_sha256": {
+    "2025-01.zip": "52cd7140bc6f896a4180ab69d6a9a2cde78a48f53ab1977b51a16c62cee89dd7",
+    "2025-02.zip": "e76fbbf943216216b8d1f1c7e82fd0925f98de4e8e9e51e6a7c10e8ab1ec9d16",
+    "2025-03.zip": "885277808d6de1ae1a8a0d2137676a825fbfa70e5f0a71b984d2c509e7eba7b3",
+    "2025-04.zip": "323e7f281fe9d8ad18d0524dbbf95bfee36a12ed6b9b24eb91512545267b43ab",
+    "2025-05.zip": "b0ee1cf5bb11f34e1f305d241c6dea02fa45e17e2e037e9f6b4dbb560aa8f2ba",
+    "2025-06.zip": "35587afcd8aa8b7c2562ae112ea57ae2cd8a8cbf9c035cdb3ec5ade02285b60b"
+  },
+  "seed": 42,
+  "method": "equal_probability_systematic_sorted_by_utc_month_local_time_then_event",
+  "population_entries": 4203494,
+  "population_classified_left_straight_right": 3826503,
+  "published_classification_coverage": 0.9103148476005913,
+  "population_by_turn": {
+    "left": 1466335,
+    "right": 194204,
+    "straight": 2165964,
+    "u_turn": 552,
+    "unknown": 376439
+  },
+  "population_by_group": {
+    "direct": 3669662,
+    "inferred_east_outlet": 148180,
+    "observed_after_isolated_jump": 1375,
+    "observed_after_short_gap": 7286,
+    "u_turn": 552,
+    "unknown": 376439
+  },
+  "samples": 200,
+  "by_inlet": {
+    "east": 24,
+    "north": 92,
+    "south": 24,
+    "west": 60
+  },
+  "by_turn": {
+    "left": 66,
+    "right": 33,
+    "straight": 65,
+    "u_turn": 8,
+    "unknown": 28
+  },
+  "by_group": {
+    "direct": 96,
+    "inferred_east_outlet": 36,
+    "observed_after_isolated_jump": 14,
+    "observed_after_short_gap": 18,
+    "u_turn": 8,
+    "unknown": 28
+  },
+  "by_utc_entry_month": {
+    "2025-01": 32,
+    "2025-02": 29,
+    "2025-03": 34,
+    "2025-04": 30,
+    "2025-05": 36,
+    "2025-06": 39
+  },
+  "by_vienna_time_band": {
+    "00-05": 17,
+    "06-09": 35,
+    "10-15": 78,
+    "16-19": 54,
+    "20-23": 16
+  },
+  "unique_source_partitions": 119,
+  "sample_manifest_sha256": "4163b255f5bca256714dc2f256a91a5c711c30a7dba333f43bd167ff6dbdf14c"
+}

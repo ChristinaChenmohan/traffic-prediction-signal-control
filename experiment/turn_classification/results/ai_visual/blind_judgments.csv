@@ -1,0 +1,201 @@
+blind_id,visual_inlet,visual_outlet,visual_turn,visual_evidence_code,visual_note
+V001,north,south,straight,S,"visible inlet, path and destination"
+V002,south,north,straight,N,"visible inlet, path and destination"
+V003,north,east,left,E,"visible inlet, path and destination"
+V004,north,south,straight,S,"visible inlet, path and destination"
+V005,north,east,left,E,"visible inlet, path and destination"
+V006,north,south,straight,S,"visible inlet, path and destination"
+V007,east,west,straight,W,"visible inlet, path and destination"
+V008,north,,uncertain,X,no observed destination/track stops before clear outlet
+V009,east,north,right,N,"visible inlet, path and destination"
+V010,north,,uncertain,X,no observed destination/track stops before clear outlet
+V011,west,east,straight,E,"visible inlet, path and destination"
+V012,south,north,straight,N,"visible inlet, path and destination"
+V013,west,north,left,N,"visible inlet, path and destination"
+V014,west,,uncertain,X,no observed destination/track stops before clear outlet
+V015,east,south,left,S,"visible inlet, path and destination"
+V016,west,,uncertain,X,no observed destination/track stops before clear outlet
+V017,north,east,left,E,"visible inlet, path and destination"
+V018,west,north,left,N,"visible inlet, path and destination"
+V019,north,west,right,W,"visible inlet, path and destination"
+V020,west,south,right,S,"visible inlet, path and destination"
+V021,north,east,left,E,"visible inlet, path and destination"
+V022,west,,uncertain,X,no observed destination/track stops before clear outlet
+V023,west,,uncertain,X,no observed destination/track stops before clear outlet
+V024,west,,uncertain,X,no observed destination/track stops before clear outlet
+V025,south,west,left,W,"visible inlet, path and destination"
+V026,west,south,right,S,"visible inlet, path and destination"
+V027,north,,uncertain,X,no observed destination/track stops before clear outlet
+V028,west,south,right,S,"visible inlet, path and destination"
+V029,south,east,right,E,"visible inlet, path and destination"
+V030,north,,uncertain,X,no observed destination/track stops before clear outlet
+V031,north,,uncertain,X,no observed destination/track stops before clear outlet
+V032,east,west,straight,W,"visible inlet, path and destination"
+V033,west,north,left,N,"visible inlet, path and destination"
+V034,east,,uncertain,O,origin and/or movement ambiguous in the available observations
+V035,south,east,right,E,"visible inlet, path and destination"
+V036,north,east,left,E,"visible inlet, path and destination"
+V037,north,east,left,E,"visible inlet, path and destination"
+V038,north,west,right,W,"visible inlet, path and destination"
+V039,north,east,left,E,"visible inlet, path and destination"
+V040,north,east,left,E,"visible inlet, path and destination"
+V041,north,west,right,W,"visible inlet, path and destination"
+V042,west,north,left,N,"visible inlet, path and destination"
+V043,north,north,u_turn,N,"visible inlet, path and destination"
+V044,west,,uncertain,X,no observed destination/track stops before clear outlet
+V045,north,,uncertain,X,no observed destination/track stops before clear outlet
+V046,west,east,straight,E,"visible inlet, path and destination"
+V047,north,east,left,E,"visible inlet, path and destination"
+V048,west,east,straight,E,"visible inlet, path and destination"
+V049,west,north,left,N,"visible inlet, path and destination"
+V050,west,east,straight,E,"visible inlet, path and destination"
+V051,west,south,right,S,"visible inlet, path and destination"
+V052,west,east,straight,E,"visible inlet, path and destination"
+V053,north,east,left,E,"visible inlet, path and destination"
+V054,east,south,left,S,"visible inlet, path and destination"
+V055,west,north,left,N,"visible inlet, path and destination"
+V056,north,south,straight,S,"visible inlet, path and destination"
+V057,north,,uncertain,X,no observed destination/track stops before clear outlet
+V058,north,north,u_turn,N,"visible inlet, path and destination"
+V059,north,south,straight,S,"visible inlet, path and destination"
+V060,north,south,straight,S,"visible inlet, path and destination"
+V061,east,west,straight,W,"visible inlet, path and destination"
+V062,west,east,straight,E,"visible inlet, path and destination"
+V063,north,east,left,E,"visible inlet, path and destination"
+V064,north,south,straight,S,"visible inlet, path and destination"
+V065,west,east,straight,E,"visible inlet, path and destination"
+V066,north,west,right,W,"visible inlet, path and destination"
+V067,south,north,straight,N,"visible inlet, path and destination"
+V068,west,,uncertain,X,no observed destination/track stops before clear outlet
+V069,west,south,right,S,"visible inlet, path and destination"
+V070,west,south,right,S,"visible inlet, path and destination"
+V071,east,south,left,S,"visible inlet, path and destination"
+V072,west,north,left,N,"visible inlet, path and destination"
+V073,west,,uncertain,X,no observed destination/track stops before clear outlet
+V074,east,south,left,S,"visible inlet, path and destination"
+V075,south,west,left,W,"visible inlet, path and destination"
+V076,north,west,right,W,"visible inlet, path and destination"
+V077,east,south,left,S,"visible inlet, path and destination"
+V078,west,north,left,N,"visible inlet, path and destination"
+V079,west,west,u_turn,W,"visible inlet, path and destination"
+V080,north,south,straight,S,"visible inlet, path and destination"
+V081,east,west,straight,W,"visible inlet, path and destination"
+V082,east,south,left,S,"visible inlet, path and destination"
+V083,north,east,left,E,"visible inlet, path and destination"
+V084,north,south,straight,S,"visible inlet, path and destination"
+V085,north,east,left,E,"visible inlet, path and destination"
+V086,west,east,straight,E,"visible inlet, path and destination"
+V087,north,east,left,E,"visible inlet, path and destination"
+V088,south,west,left,W,"visible inlet, path and destination"
+V089,east,north,right,N,"visible inlet, path and destination"
+V090,north,east,left,E,"visible inlet, path and destination"
+V091,west,south,right,S,"visible inlet, path and destination"
+V092,west,east,straight,E,"visible inlet, path and destination"
+V093,north,south,straight,S,"visible inlet, path and destination"
+V094,south,west,left,W,"visible inlet, path and destination"
+V095,west,east,straight,E,"visible inlet, path and destination"
+V096,north,east,left,E,"visible inlet, path and destination"
+V097,east,north,right,N,"visible inlet, path and destination"
+V098,north,south,straight,S,"visible inlet, path and destination"
+V099,north,south,straight,S,"visible inlet, path and destination"
+V100,west,east,straight,E,"visible inlet, path and destination"
+V101,south,south,u_turn,S,"visible inlet, path and destination"
+V102,east,south,left,S,"visible inlet, path and destination"
+V103,west,,uncertain,X,no observed destination/track stops before clear outlet
+V104,,,uncertain,O,origin and/or movement ambiguous in the available observations
+V105,north,,uncertain,X,no observed destination/track stops before clear outlet
+V106,south,east,right,E,"visible inlet, path and destination"
+V107,north,east,left,E,"visible inlet, path and destination"
+V108,south,west,left,W,"visible inlet, path and destination"
+V109,west,,uncertain,X,no observed destination/track stops before clear outlet
+V110,east,north,right,N,"visible inlet, path and destination"
+V111,north,east,left,E,"visible inlet, path and destination"
+V112,west,north,left,N,"visible inlet, path and destination"
+V113,north,,uncertain,X,no observed destination/track stops before clear outlet
+V114,west,,uncertain,X,no observed destination/track stops before clear outlet
+V115,south,west,left,W,"visible inlet, path and destination"
+V116,east,west,straight,W,"visible inlet, path and destination"
+V117,north,west,right,W,"visible inlet, path and destination"
+V118,north,south,straight,S,"visible inlet, path and destination"
+V119,north,east,left,E,"visible inlet, path and destination"
+V120,north,east,left,E,"visible inlet, path and destination"
+V121,west,east,straight,E,"visible inlet, path and destination"
+V122,south,west,left,W,"visible inlet, path and destination"
+V123,west,north,left,N,"visible inlet, path and destination"
+V124,south,south,u_turn,S,"visible inlet, path and destination"
+V125,north,west,right,W,"visible inlet, path and destination"
+V126,east,north,right,N,"visible inlet, path and destination"
+V127,east,north,right,N,"visible inlet, path and destination"
+V128,north,south,straight,S,"visible inlet, path and destination"
+V129,west,west,u_turn,W,"visible inlet, path and destination"
+V130,west,,uncertain,X,no observed destination/track stops before clear outlet
+V131,north,,uncertain,X,no observed destination/track stops before clear outlet
+V132,north,east,left,E,"visible inlet, path and destination"
+V133,north,east,left,E,"visible inlet, path and destination"
+V134,north,,uncertain,X,no observed destination/track stops before clear outlet
+V135,north,east,left,E,"visible inlet, path and destination"
+V136,north,south,straight,S,"visible inlet, path and destination"
+V137,north,west,right,W,"visible inlet, path and destination"
+V138,north,east,left,E,"visible inlet, path and destination"
+V139,north,south,straight,S,"visible inlet, path and destination"
+V140,east,east,u_turn,E,"visible inlet, path and destination"
+V141,east,east,u_turn,E,"visible inlet, path and destination"
+V142,north,south,straight,S,"visible inlet, path and destination"
+V143,south,north,straight,N,"visible inlet, path and destination"
+V144,north,west,right,W,"visible inlet, path and destination"
+V145,west,east,straight,E,"visible inlet, path and destination"
+V146,north,south,straight,S,"visible inlet, path and destination"
+V147,north,east,left,E,"visible inlet, path and destination"
+V148,south,east,right,E,"visible inlet, path and destination"
+V149,north,,uncertain,X,no observed destination/track stops before clear outlet
+V150,north,east,left,E,"visible inlet, path and destination"
+V151,north,south,straight,S,"visible inlet, path and destination"
+V152,west,,uncertain,X,no observed destination/track stops before clear outlet
+V153,north,east,left,E,"visible inlet, path and destination"
+V154,north,,uncertain,X,no observed destination/track stops before clear outlet
+V155,west,,uncertain,X,no observed destination/track stops before clear outlet
+V156,north,south,straight,S,"visible inlet, path and destination"
+V157,west,,uncertain,X,no observed destination/track stops before clear outlet
+V158,north,east,left,E,"visible inlet, path and destination"
+V159,east,,uncertain,X,no observed destination/track stops before clear outlet
+V160,north,east,left,E,"visible inlet, path and destination"
+V161,north,east,left,E,"visible inlet, path and destination"
+V162,north,south,straight,S,"visible inlet, path and destination"
+V163,south,east,right,E,"visible inlet, path and destination"
+V164,west,south,right,S,"visible inlet, path and destination"
+V165,north,,uncertain,X,no observed destination/track stops before clear outlet
+V166,south,north,straight,N,"visible inlet, path and destination"
+V167,north,,uncertain,X,no observed destination/track stops before clear outlet
+V168,north,east,left,E,"visible inlet, path and destination"
+V169,west,east,straight,E,"visible inlet, path and destination"
+V170,west,,uncertain,X,no observed destination/track stops before clear outlet
+V171,west,,uncertain,X,no observed destination/track stops before clear outlet
+V172,west,east,straight,E,"visible inlet, path and destination"
+V173,west,,uncertain,X,no observed destination/track stops before clear outlet
+V174,north,east,left,E,"visible inlet, path and destination"
+V175,north,east,left,E,"visible inlet, path and destination"
+V176,west,south,right,S,"visible inlet, path and destination"
+V177,south,east,right,E,"visible inlet, path and destination"
+V178,west,,uncertain,X,no observed destination/track stops before clear outlet
+V179,north,west,right,W,"visible inlet, path and destination"
+V180,north,east,left,E,"visible inlet, path and destination"
+V181,south,west,left,W,"visible inlet, path and destination"
+V182,west,south,right,S,"visible inlet, path and destination"
+V183,north,,uncertain,X,no observed destination/track stops before clear outlet
+V184,west,east,straight,E,"visible inlet, path and destination"
+V185,north,east,left,E,"visible inlet, path and destination"
+V186,east,west,straight,W,"visible inlet, path and destination"
+V187,north,south,straight,S,"visible inlet, path and destination"
+V188,north,south,straight,S,"visible inlet, path and destination"
+V189,north,south,straight,S,"visible inlet, path and destination"
+V190,north,south,straight,S,"visible inlet, path and destination"
+V191,east,west,straight,W,"visible inlet, path and destination"
+V192,north,west,right,W,"visible inlet, path and destination"
+V193,north,,uncertain,X,no observed destination/track stops before clear outlet
+V194,south,north,straight,N,"visible inlet, path and destination"
+V195,south,,uncertain,X,no observed destination/track stops before clear outlet
+V196,west,east,straight,E,"visible inlet, path and destination"
+V197,west,east,straight,E,"visible inlet, path and destination"
+V198,west,,uncertain,X,no observed destination/track stops before clear outlet
+V199,north,south,straight,S,"visible inlet, path and destination"
+V200,north,east,left,E,"visible inlet, path and destination"

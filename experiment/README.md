@@ -1,29 +1,27 @@
-# 历史实验：预测时刻的数据可用性
+# 车辆计数与转向识别实验
 
-本目录已精简，只保留对**当前 12 类转向车流预测**仍有帮助的两个时间原则，以及一份历史示例与可运行测试。其他旧版 A3/B5/B10/B20 选型、MAE 对比、类别抽查、完整回放脚本与图表已从当前分支移除；如需追溯，可从 [精简前的固定提交](https://github.com/ChristinaChenmohan/traffic-prediction-signal-control/blob/eefec423152c4830229c9b6fc966108018978a9d/experiment/README.md) 查看。
+这里记录 SIT-PET 车流预测的两项新版验证，以及旧版 A3 实验中沿用的时间原则。当前 B 组正式流程见 [车流预测说明](../group_b/forecast/README.md)。
 
-## 只保留两条原则
+## 新版 12 类转向实验
 
-1. **预测不能使用预测时刻以后才获得的信息。** 生成历史特征时，要检查每条记录在预测起点 `t` 是否已经可用：`available_at <= t`。未来才确认的车辆/转向不能倒填之前生成的输入。
-2. **事件发生时间和信息可用时间分开。** `event_time`（首次入区）决定统计属于哪个 15 分钟窗口；`confirmed_at`（足够证据首次确认）和 `available_at`（确认后可读取）决定某次预测能否使用它。晚确认不意味着换一个统计窗口。
+| 实验 | 检查内容 | 主要结果 |
+| --- | --- | --- |
+| [历史特征防泄漏](turn_leakage/README.md) · [报告](turn_leakage/results/REPORT.md) | 独立复算正式历史车流特征，并用合成案例及真实轨迹检验预测时点的输入边界。 | 正式离线特征与独立复算一致。真实轨迹前缀回放中，截断后的可见末点可能被当作轨迹结束，导致提前计数。正式离线流程根据完整归档确定可用时点后再过滤，现有结果保持有效。 |
+| [车辆转向盲判](turn_classification/README.md) · [AI 结果报告](turn_classification/results/ai_visual/REPORT.md) | 先对去标签的原始轨迹图作判断，锁定记录后再与正式标签比较。 | 双方都能明确判断的 151 条全部一致，证据不足和正式未知分别统计。151/151 是这批可比样本的看图一致率。敏感性试算中受影响的预测时点较少，当前保留现有离线流程。 |
 
-详细解释、边界例子及新版适用范围见 [时间口径说明](docs/time_rules.md)。历史实测回放的时间一致性检查汇总见 [简化证据](reports/time_evidence.json)。
+这两项实验分别验证时点过滤和转向标签。实时接入还需核实真实的轨迹结束通知、数据接收、处理完成时间及当时能否确认转向。原始轨迹、盲审图包和中间结果由各实验的复现命令保存在 Git 忽略的目录。
 
-## 当前保留文件
+## 旧 A3 的时间原则
 
-- `online_counting.py`：**旧 A3 车辆首入区**的独立历史示例，不是新版转向识别的生产算法。
-- `tests/test_online_counting.py`：合成轨迹测试，覆盖延迟确认、不回填旧快照、未来观察变化不影响既有结果、时间间隔重置和首次入区去重。
-- `docs/time_rules.md`：两条原则及与现行代码的关系。
-- `reports/time_evidence.json`：精简前 V1/V2/3 月回放报告中的时间审计结果摘要，附原始版本路径；**不是**重新运行的检查。
+- 历史输入只计入在预测起点已经可用的事件。晚确认的记录不会回填到先前生成的输入。
+- 用首次入区时间决定车辆属于哪个 15 分钟窗，用信息可用时间决定某次预测是否可以使用它。
 
-## 测试
+[时间口径说明](docs/time_rules.md)解释了这两条原则和新版用法。[旧 A3 示例代码](online_counting.py)及[合成测试](tests/test_online_counting.py)演示四进口的机动车首入区计数。[历史证据摘要](reports/time_evidence.json)记录了早期归档回放使用的假设和结果。完整旧实验可从[历史提交](https://github.com/ChristinaChenmohan/traffic-prediction-signal-control/blob/eefec423152c4830229c9b6fc966108018978a9d/experiment/README.md)追溯。
 
-在仓库根目录、安装 `requirements.txt` 所列的 Python 依赖后运行：
+在仓库根目录运行旧 A3 的合成测试：
 
-```sh
+```bash
 python -m unittest experiment.tests.test_online_counting -v
 ```
 
-该测试使用合成数据，不需要下载 SIT-PET 原始文件。当前正式的数据构建在 [data/preprocessing/](../data/preprocessing/README.md)，预测历史特征的时间截断在 [group_b/forecast/training/prepare_data.py](../group_b/forecast/training/prepare_data.py)。旧 A3 三点车辆确认方法**没有被新版 12 转向分类直接沿用**。归档回放假设的 200 ms 处理延迟并非真实接收时间验证。
-
-独立实验的旧参考资料仍在 [data/experiment_data/](../data/experiment_data/README.md)，未在本次精简中删除。
+两个新版实验的复现命令、测试方法和证据范围见各自的说明。

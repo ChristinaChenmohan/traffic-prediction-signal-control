@@ -1,0 +1,201 @@
+blind_id,visual_inlet,visual_outlet,visual_turn,visual_evidence_code,visual_note,sample_id,object_id,source_day_utc,algorithm_inlet,algorithm_turn,algorithm_status,sample_group,comparison_status,turn_only_match
+V001,north,south,straight,S,"visible inlet, path and destination",TC011,268747007,2025-01-31,north,straight,straight,direct,agree,True
+V002,south,north,straight,N,"visible inlet, path and destination",TC086,260566193,2025-01-09,south,straight,straight,direct,agree,True
+V003,north,east,left,E,"visible inlet, path and destination",TC182,312025418,2025-05-20,north,left,left,observed_after_short_gap,agree,True
+V004,north,south,straight,S,"visible inlet, path and destination",TC066,278375899,2025-02-26,north,straight,straight,direct,agree,True
+V005,north,east,left,E,"visible inlet, path and destination",TC181,280363413,2025-03-04,north,left,left,observed_after_short_gap,agree,True
+V006,north,south,straight,S,"visible inlet, path and destination",TC062,309872959,2025-05-15,north,straight,straight,observed_after_isolated_jump,agree,True
+V007,east,west,straight,W,"visible inlet, path and destination",TC053,289936815,2025-03-28,east,straight,straight,direct,agree,True
+V008,north,,uncertain,X,no observed destination/track stops before clear outlet,TC047,286074737,2025-03-19,north,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V009,east,north,right,N,"visible inlet, path and destination",TC137,281612745,2025-03-07,east,right,right,direct,agree,True
+V010,north,,uncertain,X,no observed destination/track stops before clear outlet,TC075,327183453,2025-06-19,north,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V011,west,east,straight,E,"visible inlet, path and destination",TC056,311860908,2025-05-19,west,unknown,no_continuous_outlet,unknown,algorithm_unknown_visual_determinate,
+V012,south,north,straight,N,"visible inlet, path and destination",TC130,303431716,2025-04-30,south,straight,straight,direct,agree,True
+V013,west,north,left,N,"visible inlet, path and destination",TC115,284699127,2025-03-15,west,left,left,direct,agree,True
+V014,west,,uncertain,X,no observed destination/track stops before clear outlet,TC098,261511310,2025-01-12,west,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V015,east,south,left,S,"visible inlet, path and destination",TC076,260204235,2025-01-08,east,left,left,direct,agree,True
+V016,west,,uncertain,X,no observed destination/track stops before clear outlet,TC016,325731987,2025-06-16,west,straight,straight,inferred_east_outlet,visual_uncertain,
+V017,north,east,left,E,"visible inlet, path and destination",TC175,308271530,2025-05-12,north,left,left,direct,agree,True
+V018,west,north,left,N,"visible inlet, path and destination",TC057,266094857,2025-01-24,west,left,left,direct,agree,True
+V019,north,west,right,W,"visible inlet, path and destination",TC189,311110285,2025-05-18,north,right,right,direct,agree,True
+V020,west,south,right,S,"visible inlet, path and destination",TC091,331956762,2025-06-28,west,right,right,direct,agree,True
+V021,north,east,left,E,"visible inlet, path and destination",TC186,272477326,2025-02-10,north,left,left,direct,agree,True
+V022,west,,uncertain,X,no observed destination/track stops before clear outlet,TC060,323669999,2025-06-12,west,straight,straight,inferred_east_outlet,visual_uncertain,
+V023,west,,uncertain,X,no observed destination/track stops before clear outlet,TC141,326326723,2025-06-17,west,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V024,west,,uncertain,X,no observed destination/track stops before clear outlet,TC024,306339195,2025-05-07,west,straight,straight,inferred_east_outlet,visual_uncertain,
+V025,south,west,left,W,"visible inlet, path and destination",TC156,261175771,2025-01-11,south,left,left,direct,agree,True
+V026,west,south,right,S,"visible inlet, path and destination",TC145,286490057,2025-03-20,west,right,right,direct,agree,True
+V027,north,,uncertain,X,no observed destination/track stops before clear outlet,TC054,314147153,2025-05-24,north,left,left,inferred_east_outlet,visual_uncertain,
+V028,west,south,right,S,"visible inlet, path and destination",TC118,306208909,2025-05-07,west,right,right,direct,agree,True
+V029,south,east,right,E,"visible inlet, path and destination",TC112,320058065,2025-06-05,south,right,right,direct,agree,True
+V030,north,,uncertain,X,no observed destination/track stops before clear outlet,TC199,311940388,2025-05-19,north,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V031,north,,uncertain,X,no observed destination/track stops before clear outlet,TC023,278172102,2025-02-26,north,left,left,inferred_east_outlet,visual_uncertain,
+V032,east,west,straight,W,"visible inlet, path and destination",TC139,286856139,2025-03-21,east,straight,straight,direct,agree,True
+V033,west,north,left,N,"visible inlet, path and destination",TC172,275105831,2025-02-18,west,left,left,direct,agree,True
+V034,east,,uncertain,O,origin and/or movement ambiguous in the available observations,TC031,279937774,2025-03-03,east,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V035,south,east,right,E,"visible inlet, path and destination",TC077,287657483,2025-03-22,south,right,right,direct,agree,True
+V036,north,east,left,E,"visible inlet, path and destination",TC096,309154837,2025-05-14,north,left,left,observed_after_isolated_jump,agree,True
+V037,north,east,left,E,"visible inlet, path and destination",TC036,280301182,2025-03-04,north,left,left,direct,agree,True
+V038,north,west,right,W,"visible inlet, path and destination",TC040,266346486,2025-01-24,north,right,right,direct,agree,True
+V039,north,east,left,E,"visible inlet, path and destination",TC088,321254161,2025-06-07,north,left,left,inferred_east_outlet,agree,True
+V040,north,east,left,E,"visible inlet, path and destination",TC159,263912882,2025-01-18,north,left,left,direct,agree,True
+V041,north,west,right,W,"visible inlet, path and destination",TC154,317913792,2025-06-01,north,right,right,direct,agree,True
+V042,west,north,left,N,"visible inlet, path and destination",TC167,309969131,2025-05-15,west,left,left,direct,agree,True
+V043,north,north,u_turn,N,"visible inlet, path and destination",TC029,258260086,2025-01-03,north,u_turn,u_turn,u_turn,agree,True
+V044,west,,uncertain,X,no observed destination/track stops before clear outlet,TC126,284829647,2025-03-15,west,straight,straight,inferred_east_outlet,visual_uncertain,
+V045,north,,uncertain,X,no observed destination/track stops before clear outlet,TC055,283997923,2025-03-13,north,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V046,west,east,straight,E,"visible inlet, path and destination",TC094,300081506,2025-04-22,west,straight,straight,direct,agree,True
+V047,north,east,left,E,"visible inlet, path and destination",TC041,300123363,2025-04-22,north,left,left,direct,agree,True
+V048,west,east,straight,E,"visible inlet, path and destination",TC114,269661784,2025-02-03,west,straight,straight,direct,agree,True
+V049,west,north,left,N,"visible inlet, path and destination",TC035,275776356,2025-02-19,west,left,left,direct,agree,True
+V050,west,east,straight,E,"visible inlet, path and destination",TC164,290982915,2025-04-01,west,straight,straight,inferred_east_outlet,agree,True
+V051,west,south,right,S,"visible inlet, path and destination",TC180,286748578,2025-03-20,west,right,right,direct,agree,True
+V052,west,east,straight,E,"visible inlet, path and destination",TC082,308133289,2025-05-12,west,straight,straight,direct,agree,True
+V053,north,east,left,E,"visible inlet, path and destination",TC191,275954923,2025-02-20,north,left,left,observed_after_short_gap,agree,True
+V054,east,south,left,S,"visible inlet, path and destination",TC049,323198469,2025-06-11,east,left,left,direct,agree,True
+V055,west,north,left,N,"visible inlet, path and destination",TC134,321293735,2025-06-07,west,left,left,direct,agree,True
+V056,north,south,straight,S,"visible inlet, path and destination",TC174,258293530,2025-01-03,north,straight,straight,observed_after_short_gap,agree,True
+V057,north,,uncertain,X,no observed destination/track stops before clear outlet,TC074,308123628,2025-05-12,north,left,left,inferred_east_outlet,visual_uncertain,
+V058,north,north,u_turn,N,"visible inlet, path and destination",TC020,276212241,2025-02-20,north,u_turn,u_turn,u_turn,agree,True
+V059,north,south,straight,S,"visible inlet, path and destination",TC025,319547710,2025-06-04,north,straight,straight,observed_after_short_gap,agree,True
+V060,north,south,straight,S,"visible inlet, path and destination",TC166,295394782,2025-04-11,north,straight,straight,direct,agree,True
+V061,east,west,straight,W,"visible inlet, path and destination",TC133,303143630,2025-04-29,east,straight,straight,direct,agree,True
+V062,west,east,straight,E,"visible inlet, path and destination",TC079,331169089,2025-06-26,west,straight,straight,inferred_east_outlet,agree,True
+V063,north,east,left,E,"visible inlet, path and destination",TC109,290040549,2025-03-29,north,left,left,direct,agree,True
+V064,north,south,straight,S,"visible inlet, path and destination",TC135,304733274,2025-05-03,north,straight,straight,observed_after_short_gap,agree,True
+V065,west,east,straight,E,"visible inlet, path and destination",TC010,317025439,2025-05-30,west,straight,straight,inferred_east_outlet,agree,True
+V066,north,west,right,W,"visible inlet, path and destination",TC050,274214023,2025-02-15,north,right,right,direct,agree,True
+V067,south,north,straight,N,"visible inlet, path and destination",TC117,319125624,2025-06-03,south,straight,straight,direct,agree,True
+V068,west,,uncertain,X,no observed destination/track stops before clear outlet,TC006,288146351,2025-03-24,west,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V069,west,south,right,S,"visible inlet, path and destination",TC014,263143559,2025-01-16,west,right,right,direct,agree,True
+V070,west,south,right,S,"visible inlet, path and destination",TC198,263311140,2025-01-17,west,right,right,direct,agree,True
+V071,east,south,left,S,"visible inlet, path and destination",TC173,267466858,2025-01-28,east,unknown,pass_class_uncertain,unknown,algorithm_unknown_visual_determinate,
+V072,west,north,left,N,"visible inlet, path and destination",TC021,302437894,2025-04-28,west,left,left,direct,agree,True
+V073,west,,uncertain,X,no observed destination/track stops before clear outlet,TC013,270949288,2025-02-06,west,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V074,east,south,left,S,"visible inlet, path and destination",TC022,282799732,2025-03-10,east,left,left,direct,agree,True
+V075,south,west,left,W,"visible inlet, path and destination",TC144,288708128,2025-03-25,south,left,left,direct,agree,True
+V076,north,west,right,W,"visible inlet, path and destination",TC070,303179731,2025-04-29,north,right,right,direct,agree,True
+V077,east,south,left,S,"visible inlet, path and destination",TC045,305008229,2025-05-04,east,left,left,direct,agree,True
+V078,west,north,left,N,"visible inlet, path and destination",TC004,290265166,2025-03-29,west,left,left,direct,agree,True
+V079,west,west,u_turn,W,"visible inlet, path and destination",TC157,324244733,2025-06-13,west,u_turn,u_turn,u_turn,agree,True
+V080,north,south,straight,S,"visible inlet, path and destination",TC125,279553144,2025-03-01,north,straight,straight,observed_after_isolated_jump,agree,True
+V081,east,west,straight,W,"visible inlet, path and destination",TC071,271249503,2025-02-06,east,straight,straight,direct,agree,True
+V082,east,south,left,S,"visible inlet, path and destination",TC052,294233491,2025-04-08,east,left,left,direct,agree,True
+V083,north,east,left,E,"visible inlet, path and destination",TC132,259573191,2025-01-07,north,left,left,inferred_east_outlet,agree,True
+V084,north,south,straight,S,"visible inlet, path and destination",TC136,269624460,2025-02-03,north,straight,straight,observed_after_isolated_jump,agree,True
+V085,north,east,left,E,"visible inlet, path and destination",TC162,286228095,2025-03-19,north,left,left,observed_after_isolated_jump,agree,True
+V086,west,east,straight,E,"visible inlet, path and destination",TC048,308025609,2025-05-11,west,straight,straight,direct,agree,True
+V087,north,east,left,E,"visible inlet, path and destination",TC171,291547626,2025-04-02,north,left,left,observed_after_isolated_jump,agree,True
+V088,south,west,left,W,"visible inlet, path and destination",TC108,322198699,2025-06-10,south,left,left,direct,agree,True
+V089,east,north,right,N,"visible inlet, path and destination",TC039,304258236,2025-05-02,east,right,right,direct,agree,True
+V090,north,east,left,E,"visible inlet, path and destination",TC155,320703672,2025-06-06,north,left,left,observed_after_short_gap,agree,True
+V091,west,south,right,S,"visible inlet, path and destination",TC085,298133078,2025-04-17,west,right,right,direct,agree,True
+V092,west,east,straight,E,"visible inlet, path and destination",TC105,281968352,2025-03-08,west,straight,straight,direct,agree,True
+V093,north,south,straight,S,"visible inlet, path and destination",TC001,260763079,2025-01-10,north,straight,straight,direct,agree,True
+V094,south,west,left,W,"visible inlet, path and destination",TC177,278117626,2025-02-26,south,left,left,direct,agree,True
+V095,west,east,straight,E,"visible inlet, path and destination",TC092,319408846,2025-06-04,west,unknown,no_continuous_outlet,unknown,algorithm_unknown_visual_determinate,
+V096,north,east,left,E,"visible inlet, path and destination",TC187,258109884,2025-01-02,north,left,left,observed_after_short_gap,agree,True
+V097,east,north,right,N,"visible inlet, path and destination",TC059,269461605,2025-02-02,east,right,right,direct,agree,True
+V098,north,south,straight,S,"visible inlet, path and destination",TC192,274556019,2025-02-16,north,unknown,no_continuous_outlet,unknown,algorithm_unknown_visual_determinate,
+V099,north,south,straight,S,"visible inlet, path and destination",TC067,291671220,2025-04-02,north,straight,straight,observed_after_short_gap,agree,True
+V100,west,east,straight,E,"visible inlet, path and destination",TC138,272204372,2025-02-09,west,straight,straight,direct,agree,True
+V101,south,south,u_turn,S,"visible inlet, path and destination",TC131,285986270,2025-03-19,south,u_turn,u_turn,u_turn,agree,True
+V102,east,south,left,S,"visible inlet, path and destination",TC196,274588009,2025-02-16,east,left,left,direct,agree,True
+V103,west,,uncertain,X,no observed destination/track stops before clear outlet,TC195,294448819,2025-04-09,west,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V104,,,uncertain,O,origin and/or movement ambiguous in the available observations,TC147,260346647,2025-01-09,south,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V105,north,,uncertain,X,no observed destination/track stops before clear outlet,TC150,320959308,2025-06-07,north,left,left,inferred_east_outlet,visual_uncertain,
+V106,south,east,right,E,"visible inlet, path and destination",TC019,262218110,2025-01-14,south,right,right,direct,agree,True
+V107,north,east,left,E,"visible inlet, path and destination",TC032,289009209,2025-03-26,north,left,left,observed_after_short_gap,agree,True
+V108,south,west,left,W,"visible inlet, path and destination",TC102,293349462,2025-04-06,south,unknown,no_main_core_evidence,unknown,algorithm_unknown_visual_determinate,
+V109,west,,uncertain,X,no observed destination/track stops before clear outlet,TC193,296340959,2025-04-13,west,straight,straight,inferred_east_outlet,visual_uncertain,
+V110,east,north,right,N,"visible inlet, path and destination",TC003,293001089,2025-04-05,east,right,right,direct,agree,True
+V111,north,east,left,E,"visible inlet, path and destination",TC152,299699142,2025-04-21,north,left,left,observed_after_short_gap,agree,True
+V112,west,north,left,N,"visible inlet, path and destination",TC095,312510332,2025-05-21,west,left,left,direct,agree,True
+V113,north,,uncertain,X,no observed destination/track stops before clear outlet,TC018,263174703,2025-01-16,north,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V114,west,,uncertain,X,no observed destination/track stops before clear outlet,TC161,269117630,2025-02-01,west,straight,straight,inferred_east_outlet,visual_uncertain,
+V115,south,west,left,W,"visible inlet, path and destination",TC044,312761078,2025-05-21,south,unknown,no_main_core_evidence,unknown,algorithm_unknown_visual_determinate,
+V116,east,west,straight,W,"visible inlet, path and destination",TC165,320911640,2025-06-06,east,straight,straight,direct,agree,True
+V117,north,west,right,W,"visible inlet, path and destination",TC084,260376815,2025-01-09,north,right,right,direct,agree,True
+V118,north,south,straight,S,"visible inlet, path and destination",TC081,323552132,2025-06-12,north,straight,straight,observed_after_isolated_jump,agree,True
+V119,north,east,left,E,"visible inlet, path and destination",TC012,300770053,2025-04-24,north,left,left,direct,agree,True
+V120,north,east,left,E,"visible inlet, path and destination",TC065,309094639,2025-05-13,north,left,left,observed_after_isolated_jump,agree,True
+V121,west,east,straight,E,"visible inlet, path and destination",TC008,295250205,2025-04-10,west,straight,straight,inferred_east_outlet,agree,True
+V122,south,west,left,W,"visible inlet, path and destination",TC061,311950122,2025-05-20,south,left,left,direct,agree,True
+V123,west,north,left,N,"visible inlet, path and destination",TC123,321023902,2025-06-07,west,left,left,direct,agree,True
+V124,south,south,u_turn,S,"visible inlet, path and destination",TC007,265102339,2025-01-22,south,u_turn,u_turn,u_turn,agree,True
+V125,north,west,right,W,"visible inlet, path and destination",TC042,326648945,2025-06-18,north,right,right,direct,agree,True
+V126,east,north,right,N,"visible inlet, path and destination",TC103,265598090,2025-01-23,east,right,right,direct,agree,True
+V127,east,north,right,N,"visible inlet, path and destination",TC178,330192986,2025-06-25,east,right,right,direct,agree,True
+V128,north,south,straight,S,"visible inlet, path and destination",TC128,305756646,2025-05-06,north,straight,straight,observed_after_short_gap,agree,True
+V129,west,west,u_turn,W,"visible inlet, path and destination",TC026,287327387,2025-03-22,west,u_turn,u_turn,u_turn,agree,True
+V130,west,,uncertain,X,no observed destination/track stops before clear outlet,TC158,317215969,2025-05-30,west,straight,straight,inferred_east_outlet,visual_uncertain,
+V131,north,,uncertain,X,no observed destination/track stops before clear outlet,TC127,309235971,2025-05-14,north,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V132,north,east,left,E,"visible inlet, path and destination",TC037,292527296,2025-04-04,north,unknown,no_continuous_outlet,unknown,algorithm_unknown_visual_determinate,
+V133,north,east,left,E,"visible inlet, path and destination",TC033,326414521,2025-06-17,north,left,left,observed_after_isolated_jump,agree,True
+V134,north,,uncertain,X,no observed destination/track stops before clear outlet,TC200,273362941,2025-02-13,north,left,left,inferred_east_outlet,visual_uncertain,
+V135,north,east,left,E,"visible inlet, path and destination",TC046,284818434,2025-03-15,north,left,left,inferred_east_outlet,agree,True
+V136,north,south,straight,S,"visible inlet, path and destination",TC151,323446477,2025-06-12,north,straight,straight,direct,agree,True
+V137,north,west,right,W,"visible inlet, path and destination",TC119,326648950,2025-06-18,north,right,right,observed_after_short_gap,agree,True
+V138,north,east,left,E,"visible inlet, path and destination",TC160,282734980,2025-03-10,north,left,left,inferred_east_outlet,agree,True
+V139,north,south,straight,S,"visible inlet, path and destination",TC111,314810842,2025-05-26,north,straight,straight,direct,agree,True
+V140,east,east,u_turn,E,"visible inlet, path and destination",TC149,274153793,2025-02-15,east,u_turn,u_turn,u_turn,agree,True
+V141,east,east,u_turn,E,"visible inlet, path and destination",TC101,306330331,2025-05-07,east,u_turn,u_turn,u_turn,agree,True
+V142,north,south,straight,S,"visible inlet, path and destination",TC005,303467299,2025-04-30,north,straight,straight,direct,agree,True
+V143,south,north,straight,N,"visible inlet, path and destination",TC113,271972789,2025-02-08,south,straight,straight,direct,agree,True
+V144,north,west,right,W,"visible inlet, path and destination",TC194,311373132,2025-05-18,north,right,right,direct,agree,True
+V145,west,east,straight,E,"visible inlet, path and destination",TC068,320034004,2025-06-05,west,straight,straight,direct,agree,True
+V146,north,south,straight,S,"visible inlet, path and destination",TC027,264307949,2025-01-20,north,straight,straight,observed_after_isolated_jump,agree,True
+V147,north,east,left,E,"visible inlet, path and destination",TC089,325007118,2025-06-14,north,left,left,direct,agree,True
+V148,south,east,right,E,"visible inlet, path and destination",TC069,310276213,2025-05-16,south,right,right,direct,agree,True
+V149,north,,uncertain,X,no observed destination/track stops before clear outlet,TC197,328799993,2025-06-22,north,left,left,inferred_east_outlet,visual_uncertain,
+V150,north,east,left,E,"visible inlet, path and destination",TC030,292355285,2025-04-04,north,left,left,inferred_east_outlet,agree,True
+V151,north,south,straight,S,"visible inlet, path and destination",TC051,311779234,2025-05-19,north,straight,straight,direct,agree,True
+V152,west,,uncertain,X,no observed destination/track stops before clear outlet,TC058,325069404,2025-06-15,west,straight,straight,inferred_east_outlet,visual_uncertain,
+V153,north,east,left,E,"visible inlet, path and destination",TC153,321307388,2025-06-07,north,left,left,observed_after_short_gap,agree,True
+V154,north,,uncertain,X,no observed destination/track stops before clear outlet,TC097,302195782,2025-04-27,north,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V155,west,,uncertain,X,no observed destination/track stops before clear outlet,TC090,279161760,2025-02-28,west,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V156,north,south,straight,S,"visible inlet, path and destination",TC009,277175953,2025-02-23,north,straight,straight,observed_after_isolated_jump,agree,True
+V157,west,,uncertain,X,no observed destination/track stops before clear outlet,TC104,270786883,2025-02-05,west,straight,straight,inferred_east_outlet,visual_uncertain,
+V158,north,east,left,E,"visible inlet, path and destination",TC183,265616085,2025-01-23,north,left,left,direct,agree,True
+V159,east,,uncertain,X,no observed destination/track stops before clear outlet,TC185,329534638,2025-06-24,east,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V160,north,east,left,E,"visible inlet, path and destination",TC106,295718465,2025-04-11,north,left,left,inferred_east_outlet,agree,True
+V161,north,east,left,E,"visible inlet, path and destination",TC072,275282351,2025-02-18,north,left,left,observed_after_isolated_jump,agree,True
+V162,north,south,straight,S,"visible inlet, path and destination",TC110,269442711,2025-02-02,north,straight,straight,direct,agree,True
+V163,south,east,right,E,"visible inlet, path and destination",TC083,294525642,2025-04-09,south,right,right,direct,agree,True
+V164,west,south,right,S,"visible inlet, path and destination",TC169,325563176,2025-06-16,west,right,right,direct,agree,True
+V165,north,,uncertain,X,no observed destination/track stops before clear outlet,TC146,295643951,2025-04-11,north,left,left,inferred_east_outlet,visual_uncertain,
+V166,south,north,straight,N,"visible inlet, path and destination",TC100,281316998,2025-03-06,south,straight,straight,direct,agree,True
+V167,north,,uncertain,X,no observed destination/track stops before clear outlet,TC002,260361076,2025-01-09,north,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V168,north,east,left,E,"visible inlet, path and destination",TC122,332559022,2025-06-29,north,left,left,direct,agree,True
+V169,west,east,straight,E,"visible inlet, path and destination",TC099,318105706,2025-06-01,west,straight,straight,direct,agree,True
+V170,west,,uncertain,X,no observed destination/track stops before clear outlet,TC087,295184853,2025-04-10,west,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V171,west,,uncertain,X,no observed destination/track stops before clear outlet,TC190,303854686,2025-05-01,west,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V172,west,east,straight,E,"visible inlet, path and destination",TC120,290518985,2025-03-30,west,straight,straight,inferred_east_outlet,agree,True
+V173,west,,uncertain,X,no observed destination/track stops before clear outlet,TC063,265825970,2025-01-23,west,straight,straight,inferred_east_outlet,visual_uncertain,
+V174,north,east,left,E,"visible inlet, path and destination",TC017,263150747,2025-01-16,north,left,left,observed_after_isolated_jump,agree,True
+V175,north,east,left,E,"visible inlet, path and destination",TC168,308513343,2025-05-12,north,left,left,observed_after_short_gap,agree,True
+V176,west,south,right,S,"visible inlet, path and destination",TC143,317025520,2025-05-30,west,right,right,direct,agree,True
+V177,south,east,right,E,"visible inlet, path and destination",TC129,321192266,2025-06-07,south,right,right,direct,agree,True
+V178,west,,uncertain,X,no observed destination/track stops before clear outlet,TC015,303170549,2025-04-29,west,straight,straight,inferred_east_outlet,visual_uncertain,
+V179,north,west,right,W,"visible inlet, path and destination",TC148,326454024,2025-06-17,north,right,right,direct,agree,True
+V180,north,east,left,E,"visible inlet, path and destination",TC188,263163375,2025-01-16,north,left,left,inferred_east_outlet,agree,True
+V181,south,west,left,W,"visible inlet, path and destination",TC116,330858185,2025-06-26,south,left,left,direct,agree,True
+V182,west,south,right,S,"visible inlet, path and destination",TC043,274519674,2025-02-16,west,right,right,direct,agree,True
+V183,north,,uncertain,X,no observed destination/track stops before clear outlet,TC179,315604061,2025-05-27,north,left,left,inferred_east_outlet,visual_uncertain,
+V184,west,east,straight,E,"visible inlet, path and destination",TC170,264480609,2025-01-20,west,straight,straight,direct,agree,True
+V185,north,east,left,E,"visible inlet, path and destination",TC163,287668136,2025-03-23,north,left,left,inferred_east_outlet,agree,True
+V186,east,west,straight,W,"visible inlet, path and destination",TC034,263227734,2025-01-17,east,straight,straight,direct,agree,True
+V187,north,south,straight,S,"visible inlet, path and destination",TC184,268036483,2025-01-29,north,straight,straight,observed_after_short_gap,agree,True
+V188,north,south,straight,S,"visible inlet, path and destination",TC140,303428346,2025-04-30,north,straight,straight,observed_after_isolated_jump,agree,True
+V189,north,south,straight,S,"visible inlet, path and destination",TC093,286528009,2025-03-20,north,straight,straight,direct,agree,True
+V190,north,south,straight,S,"visible inlet, path and destination",TC028,286680698,2025-03-20,north,straight,straight,observed_after_short_gap,agree,True
+V191,east,west,straight,W,"visible inlet, path and destination",TC073,295178867,2025-04-10,east,unknown,no_continuous_outlet,unknown,algorithm_unknown_visual_determinate,
+V192,north,west,right,W,"visible inlet, path and destination",TC080,280060374,2025-03-03,north,right,right,direct,agree,True
+V193,north,,uncertain,X,no observed destination/track stops before clear outlet,TC107,303832466,2025-05-01,north,left,left,inferred_east_outlet,visual_uncertain,
+V194,south,north,straight,N,"visible inlet, path and destination",TC038,316017975,2025-05-28,south,straight,straight,direct,agree,True
+V195,south,,uncertain,X,no observed destination/track stops before clear outlet,TC176,278302961,2025-02-26,south,unknown,no_continuous_outlet,unknown,visual_uncertain,
+V196,west,east,straight,E,"visible inlet, path and destination",TC064,262939719,2025-01-16,west,straight,straight,inferred_east_outlet,agree,True
+V197,west,east,straight,E,"visible inlet, path and destination",TC121,281010669,2025-03-05,west,straight,straight,direct,agree,True
+V198,west,,uncertain,X,no observed destination/track stops before clear outlet,TC124,284970985,2025-03-16,west,straight,straight,inferred_east_outlet,visual_uncertain,
+V199,north,south,straight,S,"visible inlet, path and destination",TC078,271132812,2025-02-06,north,straight,straight,observed_after_short_gap,agree,True
+V200,north,east,left,E,"visible inlet, path and destination",TC142,322251207,2025-06-10,north,left,left,inferred_east_outlet,agree,True

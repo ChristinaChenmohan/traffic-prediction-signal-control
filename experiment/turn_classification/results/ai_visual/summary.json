@@ -1,0 +1,195 @@
+{
+  "status": "ai_visual_review_complete",
+  "source_ref": "583b9a21d716a31dc55fca20c7bc5092c08b38b2",
+  "original_sample_manifest_sha256": "4163b255f5bca256714dc2f256a91a5c711c30a7dba333f43bd167ff6dbdf14c",
+  "blind_judgments_sha256": "f32580a872f06b89303a9ac7dda78a3777936f8b11fe3bde74992cbd4ef3da5c",
+  "total": {
+    "n": 200,
+    "agree": 151,
+    "disagree": 0,
+    "visual_uncertain": 41,
+    "algorithm_unknown_visual_determinate": 8,
+    "comparable": 151,
+    "agreement_on_comparable": 1.0
+  },
+  "by_algorithm_inlet": {
+    "north": {
+      "n": 92,
+      "agree": 73,
+      "disagree": 0,
+      "visual_uncertain": 17,
+      "algorithm_unknown_visual_determinate": 2,
+      "comparable": 73,
+      "agreement_on_comparable": 1.0
+    },
+    "east": {
+      "n": 24,
+      "agree": 20,
+      "disagree": 0,
+      "visual_uncertain": 2,
+      "algorithm_unknown_visual_determinate": 2,
+      "comparable": 20,
+      "agreement_on_comparable": 1.0
+    },
+    "south": {
+      "n": 24,
+      "agree": 20,
+      "disagree": 0,
+      "visual_uncertain": 2,
+      "algorithm_unknown_visual_determinate": 2,
+      "comparable": 20,
+      "agreement_on_comparable": 1.0
+    },
+    "west": {
+      "n": 60,
+      "agree": 38,
+      "disagree": 0,
+      "visual_uncertain": 20,
+      "algorithm_unknown_visual_determinate": 2,
+      "comparable": 38,
+      "agreement_on_comparable": 1.0
+    }
+  },
+  "by_sample_group": {
+    "direct": {
+      "n": 96,
+      "agree": 96,
+      "disagree": 0,
+      "visual_uncertain": 0,
+      "algorithm_unknown_visual_determinate": 0,
+      "comparable": 96,
+      "agreement_on_comparable": 1.0
+    },
+    "inferred_east_outlet": {
+      "n": 36,
+      "agree": 15,
+      "disagree": 0,
+      "visual_uncertain": 21,
+      "algorithm_unknown_visual_determinate": 0,
+      "comparable": 15,
+      "agreement_on_comparable": 1.0
+    },
+    "observed_after_isolated_jump": {
+      "n": 14,
+      "agree": 14,
+      "disagree": 0,
+      "visual_uncertain": 0,
+      "algorithm_unknown_visual_determinate": 0,
+      "comparable": 14,
+      "agreement_on_comparable": 1.0
+    },
+    "observed_after_short_gap": {
+      "n": 18,
+      "agree": 18,
+      "disagree": 0,
+      "visual_uncertain": 0,
+      "algorithm_unknown_visual_determinate": 0,
+      "comparable": 18,
+      "agreement_on_comparable": 1.0
+    },
+    "u_turn": {
+      "n": 8,
+      "agree": 8,
+      "disagree": 0,
+      "visual_uncertain": 0,
+      "algorithm_unknown_visual_determinate": 0,
+      "comparable": 8,
+      "agreement_on_comparable": 1.0
+    },
+    "unknown": {
+      "n": 28,
+      "agree": 0,
+      "disagree": 0,
+      "visual_uncertain": 20,
+      "algorithm_unknown_visual_determinate": 8,
+      "comparable": 0,
+      "agreement_on_comparable": null
+    }
+  },
+  "by_visual_turn": {
+    "straight": 57,
+    "left": 61,
+    "uncertain": 41,
+    "right": 33,
+    "u_turn": 8
+  },
+  "uncertain_reasons": {
+    "X": 39,
+    "O": 2
+  },
+  "turn_only_comparable": 151,
+  "turn_only_agreed": 151,
+  "confusion_3x3_rows_visual_columns_algorithm": {
+    "left": {
+      "left": 57,
+      "straight": 0,
+      "right": 0
+    },
+    "straight": {
+      "left": 0,
+      "straight": 53,
+      "right": 0
+    },
+    "right": {
+      "left": 0,
+      "straight": 0,
+      "right": 33
+    }
+  },
+  "disagreement_blind_ids": [],
+  "uncertain_blind_ids": [
+    "V008",
+    "V010",
+    "V014",
+    "V016",
+    "V022",
+    "V023",
+    "V024",
+    "V027",
+    "V030",
+    "V031",
+    "V034",
+    "V044",
+    "V045",
+    "V057",
+    "V068",
+    "V073",
+    "V103",
+    "V104",
+    "V105",
+    "V109",
+    "V113",
+    "V114",
+    "V130",
+    "V131",
+    "V134",
+    "V149",
+    "V152",
+    "V154",
+    "V155",
+    "V157",
+    "V159",
+    "V165",
+    "V167",
+    "V170",
+    "V171",
+    "V173",
+    "V178",
+    "V183",
+    "V193",
+    "V195",
+    "V198"
+  ],
+  "algorithm_unknown_visual_determinate_blind_ids": [
+    "V011",
+    "V071",
+    "V095",
+    "V098",
+    "V108",
+    "V115",
+    "V132",
+    "V191"
+  ],
+  "published_label_coverage": 0.9103148476005913,
+  "scope": "AI visual judgments from the same released raw trajectories, nonrepresentative sample; no human or video labels."
+}
