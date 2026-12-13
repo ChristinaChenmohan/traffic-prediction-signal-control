@@ -1,0 +1,42 @@
+\documentclass[11pt,a4paper]{article}
+
+% ---- page and fonts
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Termes}
+\linespread{1.15}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+
+% ---- tables, figures, captions
+\usepackage{array,calc,longtable,booktabs}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage[font=small,labelfont=bf,labelsep=period]{caption}
+\usepackage{subcaption}
+\captionsetup[longtable]{position=top}
+\setlength{\LTpre}{0.8em}
+\setlength{\LTpost}{0.8em}
+\renewcommand{\arraystretch}{1.2}
+\usepackage{amsmath}
+
+% ---- headings and links
+\setcounter{secnumdepth}{3}
+\usepackage{titlesec}
+\titlespacing*{\paragraph}{0pt}{0.8em}{0.6em}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+
+% pandoc helpers
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+\title{AIT201 SIT-PET Report}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\input{content}
+
+\end{document}
