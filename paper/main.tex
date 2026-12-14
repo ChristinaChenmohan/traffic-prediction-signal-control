@@ -34,7 +34,7 @@
 \usepackage[round,authoryear]{natbib}
 \setlength{\bibhang}{1.5em}
 \setlength{\bibsep}{0.6em}
-\renewcommand{\bibsection}{\section*{References}\addcontentsline{toc}{section}{References}\label{sec:references}}
+\renewcommand{\bibsection}{\phantomsection\section*{References}\addcontentsline{toc}{section}{References}\label{sec:references}}
 \usepackage[hidelinks]{hyperref}
 \usepackage{xurl}
 
@@ -56,14 +56,21 @@
 % pandoc helpers
 \providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
 
-\title{AIT201 SIT-PET Report}
+\title{AIT201 Group C SIT-PET Report}
 \author{}
 \date{}
 
 \begin{document}
 \maketitle
 
+\renewcommand{\contentsname}{Table of Contents}
+\setcounter{tocdepth}{2}
+\tableofcontents
+\clearpage
+
 \input{./content.tex}
+% Give the unnumbered appendix its own link target after its page break.
+\AddToHookNext{cmd/section/before}{\phantomsection}
 \input{./contributions.tex}
 
 \end{document}

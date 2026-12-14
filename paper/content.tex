@@ -6,7 +6,7 @@
 
 There are two approaches that can accommodate the same number of vehicles and yet require different green times. In the signalized intersection that was analyzed in Salzburg, Austria, the majority of the cars classified from the north were turning left. Almost all of the cars from the south were going straight. The total of the approach provides no clue about the green time required by a protected left turn. Green time might be underutilized in one phase while the queue develops in another phase.
 
-For our experiments, we used Salzburg Intersection Trajectory and PET Interactions Dataset (named as SIT-PET below) to check if adaptive green time based on real queues and forecasts could reduce waiting time and queue lengths when compared to fixed timing. We also compared waiting times for each turning movement, because drivers on one movement may wait longer even when the overall waiting time falls.
+For our experiments, we used Salzburg Intersection Trajectory and PET Interactions Dataset (named as SIT-PET below) to check if \textbf{adaptive green time} based on real queues and forecasts could reduce waiting time and queue lengths when compared to fixed timing. We also compared waiting times for each turning movement, because drivers on one movement may wait longer even when the overall waiting time falls.
 
 \subsection{Objectives and Overall Framework}\label{sec:objectives-and-overall-framework}
 \begin{figure}[H]
@@ -15,7 +15,7 @@ For our experiments, we used Salzburg Intersection Trajectory and PET Interactio
 \caption[Forecasting turning movements, choosing green times and comparing the plans in SUMO.]{Forecasting turning movements, choosing green times and comparing the plans in SUMO.}\label{fig:1}
 \end{figure}
 
-We replay the junction in SUMO (Simulation of Urban MObility), an open-source microscopic traffic simulator that models each vehicle and pedestrian individually \citep{alvarezlopez2018}. SUMO gives the total number of vehicles that are waiting at all four approaches every 15 mins. The XGBoost model predicts the additional number of vehicles arriving in the next 15 minutes, separately for each of the 12 turning movements (left, straight and right at each of the four approaches). Every 15 minutes, a support vector regression (SVR) model predicts the cost of a set of preset candidate timing plans from these forecasts and the current queues, and the controller applies the plan with the lowest predicted cost (Section 2.4). We ran the exact same demand for June 2025 in SUMO using fixed and adaptive signal timing (see Figure~\ref{fig:1}). The results of the offline test are in Section 3.3, along with tests of individual components, varying demand, and random seeds
+We replay the junction in SUMO (Simulation of Urban MObility), an open-source microscopic traffic simulator that models each vehicle and pedestrian individually \citep{alvarezlopez2018}. SUMO gives the total number of vehicles that are waiting at all four approaches every 15 mins. The XGBoost model predicts the additional number of vehicles arriving in the next 15 minutes, separately for each of the \textbf{12 turning movements} (left, straight and right at each of the four approaches). Every 15 minutes, a support vector regression (SVR) model predicts the cost of a set of preset candidate timing plans from these forecasts and the current queues, and the controller applies the plan with the \textbf{lowest predicted cost} (Section 2.4). We ran the exact same demand for June 2025 in SUMO using fixed and adaptive signal timing (see Figure~\ref{fig:1}). The results of the offline test are in Section 3.3, along with tests of individual components, varying demand, and random seeds
 
 
 
@@ -59,7 +59,7 @@ Forecasting target was 15-min counts for 12 movements. For SUMO replay, arrival 
 \vspace{0.3cm}
 The SCATS 4078 and Toronto TMC data provided counts, but not entry times. We could have reconstructed trips using the inD and DLR-UT data, but it would have been too short to allocate different months for validation and testing. Our next candidate was Nashville LADDMS. The authors\textquotesingle{} notebook of the analysis includes definitions of all 12 movements and a map of pedestrian zones of 26th and Clarksville intersections \citep{barbour2025}. Taking two months out of 120 days leaves two months to train.
 
-We chose the SIT-PET dataset, which contains six months of data from one intersection point \citep{steinmassl2026}. It leaves us January to April 2025 for the training of the forecasting part, May for the model selection and June for testing. For each valid period, we count movements and reconstruct trips from the same trajectories and map them to the pedestrian counts. Costs for training the signal timing model come from SUMO simulations with demand in February - April.
+We chose the SIT-PET dataset, which contains \textbf{six months of data} from one intersection point \citep{steinmassl2026}. It leaves us January to April 2025 for the training of the forecasting part, May for the model selection and June for testing. For each valid period, we count movements and reconstruct trips from the same trajectories and map them to the pedestrian counts. Costs for training the signal timing model come from SUMO simulations with demand in February - April.
 
 \subsubsection{Data Description}\label{sec:data-description}
 
@@ -92,11 +92,11 @@ The second manual review of unclassified tracks was done. In case of northwester
 
 \subsubsection{Temporal Aggregation, Missing Data and Leakage Prevention}\label{sec:temporal-aggregation-missing-data-and-leakage-prevention}
 
-Our trips were divided into 15-minute UTC time windows based on the time of the first entry of vehicles into the area. Only those entries that had a label were counted at the time of the start of the prediction. We assumed a delay of 200 milliseconds after the turn confirmation or the last stable observation whichever comes later. Tracks recovered in the second review (Section 2.1.3) have no turn confirmation, so only the last stable observation plus 200 milliseconds was used.
+Our trips were divided into \textbf{15-minute UTC time windows} based on the time of the first entry of vehicles into the area. Only those entries that had a label were counted at the time of the start of the prediction. We assumed a delay of 200 milliseconds after the turn confirmation or the last stable observation whichever comes later. Tracks recovered in the second review (Section 2.1.3) have no turn confirmation, so only the last stable observation plus 200 milliseconds was used.
 
 The lack of recording the steering maneuver in a particular time interval might imply an observation gap. Before applying the filter to the vehicle data, we analyzed the raw timestamps, both the front and back end observation gaps (see Figure~\ref{fig:3}). Wherever the observation gap was greater than 1 second, all the 12 counts of the time interval were treated as missing.
 
-The continuity check retained 12,215 of 17,376 windows. Requiring a valid target and four consecutive valid windows immediately before it left 10,722 samples. By UTC target start, 7,031 fell in January to April (training), 1,851 in May (validation) and 1,840 in June (testing). All training and validation labels were available by the end of their respective periods.
+The continuity check retained 12,215 of 17,376 windows. Requiring a valid target and four consecutive valid windows immediately before it left \textbf{10,722 samples}. By UTC target start, 7,031 fell in January to April (training), 1,851 in May (validation) and 1,840 in June (testing). All training and validation labels were available by the end of their respective periods.
 
 For the timing study (Section 2.4), we generated forecasts for February, March and April in turn, training on earlier months only. In June, 424 hours had four forecasts and complete pedestrian counts. We used the first 15-minute interval of each hour for warm-up and scored the remaining 1,272 windows, covering 387,102 scheduled vehicle entries (Sections 2.6 and 3.3).
 
@@ -110,7 +110,7 @@ For the timing study (Section 2.4), we generated forecasts for February, March a
 \caption[Counts per valid quarter-hour (left) and movement shares by approach (right).]{Counts per valid quarter-hour (left) and movement shares by approach (right).}\label{fig:4}
 \end{figure}
 
-The traffic flow was the highest at the west-bound entrance, with an average of 139.3 classified vehicles per 15 minutes, while the next was the north-bound entrance, which had an average of 74.9 classified vehicles (see Figure~\ref{fig:4}). Traffic flow coming from the north had 67.75\% making a left turn, while those coming from the south had 92.62\% going straight.
+The traffic flow was the highest at the west-bound entrance, with an average of 139.3 classified vehicles per 15 minutes, while the next was the north-bound entrance, which had an average of 74.9 classified vehicles (see Figure~\ref{fig:4}). Traffic flow coming from the north had \textbf{67.75\% making a left turn}, while those coming from the south had \textbf{92.62\% going straight}.
 
 
 \subsubsection{Temporal Patterns and Peak Hours}\label{sec:temporal-patterns-and-peak-hours}
@@ -180,7 +180,7 @@ This larger sample helps to understand the difference in right turns from the no
 \caption[Classification coverage by month and approach before and after repair.]{Classification coverage by month and approach before and after repair.}\label{fig:7}
 \end{figure}
 
-Prior to repairs, there were 3,669,662 movements labeled (87.30\%). After repairs, there were 3,826,503 movements labeled (91.03\%). The increase of 3.73 percentage points was achieved only due to the north and west approaches (see Figure~\ref{fig:7}). The coverage increased from 77.46\% to 82.70\% for the north approach and from 89.18\% to 94.11\% for the west approach.
+Prior to repairs, there were 3,669,662 movements labeled (87.30\%). After repairs, there were 3,826,503 movements labeled (91.03\%). The increase of \textbf{3.73 percentage points} was achieved only due to the north and west approaches (see Figure~\ref{fig:7}). The coverage increased from 77.46\% to 82.70\% for the north approach and from 89.18\% to 94.11\% for the west approach.
 
 
 Out of 156,841 labels added with repairs, 148,180 (94.48\%) was conditional on an inference of the east exit. Gap bridging helped to add 7,286 labels and isolated point correction - 1,375 labels. Coverage alone does not provide any estimation of classification accuracy.
@@ -190,7 +190,7 @@ For June 1,272 evaluation windows, there were 6,045 out of 65,243 left turns fro
 
 \subsubsection{Data Leakage Audit and Independent Quality Verification}\label{sec:data-leakage-audit-and-independent-quality-verification}
 
-A hypothetical report successfully reproduced all historical counts at 10,722 predicted start times. All 18 synthetic tests were passed. In two of these tests, we modified or deleted records that were not available until after 11:00. The 48 historical counts corresponding to the 11:00 prediction remained unchanged.
+A hypothetical report successfully reproduced all historical counts at 10,722 predicted start times. All \textbf{18 synthetic tests} were passed. In two of these tests, we modified or deleted records that were not available until after 11:00. The 48 historical counts corresponding to the 11:00 prediction remained unchanged.
 
 We also checked whether the counts could be reproduced from only the observations visible at the forecast time. When replaying the raw observations for six predicted start points, 11 out of 288 counts did not match the archived data. At that point, vehicles may still have been crossing the intersection. If the last visible data point is treated as the end of their trip, they may be prematurely classified as having completed their journey.
 
@@ -202,17 +202,17 @@ An AI reviewer, without reviewing the algorithm's annotations, evaluated the str
 
 This project formulates short-term traffic flow forecasting as a multi-output regression task. At the beginning of each 15-minute window, the model uses the information available at that time to predict vehicle counts for the next 15 minutes. The predictions cover left-turn, straight-through, and right-turn movements at the north, east, south, and west approaches, producing 12 prediction targets. Target counts are assigned to windows according to the time when each vehicle first enters an approach. They include classified movement records obtained through direct observation or explicit correction. Predictions are retained as continuous values without rounding. But negative predictions are clipped to zero before evaluation.
 
-For each prediction, we have 59 input features. Out of them, 48 are historical traffic counts for the last four consecutive 15-minute windows, with 12 turning movements observed in each window. The rest are calendar features, computed using Vienna local time, which include sine and cosine encodings of time of the day, weekend indicator, public holiday indicator, and seven day-of-week indicators.
+For each prediction, we have \textbf{59 input features}. Out of them, 48 are historical traffic counts for the last four consecutive 15-minute windows, with 12 turning movements observed in each window. The rest are calendar features, computed using Vienna local time, which include sine and cosine encodings of time of the day, weekend indicator, public holiday indicator, and seven day-of-week indicators.
 
 Traffic features based on historical data are restricted to those vehicles with known turning movements at the time of forecasting. This way, the model cannot have any information that becomes available after making the prediction. Availability of the movements is estimated by the maximum between the end time of the stable trajectory plus 200 milliseconds and the turn confirmation time.
 
-The forecasting methods include linear regression, K-nearest neighbours regression (KNN), a decision tree, a random forest, and XGBoost. Linear regression provides a simple reference for modelling relationships between the input features and future traffic counts. KNN makes predictions using similar historical windows. The decision tree and the two tree-ensemble methods can model nonlinear relationships between historical flows, calendar features, and future demand. A persistence baseline is also included. It predicts the next window by copying the 12 movement counts from the preceding available window.
+The forecasting methods include linear regression, K-nearest neighbours regression (KNN), a decision tree, a random forest, and XGBoost. Linear regression provides a simple reference for modelling relationships between the input features and future traffic counts. KNN makes predictions using similar historical windows. The decision tree and the two tree-ensemble methods can model nonlinear relationships between historical flows, calendar features, and future demand. A \textbf{persistence baseline} is also included. It predicts the next window by copying the 12 movement counts from the preceding available window.
 
 KNN is evaluated using 3, 5, 10, and 20 neighbours with both uniform and distance weighting. The decision tree is evaluated using maximum depths of 3, 5, and 8, combined with minimum leaf sizes of 5 and 20 samples. The random forest contains 120 trees and uses a `max\_features` value of 0.6. The tested combinations of maximum depth and minimum leaf size are (6, 5), (12, 5), and (no depth limit, 10).
 
-XGBoost is evaluated using 80 or 180 trees and maximum depths of 2, 4, or 6. The learning rate is fixed at 0.05. The decision tree, random forest, and XGBoost use a random seed of 42. XGBoost uses a squared-error objective and the histogram tree method. These tree-based methods use a multi-output regression wrapper that fits a separate estimator for each of the 12 prediction targets.
+XGBoost is evaluated using 80 or 180 trees and maximum depths of 2, 4, or 6. The learning rate is fixed at 0.05. The decision tree, random forest, and XGBoost use a random seed of 42. XGBoost uses a squared-error objective and the histogram tree method. These tree-based methods use a \textbf{multi-output regression} wrapper that fits a separate estimator for each of the \textbf{12 prediction targets}.
 
-For linear regression and KNN, the 48 historical traffic features and the two time-of-day encodings are standardised. The other calendar indicators remain unchanged. Standardisation parameters are fitted using the training data only. The data are split chronologically, and all methods use the same samples. Sample sizes, split rules, and common evaluation metrics are described in Section 2.6. Figure~\ref{fig:8} summarises the input and output structure of the forecasting task. Section 3.1 compares the models on May data and selects XGBoost.
+For linear regression and KNN, the 48 historical traffic features and the two time-of-day encodings are standardised. The other calendar indicators remain unchanged. Standardisation parameters are fitted using the \textbf{training data only}. The data are split chronologically, and all methods use the same samples. Sample sizes, split rules, and common evaluation metrics are described in Section 2.6. Figure~\ref{fig:8} summarises the input and output structure of the forecasting task. Section 3.1 compares the models on May data and selects XGBoost.
 
 \begin{figure}[H]
 \centering
@@ -222,7 +222,7 @@ For linear regression and KNN, the 48 historical traffic features and the two ti
 
 \subsection{Cost Modelling and Automatic Signal Timing}\label{sec:cost-modelling-and-automatic-signal-timing}
 
-In a traffic junction, the traffic demand from each side keeps varying with time. With more vehicles, queues increase, and with fewer vehicles, some green time is wasted. Fixed signal timing cannot adapt to these changes. Our method uses the predicted traffic flow and current queues to set the green time for each phase at the intersection. This helps improving moving efficiency.
+In a traffic junction, the traffic demand from each side keeps varying with time. With more vehicles, queues increase, and with fewer vehicles, some green time is wasted. Fixed signal timing cannot adapt to these changes. Our method uses the \textbf{predicted traffic flow and current queues} to set the green time for each phase at the intersection. This helps improving moving efficiency.
 
 Figure~\ref{fig:9} shows the main steps of our method. The first step is to use SUMO to generate training data for the cost model. After model training, the system selects and applies a timing plan every 15 minutes and updates the queues.
 
@@ -238,7 +238,7 @@ At the actual crossroad, pedestrians give way to vehicles and left-turning vehic
 
 In Figure~\ref{fig:10}, north-south straight traffic and parallel pedestrians pass first. Next, new pedestrian crossings stop and right turns are added. Finally, left-turning vehicles receive a green light while oncoming through traffic stays at red. The east-west direction follows the same sequence.
 
-The signal cycle lasts 180 seconds. The two pedestrian groups each have 15 seconds. Five seconds are for yellow light clearance. No new pedestrians can start crossing during this time. There are four vehicle signal changes, with 3s of yellow and 3s of all-red each. The remaining 126 seconds go to four adjustable green times.
+The signal cycle lasts 180 seconds. The two pedestrian groups each have 15 seconds. Five seconds are for yellow light clearance. No new pedestrians can start crossing during this time. There are four vehicle signal changes, with 3s of yellow and 3s of all-red each. The remaining \textbf{126 seconds} go to \textbf{four adjustable green times}.
 
 
 \begin{figure}[H]
@@ -260,7 +260,7 @@ To generate simulation data of the traffic, we employ SUMO. In each 15 minutes w
 C = W + 60 \times Q_{\text{end}}
 \end{equation}
 
-Here, $C$ is the timing cost in vehicle-seconds, $W$ is the total vehicle waiting time during the window, and $Q_{\text{end}}$ is the number of vehicles still in the queue at the end of the window. The queue weight is fixed at 60. It means that each vehicle left in the queue adds 60 vehicle-seconds to the cost to account for its impact on the next window. From February to April, SUMO generated 54,360 training records for the five candidate models.
+Here, $C$ is the timing cost in vehicle-seconds, $W$ is the total vehicle waiting time during the window, and $Q_{\text{end}}$ is the number of vehicles still in the queue at the end of the window. The queue weight is fixed at 60. It means that each vehicle left in the queue adds 60 vehicle-seconds to the cost to account for its impact on the next window. From February to April, SUMO generated \textbf{54,360 training records} for the five candidate models.
 
 \subsubsection{Cost Prediction Models}\label{sec:cost-prediction-models}
 
@@ -272,15 +272,15 @@ All five models use the same training labels from SUMO. The KNN baseline looks u
 
 Every 15 minutes, the system looks for a timing plan with a low predicted cost. Each green time must stay within its range. The total green time is 126 seconds. The search program generates timing plans, then the cost model scores each plan based on predicted traffic flow and current queues.
 
-In the first round, the program tests the first three green times from their minimum to maximum values in 5-second steps. Then subtracting their total from 126 seconds to get the fourth green time. We remove the invalid combinations and use the cost model to score the remaining 190 plans. Fine-tuning starts with the plan that gets the lowest predicted cost.
+In the first round, the program tests the first three green times from their minimum to maximum values in 5-second steps. Then subtracting their total from 126 seconds to get the fourth green time. We remove the invalid combinations and use the cost model to score the remaining \textbf{190 plans}. Fine-tuning starts with the plan that gets the \textbf{lowest predicted cost}.
 
 In each fine-tuning round, the program shifts one second of green time from one phase to another to keep the total time unchanged. The model scores the new plans within the green time limits. When the predicted cost decreasing, the program will update the timing plan. The search stops when there is no further improvement or after five rounds. At last, the current plan becomes the final timing plan for that window.
 
-SUMO applies the selected timing plan within each window. In the simulation, vehicles enter at the times recorded in the data. Pedestrians arrive according to the count for that window. The next timing search uses the queues left from the previous window as input. We use the same process for all five cost models in the May simulation. Their performance is compared using the total cost from SUMO.
+SUMO applies the selected timing plan within each window. In the simulation, vehicles enter at the times recorded in the data. Pedestrians arrive according to the count for that window. The next timing search uses the queues left from the previous window as input. We use the same process for all five cost models in the May simulation. Their performance is compared using the \textbf{total cost from SUMO}.
 
 \subsection{Simulation and Visualization}\label{sec:simulation-and-visualization}
 
-To check how a signal plan behaves on real demand, the selected timings were replayed in SUMO and then rendered in Blender. Both tools read the same inputs: the recorded vehicle arrival times and pedestrian demand of the Salzburg junction.
+To check how a signal plan behaves on real demand, the selected timings were \textbf{replayed in SUMO} and then \textbf{rendered in Blender}. Both tools read the same inputs: the recorded vehicle arrival times and pedestrian demand of the Salzburg junction.
 
 In SUMO, every 15-minute window is run in turn. The green seconds of the four vehicle phases returned by our timing model are applied to the traffic lights. And the window is simulated to produce vehicle trajectories, signal states and the residual queues for the next window. The waiting time and end-of-window queues are measured in the process.
 
@@ -303,7 +303,7 @@ Finally, we rendered the 16:45--17:00 window of 3 June 2025 twice under the same
 
 \subsection{Experimental Design and Metrics}\label{sec:experimental-design-and-metrics}
 
-We trained the models on earlier months, selected them in May and reserved June for independent testing. Forecasting used individual eligible windows. Signal timing required complete hours of SUMO replay.
+We trained the models on earlier months, selected them in May and reserved \textbf{June for independent testing}. Forecasting used individual eligible windows. Signal timing required complete hours of SUMO replay.
 
 \begin{table}[htbp]
 \centering\small
@@ -332,15 +332,15 @@ The warm-up time of 15 minutes was the same for all replay hours and based on a 
 
 In June, 424 valid hours resulted in 1,696 windows. Post-warmup, each controller had to face 387,102 scheduled vehicle arrivals through 1,272 windows, or 6,360 180-second cycles. The predetermined signal plan provided 25 seconds for north-south through and right turns, 45 for north-south left turns, 32 for east-west through and right turns, and 24 for east-west left turns. All through movements were served simultaneously with a 10-second pedestrian green and 5-second clearance, i.e., 40 and 47 seconds of through green. Four phases of 3 seconds amber and 3 seconds all-red completed the cycle. The adaptive controller adjusted the 126 seconds available every 15 minutes.
 
-The MAE was computed as the mean value of absolute error over all 12 turning movements and all eligible windows. In terms of timing, mean wait time was defined as the total number of stopped vehicle-seconds divided by the number of scheduled vehicle arrivals. Waiting time and queues were sampled every five seconds and included vehicles that had arrived but still waited to enter the network. The mean end queue was the average number of vehicles left at the end of each scored window.
+The \textbf{MAE} was computed as the mean value of absolute error over all 12 turning movements and all eligible windows. In terms of timing, mean wait time was defined as the total number of stopped vehicle-seconds divided by the number of scheduled vehicle arrivals. Waiting time and queues were sampled every five seconds and included vehicles that had arrived but still waited to enter the network. The mean end queue was the average number of vehicles left at the end of each scored window.
 
-The selection score was $C = W + 60 \times \sum Q$, where $W$ denotes total stopped vehicle-seconds, and $Q$ is the end queue in each window. Thus, each vehicle leaving at a window boundary increased the score by 60 seconds. Lower scores indicated higher ranks. Other measurements include the north-entry left-turn queues, pedestrian waiting and simulator warnings.
+The \textbf{selection score} was $C = W + 60 \times \sum Q$, where $W$ denotes total stopped vehicle-seconds, and $Q$ is the end queue in each window. Thus, each vehicle leaving at a window boundary increased the score by 60 seconds. Lower scores indicated higher ranks. Other measurements include the north-entry left-turn queues, pedestrian waiting and simulator warnings.
 
 \section{Results and Evaluation}\label{sec:results-and-evaluation}
 
 \subsection{May Forecasting Comparison and Selection}\label{sec:may-forecasting-comparison-and-selection}
 
-We compared the forecasting models on the May validation set. We utilized the following two steps to select the models. First, we selected the configuration with the lowest May mean absolute error (MAE) within each model type. Then, we compared these configurations and chose the model with the lowest overall MAE. We averaged MAE across all valid validation windows and the 12 turning movements, and report it in vehicles per turning movement per 15-minute window.
+We compared the forecasting models on the May validation set. We utilized the following two steps to select the models. First, we selected the configuration with the lowest May mean absolute error (MAE) within each model type. Then, we compared these configurations and chose the model with the \textbf{lowest overall MAE}. We averaged MAE across all valid validation windows and the 12 turning movements, and report it in vehicles per turning movement per 15-minute window.
 
 \begin{table}[htbp]
 \centering\small
@@ -375,9 +375,9 @@ Persistence baseline & Movement counts from the preceding available window & 4.7
 \caption{May validation results. (a) MAE comparison across forecasting methods. (b) MAE across the tested XGBoost configurations.}\label{fig:13}
 \end{figure}
 
-As depicted in Figure~\ref{fig:13}(a), all five regression models yielded smaller May MAE than the persistence baseline model. XGBoost had the smallest MAE of 3.5879. It indicates that XGBoost has decreased MAE by approximately 1.13 vehicles per turning movement per 15-min window, which corresponds to 24.0\% relative to the baseline MAE of 4.7202. Random forest came in second place, followed by linear regression, KNN, and decision tree.
+As depicted in Figure~\ref{fig:13}(a), all five regression models yielded smaller May MAE than the persistence baseline model. \textbf{XGBoost} had the smallest MAE of \textbf{3.5879}. It indicates that XGBoost has decreased MAE by approximately 1.13 vehicles per turning movement per 15-min window, which corresponds to \textbf{24.0\%} relative to the baseline MAE of 4.7202. Random forest came in second place, followed by linear regression, KNN, and decision tree.
 
-The values of MAE for XGBoost and random forest were 3.5879 and 3.5893, respectively. The difference was approximately 0.0014, and hence, the two models had similar forecasting accuracy on the May validation set. XGBoost was chosen because it ranked first under the specified MAE selection rule.
+The values of MAE for XGBoost and random forest were 3.5879 and 3.5893, respectively. The difference was approximately \textbf{0.0014}, and hence, the two models had similar forecasting accuracy on the May validation set. XGBoost was chosen because it ranked first under the specified MAE selection rule.
 
 Figure~\ref{fig:13}(b) shows how changes in the number of trees influenced the XGBoost validation error. When the number of trees grew from 80 to 180, MAE was reduced at each tested maximum depth. The differences were approximately 0.0684, 0.0191, and 0.0028 for the maximum depth of 2, 4, and 6, respectively. The impact of increasing the number of trees became less pronounced when the maximum depth increased in the tested grid. The configurations with 80 trees at depth 6 and 180 trees at depth 4 reached near-best MAE of 3.5907 and 3.5912, respectively.
 
@@ -427,7 +427,7 @@ Random forest & 28,312,540 & 72.62 & 29.33 & 12.85 & 30,540,700 \\
 \caption[Mean waiting time and end queue for the five timing models under the same May arrival demand.]{Mean waiting time and end queue for the five timing models under the same May arrival demand.}\label{fig:14}
 \end{figure}
 
-Support vector regression (SVR) had the minimum cost, which was 25,452,675 seconds. In comparison to XGBoost, the second model, SVR was able to save 1.48 seconds per scheduled vehicle and kept 1.13 vehicles fewer at each window limit. Together, these two values helped SVR decrease the selection cost by 2.54\%. KNN is a good example illustrating why both values are important: while KNN had the shortest mean queue compared to XGBoost (23.02 and 23.60 vehicles, respectively), its vehicles spent 4 seconds more waiting time on average.
+\textbf{Support vector regression (SVR)} had the minimum cost, which was \textbf{25,452,675 seconds}. In comparison to XGBoost, the second model, SVR was able to save 1.48 seconds per scheduled vehicle and kept 1.13 vehicles fewer at each window limit. Together, these two values helped SVR decrease the selection cost by \textbf{2.54\%}. KNN is a good example illustrating why both values are important: while KNN had the shortest mean queue compared to XGBoost (23.02 and 23.60 vehicles, respectively), its vehicles spent 4 seconds more waiting time on average.
 
 The left turn from the north entry lane illustrates the biggest difference between the models in terms of selected metrics. On the one hand, SVR left 6.06 vehicles on average and up to 21 in any scored window. The numbers for XGBoost were 6.92 and 34, and for random forest 12.85 and 68. On the other hand, SVR recorded the smallest cumulative waiting time (4,463,880 vehicle-seconds).
 
@@ -448,7 +448,7 @@ The pedestrian waiting time also shows the limitations of using the vehicle-base
 \caption[Average waiting time per vehicle.]{Average wait per vehicle by hour of day in June, original fixed timing vs. our method.}\label{fig:15}
 \end{figure}
 
-We chose the average waiting time of the vehicle as the main indicator, and analyzed the performance differences between the experimental group I and the control group on different dates and times. As shown in Figure~\ref{fig:15}, our project performed better than the original time allocation in all periods of the day, and the improvement was obviously concentrated in the period when there were many vehicles. Judging from the results of a single day, after our optimization, the average waiting time of the vehicle throughout the day is stable at 55-65 seconds, while the original allocation not only fluctuates significantly, but also gets out of control during peak hours. Judging from the grouping of different dates, our plan reduces the waiting time on weekdays by 41\% and weekends and holidays by 26\%.
+We chose the \textbf{average waiting time of the vehicle} as the main indicator, and analyzed the performance differences between the experimental group I and the control group on different dates and times. As shown in Figure~\ref{fig:15}, our project performed better than the original time allocation in all periods of the day, and the improvement was obviously concentrated in the period when there were many vehicles. Judging from the results of a single day, after our optimization, the average waiting time of the vehicle throughout the day is stable at 55-65 seconds, while the original allocation not only fluctuates significantly, but also gets out of control during peak hours. Judging from the grouping of different dates, our plan reduces the waiting time on weekdays by 41\% and weekends and holidays by 26\%.
 
 \paragraph{Ablation study.}
 \begin{figure}[H]
@@ -457,13 +457,13 @@ We chose the average waiting time of the vehicle as the main indicator, and anal
 \caption[Ablation study.]{Average wait per vehicle on the June test set for each timing scheme, with reductions relative to the original timing.}\label{fig:16}
 \end{figure}
 
-Since our project consists of two models (XGBoost+SVR), in order to evaluate the contribution of each model separately, we compared the performance of four experimental groups on the test set. As shown in Figure~\ref{fig:16}, the original fixed time is 98.0 seconds; only SVR is reduced to 71.2 seconds, and only XGBoost is reduced to around 65 seconds; and the complete version of the combination of the two is the lowest. This also shows that both models have their own contributions, and the combination has the best effect.
+Since our project consists of two models (XGBoost+SVR), in order to evaluate the contribution of each model separately, we compared the performance of \textbf{four experimental groups} on the test set. As shown in Figure~\ref{fig:16}, the original fixed time is 98.0 seconds; only SVR is reduced to 71.2 seconds, and only XGBoost is reduced to around 65 seconds; and the complete version of the combination of the two is the lowest. This also shows that both models have their own contributions, and the combination has the best effect.
 
 \subsubsection{Sensitivity Analysis}\label{sec:sensitivity-analysis}
 
 To check our model's sensitivity to traffic flow, the total traffic flow during the month of June was taken as the variable and scaled to five different values. XGBoost was used to create new predictions based on these scaled historic traffic flows, while SVR was used to fine-tune the signal timings.
 
-Figure~\ref{fig:17} shows that when the traffic flow at the intersection changes from -20\% to +30\%, both our system and the original time allocation scheme are waiting for changes. It can be seen that the original fixed time is very sensitive to traffic flow. Because it cannot be dynamically adjusted with traffic flow, the waiting time increases from 63 seconds to 195 seconds; however, our project can be maintained at 57-68 seconds within +10\%, and only 113 seconds at +30\%. In addition, our decline increased with the increase of traffic, from 10\% at -20\% to 47\% at +20\%, which shows that the more congested the intersection is, the more our project can adjust the intersection, and the more obvious our advantages are.
+Figure~\ref{fig:17} shows that when the traffic flow at the intersection changes from -20\% to +30\%, both our system and the original time allocation scheme are waiting for changes. It can be seen that the original fixed time is very sensitive to traffic flow. Because it cannot be dynamically adjusted with traffic flow, the waiting time increases from 63 seconds to 195 seconds; however, our project can be maintained at 57-68 seconds within +10\%, and only 113 seconds at +30\%. In addition, our decline increased with the increase of traffic, from 10\% at -20\% to \textbf{47\% at +20\%}, which shows that the more congested the intersection is, the more our project can adjust the intersection, and the more obvious our advantages are.
 
 \begin{figure}[H]
 \centering
@@ -486,7 +486,7 @@ As shown in Figure~\ref{fig:18}, it can be seen that the original fixed time is 
 
 \subsubsection{Issues Identified during the June Assessment}\label{sec:issues-identified-during-the-june-assessment}
 
-The evaluation results also reflect several shortcomings of the project. The main problem is that some directions have been sacrificed. The overall waiting time has decreased by 38\%, but the waiting time for the left turn of the north entrance has increased by 26\%. In the future, the maximum waiting limit can be set for each direction when choosing the green light allocation, so as to improve fairness. In addition, we find that SVR has a certain sensitivity to the input form. Even if the real traffic flow is handed over to SVR, the result is not as good as the prediction of XGBoost, which shows that SVR only adapts to the input it has seen during training. Therefore, more types of input training SVR can be considered in the future, or two models of joint training prediction and time allocation can be considered.
+The evaluation results also reflect several shortcomings of the project. The main problem is that some directions have been sacrificed. The overall waiting time has \textbf{decreased by 38\%}, but the waiting time for the left turn of the north entrance has \textbf{increased by 26\%}. In the future, the maximum waiting limit can be set for each direction when choosing the green light allocation, so as to improve fairness. In addition, we find that SVR has a certain sensitivity to the input form. Even if the real traffic flow is handed over to SVR, the result is not as good as the prediction of XGBoost, which shows that SVR only adapts to the input it has seen during training. Therefore, more types of input training SVR can be considered in the future, or two models of joint training prediction and time allocation can be considered.
 
 \section{Conclusion}\label{sec:conclusion}
 
@@ -500,7 +500,7 @@ For forecasting, XGBoost (with 180 trees and max\_depth = 6) showed the lowest v
 
 For the signal timing, the SVR cost model outperformed the other four in May SUMO replay. It provided an average waiting time of 60.91 s per vehicle and the average end-of-window queue length of 22.47 vehicles, with the selection cost 2.54\% lower than that of XGBoost. It also kept the north-entry left turn queue length the lowest, at 6.06 vehicles, compared to 12.85 for the random forest model.
 
-With the June scenario, the XGBoost-SVR hybrid lowered the mean waiting time from 98.0 s to 61.1 s per car. Both the SVR and the XGBoost models contributed to lowering the mean waiting time: 71.2 s with the first model only and 65.7 s with the second one only. There was a 41\% reduction on weekdays and a 26\% reduction on weekends/holidays; there was a high degree of reduction at the peak hours (weekday at 16:00 -- 140 s to 65 s). The decrease became greater with an increase in the volume, going from approximately 10\% at −20\% volume to 47\% at +20\% volume, and it was consistent across five different random seeds (average 94 s compared to 60 s for 100 sampled hours). Along with that, there was an increase in the waiting time of the north entry left-turn by 26\%. It was a natural result of the green time allocation mechanism and not a flaw of the model: the fixed timing gave the north-south left turn the maximum possible 45 s of green time; therefore, some of the green time was allocated elsewhere.
+With the June scenario, the XGBoost-SVR hybrid lowered the mean waiting time from \textbf{98.0 s to 61.1 s per car}. Both the SVR and the XGBoost models contributed to lowering the mean waiting time: 71.2 s with the first model only and 65.7 s with the second one only. There was a 41\% reduction on weekdays and a 26\% reduction on weekends/holidays; there was a high degree of reduction at the peak hours (weekday at 16:00 -- 140 s to 65 s). The decrease became greater with an increase in the volume, going from approximately 10\% at −20\% volume to 47\% at +20\% volume, and it was consistent across five different random seeds (average 94 s compared to 60 s for 100 sampled hours). Along with that, there was an increase in the waiting time of the north entry left-turn by 26\%. It was a natural result of the green time allocation mechanism and not a flaw of the model: the fixed timing gave the north-south left turn the maximum possible 45 s of green time; therefore, some of the green time was allocated elsewhere.
 
 \subsection{Limitations}\label{sec:limitations}
 
@@ -530,7 +530,7 @@ With the June scenario, the XGBoost-SVR hybrid lowered the mean waiting time fro
 
 \subsection{Closing Remarks}\label{sec:closing-remarks}
 
-We built a forecast-then-optimise controller end to end from trajectory data and evaluated it on demand it had never seen. In simulation it reduced waiting by more than a third, with the largest gains at peak times. Field use would first require better label validation, a calibrated network and explicit fairness and pedestrian constraints.
+We built a \textbf{forecast-then-optimise controller} end to end from trajectory data and evaluated it on demand it had never seen. In simulation it reduced waiting by more than a third, with the largest gains at peak times. Field use would first require better label validation, a calibrated network and explicit fairness and pedestrian constraints.
 
 \newpage
 \begin{thebibliography}{99}
