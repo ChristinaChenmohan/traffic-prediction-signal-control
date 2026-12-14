@@ -5,3 +5,20 @@
 __pycache__/
 *.py[cod]
 .venv/
+
+# LaTeX build files in the report directory (keep figures in paper/media/)
+/paper/*.aux
+/paper/*.bbl
+/paper/*.blg
+/paper/*.fdb_latexmk
+/paper/*.fls
+/paper/*.log
+/paper/*.out
+/paper/*.synctex.gz*
+/paper/*.toc
+/paper/*.lof
+/paper/*.lot
+/paper/*.xdv
+/paper/main.pdf
+/paper/content.pdf
+/paper/contributions.pdf

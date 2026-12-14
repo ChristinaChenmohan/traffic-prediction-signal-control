@@ -1,0 +1,59 @@
+% !TeX root = main.tex
+% Internal review: confirm the wording, names and student IDs with each member.
+\clearpage
+\section*{Appendix A. Individual Contributions}
+\addcontentsline{toc}{section}{Appendix A. Individual Contributions}
+
+\begin{table}[H]
+\centering\small
+\caption{Project roles and report sections by group member.}\label{tab:contributions}
+% Give each member the same five-line space, centred vertically in each column.
+\newcommand{\membercell}[1]{\parbox[c][5.1\baselineskip][c]{\linewidth}{\raggedright #1}}
+\newcommand{\memberrow}[4]{%
+  \membercell{#1} & \membercell{#2} & \membercell{#3} & \membercell{#4} \\}
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.16}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.22}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.51}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.11}}@{}}
+\toprule
+\textbf{Name and student ID} & \textbf{Main role} &
+\textbf{Project contributions} & \textbf{Report sections} \\
+\specialrule{\lightrulewidth}{0.45em}{0.45em}
+\memberrow{\textbf{Chen Mohan}\newline AIT2509003}
+  {Data acquisition and preprocessing}
+  {Identified and obtained the SIT-PET dataset. Cleaned the raw data, processed vehicle trajectories, identified turning movements, repaired anomalous trajectories and aggregated traffic counts into time windows.}
+  {1 and 2.1}
+\specialrule{0.22pt}{0.45em}{0.45em}
+\memberrow{\textbf{Chen Zelin}\newline AIT2509008}
+  {Exploratory data analysis and data quality assessment}
+  {Proposed the project topic, conducted data quality checks and filtered out invalid time windows. Analysed missing data and traffic flow patterns and produced the corresponding visualisations.}
+  {2.2}
+\specialrule{0.22pt}{0.45em}{0.45em}
+\memberrow{\textbf{Yang Yuwei}\newline AIT2509049\newline \textit{(Group leader)}}
+  {Traffic flow forecasting model development and comparison}
+  {Allocated tasks, engineered forecasting features and built the baseline model. Trained, tuned and compared forecasting models, selected XGBoost and visualised the validation results.}
+  {2.3 and 3.1}
+\specialrule{0.22pt}{0.45em}{0.45em}
+\memberrow{\textbf{Yu Yue}\newline AIT2509052}
+  {Automatic signal timing model development and simulation}
+  {Designed and implemented the cost function, candidate timing plans and automatic signal timing logic. Trained the timing models, selected SVR and conducted simulation experiments using SUMO.}
+  {2.4}
+\specialrule{0.22pt}{0.45em}{0.45em}
+\memberrow{\textbf{Su Zishan}\newline AIT2509033}
+  {Experimental results analysis and visualisation}
+  {Developed code for statistical analysis and figure generation. Calculated evaluation metrics, compared the performance of signal timing models and interpreted the experimental results.}
+  {2.6 and 3.2}
+\specialrule{0.22pt}{0.45em}{0.45em}
+\memberrow{\textbf{Shi Yiran}\newline AIT2509031}
+  {System performance evaluation}
+  {Developed the evaluation module for the June test set. Calculated performance metrics for each signal control strategy and compared the results to assess overall system performance.}
+  {3.3}
+\specialrule{0.22pt}{0.45em}{0.45em}
+\memberrow{\textbf{Zhang Jinyu}\newline AIT2509057}
+  {3D visualisation and report integration}
+  {Created 3D models and animated traffic movements in Blender to produce the project demonstration video. Compiled the sections written by all seven members into the final report.}
+  {2.5 and 4}
+\specialrule{\heavyrulewidth}{0.45em}{0pt}
+\end{tabular}
+\end{table}
