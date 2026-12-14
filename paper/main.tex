@@ -2,8 +2,15 @@
 
 % ---- page and fonts
 \usepackage[a4paper,margin=2.5cm]{geometry}
-\usepackage{fontspec}
-\setmainfont{TeX Gyre Termes}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage{tgtermes}
+  \DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\else
+  \usepackage{fontspec}
+  \setmainfont{TeX Gyre Termes}
+\fi
 \linespread{1.15}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.6em}
@@ -14,7 +21,6 @@
 \usepackage{float}
 \usepackage[font=small,labelfont=bf,labelsep=period]{caption}
 \usepackage{subcaption}
-\captionsetup[longtable]{position=top}
 \setlength{\LTpre}{0.8em}
 \setlength{\LTpost}{0.8em}
 \renewcommand{\arraystretch}{1.2}
@@ -57,7 +63,7 @@
 \begin{document}
 \maketitle
 
-\input{content}
-\input{contributions}
+\input{./content.tex}
+\input{./contributions.tex}
 
 \end{document}
