@@ -8,7 +8,7 @@ For our experiments, we used Salzburg Intersection Trajectory and PET Interactio
 
 \subsection{Objectives and Overall Framework}\label{sec:objectives-and-overall-framework}
 
-We replay the junction in SUMO (Simulation of Urban MObility), an open-source microscopic traffic simulator that models each vehicle and pedestrian individually (Alvarez Lopez et al., 2018). SUMO gives the total number of vehicles that are waiting at all four approaches every 15 mins. The XGBoost model predicts the additional number of vehicles arriving in the next 15 minutes, separately for each of the 12 turning movements (left, straight and right at each of the four approaches). Every 15 minutes, a support vector regression (SVR) model predicts the cost of a set of preset candidate timing plans from these forecasts and the current queues, and the controller applies the plan with the lowest predicted cost (Section 2.4). We ran the exact same demand for June 2025 in SUMO using fixed and adaptive signal timing (see Figure~\ref{fig:1}). The results of the offline test are in Section 3.3, along with tests of individual components, varying demand, and random seeds
+We replay the junction in SUMO (Simulation of Urban MObility), an open-source microscopic traffic simulator that models each vehicle and pedestrian individually \citep{alvarezlopez2018}. SUMO gives the total number of vehicles that are waiting at all four approaches every 15 mins. The XGBoost model predicts the additional number of vehicles arriving in the next 15 minutes, separately for each of the 12 turning movements (left, straight and right at each of the four approaches). Every 15 minutes, a support vector regression (SVR) model predicts the cost of a set of preset candidate timing plans from these forecasts and the current queues, and the controller applies the plan with the lowest predicted cost (Section 2.4). We ran the exact same demand for June 2025 in SUMO using fixed and adaptive signal timing (see Figure~\ref{fig:1}). The results of the offline test are in Section 3.3, along with tests of individual components, varying demand, and random seeds
 
 \begin{figure}[htbp]
 \centering
@@ -53,9 +53,9 @@ Forecasting target was 15-min counts for 12 movements. For SUMO replay, arrival 
 \end{tabular}
 \end{table}
 
-The SCATS 4078 and Toronto TMC data provided counts, but not entry times. We could have reconstructed trips using the inD and DLR-UT data, but it would have been too short to allocate different months for validation and testing. Our next candidate was Nashville LADDMS. The authors\textquotesingle{} notebook of the analysis includes definitions of all 12 movements and a map of pedestrian zones of 26th and Clarksville intersections (Barbour et al., 2025). Taking two months out of 120 days leaves two months to train.
+The SCATS 4078 and Toronto TMC data provided counts, but not entry times. We could have reconstructed trips using the inD and DLR-UT data, but it would have been too short to allocate different months for validation and testing. Our next candidate was Nashville LADDMS. The authors\textquotesingle{} notebook of the analysis includes definitions of all 12 movements and a map of pedestrian zones of 26th and Clarksville intersections \citep{barbour2025}. Taking two months out of 120 days leaves two months to train.
 
-We chose the SIT-PET dataset, which contains six months of data from one intersection point (Steinmaßl et al., 2026). It leaves us January to April 2025 for the training of the forecasting part, May for the model selection and June for testing. For each valid period, we count movements and reconstruct trips from the same trajectories and map them to the pedestrian counts. Costs for training the signal timing model come from SUMO simulations with demand in February - April.
+We chose the SIT-PET dataset, which contains six months of data from one intersection point \citep{steinmassl2026}. It leaves us January to April 2025 for the training of the forecasting part, May for the model selection and June for testing. For each valid period, we count movements and reconstruct trips from the same trajectories and map them to the pedestrian counts. Costs for training the signal timing model come from SUMO simulations with demand in February - April.
 
 \subsubsection{Data Description}\label{sec:data-description}
 
@@ -68,7 +68,7 @@ Historical traffic count data and calendar features are considered for predictio
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.92\textwidth,height=0.45\textheight,keepaspectratio]{./media/image2.png}
-\caption[Entry zones (green), exit zones (red) and crossings (yellow) at the Salzburg junction. Reproduced unchanged from SIT-PET v1.1 (Steinmaßl et al., 2026), CC BY 4.0.]{Entry zones (green), exit zones (red) and crossings (yellow) at the Salzburg junction. Reproduced unchanged from \href{https://zenodo.org/records/19231310}{SIT-PET v1.1} (Steinmaßl et al., 2026), \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}\label{fig:2}
+\caption[Entry zones (green), exit zones (red) and crossings (yellow) at the Salzburg junction. Reproduced unchanged from SIT-PET v1.1 \citep{steinmassl2026}, CC BY 4.0.]{Entry zones (green), exit zones (red) and crossings (yellow) at the Salzburg junction. Reproduced unchanged from \href{https://zenodo.org/records/19231310}{SIT-PET v1.1} \citep{steinmassl2026}, \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}\label{fig:2}
 \end{figure}
 
 \subsubsection{Trajectory Processing and Turning Movement Identification}\label{sec:trajectory-processing-and-turning-movement-identification}
@@ -429,7 +429,7 @@ The pedestrian waiting time also shows the limitations of using the vehicle-base
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.92\textwidth,height=0.45\textheight,keepaspectratio]{./media/image16.png}
-\caption[Average waiting time per vehicle.]{Average waiting time per vehicle.}\label{fig:15}
+\caption[Average waiting time per vehicle.]{Average wait per vehicle by hour of day in June, original fixed timing vs. our method.}\label{fig:15}
 \end{figure}
 
 We chose the average waiting time of the vehicle as the main indicator, and analyzed the performance differences between the experimental group I and the control group on different dates and times. As shown in Figure~\ref{fig:15}, our project performed better than the original time allocation in all periods of the day, and the improvement was obviously concentrated in the period when there were many vehicles. Judging from the results of a single day, after our optimization, the average waiting time of the vehicle throughout the day is stable at 55-65 seconds, while the original allocation not only fluctuates significantly, but also gets out of control during peak hours. Judging from the grouping of different dates, our plan reduces the waiting time on weekdays by 41\% and weekends and holidays by 26\%.
@@ -438,7 +438,7 @@ We chose the average waiting time of the vehicle as the main indicator, and anal
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.92\textwidth,height=0.45\textheight,keepaspectratio]{./media/image17.png}
-\caption[Ablation study.]{Ablation study.}\label{fig:16}
+\caption[Ablation study.]{Average wait per vehicle on the June test set for each timing scheme, with reductions relative to the original timing.}\label{fig:16}
 \end{figure}
 
 Since our project consists of two models (XGBoost+SVR), in order to evaluate the contribution of each model separately, we compared the performance of four experimental groups on the test set. As shown in Figure~\ref{fig:16}, the original fixed time is 98.0 seconds; only SVR is reduced to 71.2 seconds, and only XGBoost is reduced to around 65 seconds; and the complete version of the combination of the two is the lowest. This also shows that both models have their own contributions, and the combination has the best effect.
@@ -450,7 +450,7 @@ To check our model's sensitivity to traffic flow, the total traffic flow during 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.92\textwidth,height=0.45\textheight,keepaspectratio]{./media/image18.png}
-\caption[Sensitivity analysis.]{Sensitivity analysis.}\label{fig:17}
+\caption[Sensitivity analysis.]{Average wait per vehicle as traffic volume is scaled from −20\% to +30\%, original timing vs. our method.}\label{fig:17}
 \end{figure}
 
 Figure~\ref{fig:17} shows that when the traffic flow at the intersection changes from -20\% to +30\%, both our system and the original time allocation scheme are waiting for changes. It can be seen that the original fixed time is very sensitive to traffic flow. Because it cannot be dynamically adjusted with traffic flow, the waiting time increases from 63 seconds to 195 seconds; however, our project can be maintained at 57-68 seconds within +10\%, and only 113 seconds at +30\%. In addition, our decline increased with the increase of traffic, from 10\% at -20\% to 47\% at +20\%, which shows that the more congested the intersection is, the more our project can adjust the intersection, and the more obvious our advantages are.
@@ -461,8 +461,8 @@ In order to check whether the outcome of experiments is a function of the random
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.92\textwidth,height=0.45\textheight,keepaspectratio]{./media/image19.jpeg}
-\caption[Robustness study.]{Robustness study.}\label{fig:18}
+\includegraphics[width=0.92\textwidth,height=0.45\textheight,keepaspectratio]{./media/image19.png}
+\caption[Robustness study.]{Average wait per vehicle across six random seeds on 100 sampled June hours, original timing vs. our method.}\label{fig:18}
 \end{figure}
 
 As shown in Figure~\ref{fig:18}, it can be seen that the original fixed time is always about 94 seconds, while this project is always about 60 seconds, with a stable decrease of 36\%, and almost does not change with the change of seeds. This shows that our system is not only limited to a certain simulation, but can be reproduced and stable.
@@ -515,20 +515,29 @@ With the June scenario, the XGBoost-SVR hybrid lowered the mean waiting time fro
 
 We built a forecast-then-optimise controller end to end from trajectory data and evaluated it on demand it had never seen. In simulation it reduced waiting by more than a third, with the largest gains at peak times. Field use would first require better label validation, a calibrated network and explicit fairness and pedestrian constraints.
 
-\section*{References}\addcontentsline{toc}{section}{References}\label{sec:references}
+\begin{thebibliography}{99}
+\bibitem[Alvarez Lopez et al.(2018)]{alvarezlopez2018}
+Alvarez Lopez, P., Behrisch, M., Bieker-Walz, L., Erdmann, J., Flötteröd, Y.-P., Hilbrich, R., Lücken, L., Rummel, J., Wagner, P., \& Wießner, E. (2018). Microscopic traffic simulation using SUMO. In \emph{2018 21st International Conference on Intelligent Transportation Systems (ITSC)} (pp.~2575--2582). IEEE. \url{https://doi.org/10.1109/ITSC.2018.8569938}
 
-\noindent\hangindent=1.5em\hangafter=1 Alvarez Lopez, P., Behrisch, M., Bieker-Walz, L., Erdmann, J., Flötteröd, Y.-P., Hilbrich, R., Lücken, L., Rummel, J., Wagner, P., \& Wießner, E. (2018). Microscopic traffic simulation using SUMO. In \emph{2018 21st International Conference on Intelligent Transportation Systems (ITSC)} (pp.~2575--2582). IEEE. \url{https://doi.org/10.1109/ITSC.2018.8569938}
+\bibitem[Barbour et al.(2025)]{barbour2025}
+Barbour, W., Bunting, M., Gloudemans, D., Work, D., \& Sprinkle, J. (2025). \href{https://its.papercept.net/conferences/scripts/abstract.pl?ConfID=91\&Number=992}{Persistent Monitoring and Analysis at a Corridor Scale with Lidar}. IEEE Intelligent Transportation Systems Conference. \href{https://github.com/Lab-Work/LADDMS_data_distribution}{LADDMS data and examples}.
 
-\noindent\hangindent=1.5em\hangafter=1 Barbour, W., Bunting, M., Gloudemans, D., Work, D., \& Sprinkle, J. (2025). \href{https://its.papercept.net/conferences/scripts/abstract.pl?ConfID=91\&Number=992}{Persistent Monitoring and Analysis at a Corridor Scale with Lidar}. IEEE Intelligent Transportation Systems Conference. \href{https://github.com/Lab-Work/LADDMS_data_distribution}{LADDMS data and examples}.
+\bibitem[Bock et al.(2020)]{bock2020}
+Bock, J., et al.~(2020). The inD Dataset: A Drone Dataset of Naturalistic Road User Trajectories at German Intersections. IEEE Intelligent Vehicles Symposium. \url{https://doi.org/10.1109/IV47402.2020.9304839}
 
-\noindent\hangindent=1.5em\hangafter=1 Bock, J., et al.~(2020). The inD Dataset: A Drone Dataset of Naturalistic Road User Trajectories at German Intersections. IEEE Intelligent Vehicles Symposium. \url{https://doi.org/10.1109/IV47402.2020.9304839}
+\bibitem[{City of Toronto}(n.d.)]{toronto}
+City of Toronto. \href{https://open.toronto.ca/dataset/traffic-volumes-at-intersections-for-all-modes/}{Traffic Volumes -- Multimodal Intersection Turning Movement Counts}. Toronto Open Data.
 
-\noindent\hangindent=1.5em\hangafter=1 City of Toronto. \href{https://open.toronto.ca/dataset/traffic-volumes-at-intersections-for-all-modes/}{Traffic Volumes -- Multimodal Intersection Turning Movement Counts}. Toronto Open Data.
+\bibitem[{Department of Transport and Planning, Victoria}(n.d.)]{vicdtp}
+Department of Transport and Planning, Victoria. \href{https://opendata.transport.vic.gov.au/dataset/traffic-signal-volume-data}{Traffic Signal Volume Data} and \href{https://opendata.transport.vic.gov.au/dataset/traffic-signal-configuration-data-sheets}{Traffic Signal Configuration Data Sheets}. The site 4078 comparison uses 91 observed days from July--September 2026 at Orrong Road and Glen Eira Road.
 
-\noindent\hangindent=1.5em\hangafter=1 Department of Transport and Planning, Victoria. \href{https://opendata.transport.vic.gov.au/dataset/traffic-signal-volume-data}{Traffic Signal Volume Data} and \href{https://opendata.transport.vic.gov.au/dataset/traffic-signal-configuration-data-sheets}{Traffic Signal Configuration Data Sheets}. The site 4078 comparison uses 91 observed days from July--September 2026 at Orrong Road and Glen Eira Road.
+\bibitem[{SIT-PET v1.1}(n.d.)]{sitpetv11}
+SIT-PET v1.1 dataset release. Zenodo. \url{https://zenodo.org/records/19231310}
 
-\noindent\hangindent=1.5em\hangafter=1 SIT-PET v1.1 dataset release. Zenodo. \url{https://zenodo.org/records/19231310}
+\bibitem[Schicktanz et al.(2026)]{schicktanz2026}
+Schicktanz, C., et al.~(2026). DLR Urban Traffic dataset (v1.3.1). Zenodo. \url{https://zenodo.org/records/20919480}
 
-\noindent\hangindent=1.5em\hangafter=1 Schicktanz, C., et al.~(2026). DLR Urban Traffic dataset (v1.3.1). Zenodo. \url{https://zenodo.org/records/20919480}
+\bibitem[Steinmaßl et al.(2026)]{steinmassl2026}
+Steinmaßl, M., Rehrl, K., \& Vornberger, T. (2026). SIT-PET: Long-Term Multimodal Traffic Trajectory Data with PET-Based Interaction Events at a Signalized Intersection. Data, 11(4), 68. \url{https://doi.org/10.3390/data11040068}
 
-\noindent\hangindent=1.5em\hangafter=1 Steinmaßl, M., Rehrl, K., \& Vornberger, T. (2026). SIT-PET: Long-Term Multimodal Traffic Trajectory Data with PET-Based Interaction Events at a Signalized Intersection. Data, 11(4), 68. \url{https://doi.org/10.3390/data11040068}
+\end{thebibliography}

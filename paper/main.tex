@@ -24,8 +24,28 @@
 \setcounter{secnumdepth}{3}
 \usepackage{titlesec}
 \titlespacing*{\paragraph}{0pt}{0.8em}{0.6em}
+% ---- references (author-year, clickable)
+\usepackage[round,authoryear]{natbib}
+\setlength{\bibhang}{1.5em}
+\setlength{\bibsep}{0.6em}
+\renewcommand{\bibsection}{\section*{References}\addcontentsline{toc}{section}{References}\label{sec:references}}
 \usepackage[hidelinks]{hyperref}
 \usepackage{xurl}
+
+% ---- header
+\usepackage{fancyhdr}
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[C]{XIAMEN UNIVERSITY MALAYSIA}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \fancyhead[C]{XIAMEN UNIVERSITY MALAYSIA}%
+  \fancyfoot[C]{\thepage}%
+  \renewcommand{\headrulewidth}{0.4pt}%
+}
 
 % pandoc helpers
 \providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
